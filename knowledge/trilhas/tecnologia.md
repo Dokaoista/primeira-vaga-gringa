@@ -2,6 +2,7 @@
 trilha: Tecnologia
 inclui: [desenvolvedor de software, QA / engenheiro de testes, DevOps / SRE / plataforma, cloud, segurança da informação, suporte técnico / helpdesk]
 atualizado_em: 2026-12
+verificado_em: 2026-12-03
 ---
 
 # Trilha: tecnologia
@@ -20,22 +21,22 @@ atualizado_em: 2026-12
 | Analista de suporte / helpdesk | IT Support Specialist, Technical Support Engineer, Help Desk Technician | "Support Engineer" em SaaS é mais técnico e paga melhor que helpdesk |
 | Tech lead / gerente de engenharia | Tech Lead, Engineering Manager (EM) | EM lá fora é gestão de pessoas; tech lead é técnico |
 
-Atenção: "Engineer" é título protegido em algumas jurisdições (ex.: províncias do Canadá, "Ingenieur" na Alemanha). Em geral o mercado usa "Software Engineer" sem problema, mas em contratos/vistos pode importar [verificar no destino].
+Atenção: "Engineer" é título protegido em algumas jurisdições. No Canadá, na maioria das províncias, só quem tem licença do órgão de engenharia provincial pode usar o título — inclusive em "software engineer" e "data engineer" (Engineers Canada). Na Alemanha, "Ingenieur" também é protegido [verificar]. Em outros mercados "Software Engineer" é título comum, mas em contratos/vistos pode importar.
 
 ## Viabilidade por rota
 | Rota | Viabilidade | Por quê |
 |---|---|---|
 | Remoto a partir do Brasil (contractor/EOR) | alta (pleno/sênior), baixa (júnior) | Fuso compatível com EUA, mercado acostumado a contratar na América Latina via contractor ou EOR (*Employer of Record*, empresa que contrata em nome da gringa). Júnior compete com o mundo todo e o mercado de entrada encolheu desde 2022 |
-| Relocação com visto patrocinado | média | TI aparece em listas de ocupações qualificadas de vários países (Alemanha, Holanda, Irlanda, Canadá, Austrália, Reino Unido) [verificar lista vigente]. Exige oferta de emprego e, em geral, salário mínimo definido pelo governo |
+| Relocação com visto patrocinado | média | TI consta das listas de ocupações qualificadas da Irlanda (Critical Skills Occupations List), do Reino Unido (ocupações elegíveis ao Skilled Worker) e da Alemanha (Blue Card com limiar salarial reduzido para profissionais de TI). Na Holanda, o visto de *highly skilled migrant* depende de empregador reconhecido pelo IND (e de salário mínimo), não de profissão específica [verificar]. Canadá e Austrália: confira a lista/categoria vigente [verificar lista vigente]. Exige oferta de emprego e, em geral, salário mínimo definido pelo governo |
 | Freelance / clientes diretos | média | Upwork/Toptal são competitivos; funciona melhor com nicho (ex.: Shopify, WordPress, integrações, automação) e indicação |
-| Outras | variável | Transferência interna (multinacional com escritório no Brasil) é rota forte e subestimada. Cidadania europeia por descendência elimina a barreira do visto na UE (regras italianas restringidas em 2025 [verificar]). Mestrado no exterior funciona, mas é caro |
+| Outras | variável | Transferência interna (multinacional com escritório no Brasil) é rota forte e subestimada. Cidadania europeia por descendência elimina a barreira do visto na UE (na Itália, o Decreto-Lei 36/2025, convertido na Lei 74/2025, limitou o reconhecimento para quem nasceu fora e tem outra cidadania — ver esteri.it). Mestrado no exterior funciona, mas é caro |
 
 Segurança: muitas vagas nos EUA (governo, defesa) exigem cidadania americana e *security clearance*; ignore essas. Vagas com ITAR/controle de exportação também costumam excluir estrangeiros.
 
 ## Credenciais e regulamentação
 - Desenvolvimento, QA, DevOps, cloud e suporte **não são profissões regulamentadas** na maioria dos destinos. Não precisa de licença.
-- Diploma: útil para visto (ex.: EU Blue Card costuma exigir diploma reconhecido ou, para TI, experiência equivalente [verificar]). Na Alemanha, consulte o status da sua universidade na base anabin. Nos EUA/Canadá, avaliação de diploma via serviços como WES (pago).
-- Sem diploma: possível no remoto; mais difícil para visto. Alguns países aceitam anos de experiência no lugar do diploma para TI [verificar por país].
+- Diploma: útil para visto (ex.: a EU Blue Card exige diploma reconhecido ou, para gestores e profissionais de TI, pelo menos 3 anos de experiência relevante nos últimos 7 — Diretiva (UE) 2021/1883, Anexo I). Na Alemanha, consulte o status da sua universidade na base anabin. Nos EUA/Canadá, avaliação de diploma via serviços como WES (pago).
+- Sem diploma: possível no remoto; mais difícil para visto. Pela Blue Card, os países da UE que a aplicam (todos menos Dinamarca e Irlanda) aceitam experiência no lugar do diploma para TI (3 anos nos últimos 7); para outras ocupações, só se a lei nacional prever (mínimo de 5 anos). Fora da UE, confira a regra de cada país.
 - Segurança: certificações não são licença, mas são filtro de RH em muitas vagas (ver abaixo).
 
 ## Palavras-chave para LinkedIn e currículo
@@ -51,11 +52,11 @@ Segurança: muitas vagas nos EUA (governo, defesa) exigem cidadania americana e 
 - **Pesa:** GitHub com projetos reais e README em inglês; contribuições open-source; histórico em empresas conhecidas; artigos técnicos; palestras.
 - **Certificações que pesam:** cloud (AWS, Azure, Google Cloud — pagas) para DevOps/cloud; Kubernetes (CKA/CKAD, da CNCF/Linux Foundation, pago); segurança: CompTIA Security+ (entrada), OSCP (pentest), CISSP (sênior, exige anos de experiência) — todas pagas.
 - **Pesa pouco:** certificados de cursos online genéricos, "bootcamp completo", certificações de linguagem (Java/Oracle) para dev sênior.
-- QA: um repositório com framework de automação montado (Playwright/Cypress + CI) vale mais que qualquer certificado ISTQB (que pesa mais na Europa que nos EUA [verificar]).
+- QA: um repositório com framework de automação montado (Playwright/Cypress + CI) vale mais que qualquer certificado ISTQB (o peso dele varia por país e empresa; confira em vagas reais do destino).
 
 ## Onde estão as vagas
 - **Remoto global/LatAm:** We Work Remotely, Remote OK, Remotive, Himalayas, Wellfound (startups), LinkedIn com filtro "Remote" + "Latin America"/"Brazil".
-- **Plataformas de talento (contratam e alocam):** Toptal, Turing, Arc.dev, BairesDev, Andela [verificar quais seguem ativas para Brasil]. Pagam menos que contratação direta, mas são porta de entrada.
+- **Plataformas de talento (contratam e alocam):** Toptal, Turing, Arc.dev, BairesDev, Andela (confira no site de cada uma se seguem aceitando profissionais do Brasil). Pagam menos que contratação direta, mas são porta de entrada.
 - **Relocação:** Relocate.me, Landing.jobs (foco Portugal/Europa), Make it in Germany (portal oficial), LinkedIn com "visa sponsorship".
 - **Salários de referência:** levels.fyi, Glassdoor.
 - **Comunidades:** grupos e Discords de brasileiros na gringa, meetups locais, repositórios de vagas no GitHub.
@@ -81,7 +82,7 @@ Segurança: muitas vagas nos EUA (governo, defesa) exigem cidadania americana e 
 - Componentes: salário base, bônus, *equity* (RSU em empresa listada; *stock options* em startup), *signing bonus*, orçamento de educação e equipamento, plantão pago (*on-call stipend*) em SRE.
 - Contractor no Brasil: normalmente só valor mensal/hora em USD/EUR, sem férias pagas nem 13º. Negocie férias pagas (*PTO*) e reajuste anual por escrito. Compare com CLT somando férias, 13º, FGTS e custos de PJ (consulte contador).
 - EOR costuma dar benefícios locais; contractor costuma dar valor maior. Pergunte qual é o modelo antes da oferta.
-- Equity de startup estrangeira para contractor no Brasil pode ter complicação fiscal e jurídica [verificar com contador].
+- Equity de startup estrangeira para contractor no Brasil pode ter complicação fiscal e jurídica (confirme com contador antes de aceitar).
 - Peça faixa salarial cedo; use levels.fyi para ancorar. Salário "para LatAm" costuma ser menor que o de EUA — saiba a faixa antes de aceitar.
 
 ## Erros comuns de brasileiros nessa área

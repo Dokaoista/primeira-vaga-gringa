@@ -2,6 +2,7 @@
 trilha: Criativos e idiomas
 inclui: [tradutor, intérprete, localização, revisor, redator, copywriter, editor de vídeo, motion designer, fotógrafo, músico, produtor de áudio, ilustrador, criador de conteúdo]
 atualizado_em: 2026-12
+verificado_em: 2026-12-03
 ---
 
 # Trilha: criativos e idiomas
@@ -30,18 +31,18 @@ atualizado_em: 2026-12
 | Remoto a partir do Brasil (contractor/EOR) | média-alta para localização, UX writing, edição de vídeo, motion, content strategy | Empresas globais contratam por entregável; fuso ajuda com EUA |
 | Relocação com visto patrocinado | baixa | Raramente há patrocínio para criativos; exceções em estúdios de jogos e grandes agências, para perfis sêniores |
 | Freelance / clientes diretos | **alta (é a rota principal)** | Plataformas e agências de tradução contratam freelancers do mundo todo |
-| Outras (estudo, cidadania europeia, transferência interna) | média | Vistos para talento artístico (EUA O-1B, UK *Global Talent* em artes e cultura, visto de freelancer/artista na Alemanha, nômade digital em Portugal e Espanha) exigem renda ou reconhecimento comprovado [verificar requisitos atuais] |
+| Outras (estudo, cidadania europeia, transferência interna) | média | Vistos para talento artístico (EUA O-1B, UK *Global Talent* em artes e cultura, visto de freelancer/artista na Alemanha, nômade digital em Portugal e Espanha) exigem reconhecimento ou renda comprovados: o O-1B é para *extraordinary ability* nas artes (USCIS); o *Global Talent* exige endosso como líder ou potencial líder (gov.uk); freelancer na Alemanha (§ 21 AufenthG) e nômade digital em Portugal e Espanha têm requisitos de renda/meios próprios — confira valores no consulado [verificar valores atuais] |
 
 Honestidade: tradução genérica, redação de blog e ilustração de estoque sofreram forte queda de preço com IA generativa. A renda vem de nichos com responsabilidade e julgamento: tradução jurídica/médica/financeira, transcriação de marketing, localização de jogos, revisão de IA, UX writing, direção criativa. Português brasileiro é um par com demanda real (mercado grande), mas também com muita oferta.
 
 ## Credenciais e regulamentação
 - **Tradução:** a profissão não é regulada na maioria dos países, exceto tradução oficial/juramentada.
   - Tradutor público e intérprete comercial (juramentado) no Brasil é concursado pela Junta Comercial e vale para documentos no Brasil; não vale automaticamente lá fora.
-  - Fora: certificações como ATA *Certification* (EUA, atanet.org), NAATI (Austrália, naati.com.au), CIOL (UK, ciol.org.uk) e tradutor juramentado de cada país (ex.: Alemanha, Espanha) têm regras próprias e geralmente exigem residência ou prova [verificar].
+  - Fora: certificações como ATA *Certification* (EUA, atanet.org), NAATI (Austrália, naati.com.au), CIOL (UK, ciol.org.uk) e tradutor juramentado de cada país (ex.: Alemanha, Espanha) têm regras próprias; em geral exigem aprovação em exame de certificação (ATA e NAATI aplicam provas) e, para juramentado, requisitos definidos por cada país [verificar exigência de residência/nacionalidade no país-alvo].
   - ABRATES (abrates.com.br) é a associação brasileira de referência.
 - **Interpretação de conferência:** formação específica; AIIC (aiic.org) é a referência internacional.
 - **Criativos (vídeo, foto, música, ilustração):** sem licença. Atenção a direitos autorais, licenciamento de música/imagem e contratos de cessão de direitos.
-- **Formalização no Brasil:** para receber do exterior como PJ, verifique se a atividade é permitida no MEI ou exige outro regime [verificar no Portal do Empreendedor (gov.br)]. Exportação de serviços tem tratamento tributário específico — ver arquivo de impostos/contratação.
+- **Formalização no Brasil:** para receber do exterior como PJ, verifique se a atividade está na lista oficial de ocupações permitidas ao MEI (Anexo XI da Resolução CGSN 140/2018, no Portal do Simples Nacional) ou exige outro regime. Ex.: fotógrafo, cantor/músico e professor particular constam da lista; tradutor não. Exportação de serviços tem tratamento tributário específico — ver arquivo de impostos/contratação.
 
 ## Palavras-chave para LinkedIn e currículo
 - Tradução/localização: EN>PT-BR, transcreation, MTPE, LQA (*linguistic quality assurance*), style guide, glossary, terminology management, CAT tools (Trados Studio, memoQ — pagos; Phrase, Smartcat), i18n, game localization, subtitling (Subtitle Edit, gratuito).

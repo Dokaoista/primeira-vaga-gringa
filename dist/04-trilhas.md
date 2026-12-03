@@ -28,18 +28,18 @@
 | Remoto a partir do Brasil (contractor/EOR) | média-alta para localização, UX writing, edição de vídeo, motion, content strategy | Empresas globais contratam por entregável; fuso ajuda com EUA |
 | Relocação com visto patrocinado | baixa | Raramente há patrocínio para criativos; exceções em estúdios de jogos e grandes agências, para perfis sêniores |
 | Freelance / clientes diretos | **alta (é a rota principal)** | Plataformas e agências de tradução contratam freelancers do mundo todo |
-| Outras (estudo, cidadania europeia, transferência interna) | média | Vistos para talento artístico (EUA O-1B, UK *Global Talent* em artes e cultura, visto de freelancer/artista na Alemanha, nômade digital em Portugal e Espanha) exigem renda ou reconhecimento comprovado [verificar requisitos atuais] |
+| Outras (estudo, cidadania europeia, transferência interna) | média | Vistos para talento artístico (EUA O-1B, UK *Global Talent* em artes e cultura, visto de freelancer/artista na Alemanha, nômade digital em Portugal e Espanha) exigem reconhecimento ou renda comprovados: o O-1B é para *extraordinary ability* nas artes (USCIS); o *Global Talent* exige endosso como líder ou potencial líder (gov.uk); freelancer na Alemanha (§ 21 AufenthG) e nômade digital em Portugal e Espanha têm requisitos de renda/meios próprios — confira valores no consulado [verificar valores atuais] |
 
 Honestidade: tradução genérica, redação de blog e ilustração de estoque sofreram forte queda de preço com IA generativa. A renda vem de nichos com responsabilidade e julgamento: tradução jurídica/médica/financeira, transcriação de marketing, localização de jogos, revisão de IA, UX writing, direção criativa. Português brasileiro é um par com demanda real (mercado grande), mas também com muita oferta.
 
 ### Credenciais e regulamentação
 - **Tradução:** a profissão não é regulada na maioria dos países, exceto tradução oficial/juramentada.
   - Tradutor público e intérprete comercial (juramentado) no Brasil é concursado pela Junta Comercial e vale para documentos no Brasil; não vale automaticamente lá fora.
-  - Fora: certificações como ATA *Certification* (EUA, atanet.org), NAATI (Austrália, naati.com.au), CIOL (UK, ciol.org.uk) e tradutor juramentado de cada país (ex.: Alemanha, Espanha) têm regras próprias e geralmente exigem residência ou prova [verificar].
+  - Fora: certificações como ATA *Certification* (EUA, atanet.org), NAATI (Austrália, naati.com.au), CIOL (UK, ciol.org.uk) e tradutor juramentado de cada país (ex.: Alemanha, Espanha) têm regras próprias; em geral exigem aprovação em exame de certificação (ATA e NAATI aplicam provas) e, para juramentado, requisitos definidos por cada país [verificar exigência de residência/nacionalidade no país-alvo].
   - ABRATES (abrates.com.br) é a associação brasileira de referência.
 - **Interpretação de conferência:** formação específica; AIIC (aiic.org) é a referência internacional.
 - **Criativos (vídeo, foto, música, ilustração):** sem licença. Atenção a direitos autorais, licenciamento de música/imagem e contratos de cessão de direitos.
-- **Formalização no Brasil:** para receber do exterior como PJ, verifique se a atividade é permitida no MEI ou exige outro regime [verificar no Portal do Empreendedor (gov.br)]. Exportação de serviços tem tratamento tributário específico — ver arquivo de impostos/contratação.
+- **Formalização no Brasil:** para receber do exterior como PJ, verifique se a atividade está na lista oficial de ocupações permitidas ao MEI (Anexo XI da Resolução CGSN 140/2018, no Portal do Simples Nacional) ou exige outro regime. Ex.: fotógrafo, cantor/músico e professor particular constam da lista; tradutor não. Exportação de serviços tem tratamento tributário específico — ver arquivo de impostos/contratação.
 
 ### Palavras-chave para LinkedIn e currículo
 - Tradução/localização: EN>PT-BR, transcreation, MTPE, LQA (*linguistic quality assurance*), style guide, glossary, terminology management, CAT tools (Trados Studio, memoQ — pagos; Phrase, Smartcat), i18n, game localization, subtitling (Subtitle Edit, gratuito).
@@ -108,19 +108,19 @@ Honestidade: tradução genérica, redação de blog e ilustração de estoque s
 | No Brasil | Em inglês (júnior → sênior) | Observação |
 |---|---|---|
 | Analista de dados | Data Analyst, Product Analyst, Business Analyst | "Business Analyst" lá fora pode ser levantamento de requisitos, não dados; leia a descrição |
-| Analista de BI | BI Analyst, BI Developer, Analytics Engineer | Analytics Engineer = modelagem com SQL/dbt; está em alta [verificar] |
+| Analista de BI | BI Analyst, BI Developer, Analytics Engineer | Analytics Engineer = modelagem com SQL/dbt; título relativamente recente — confira a demanda em vagas do país-alvo |
 | Cientista de dados | Data Scientist (Product/Analytics ou Machine Learning) | Em big tech, "Data Scientist" muitas vezes é analytics com estatística e experimentos, não modelos |
 | Engenheiro de dados | Data Engineer (Junior → Senior → Staff) | Mais próximo de engenharia de software; mais vagas remotas que DS |
-| Engenheiro de ML / IA | Machine Learning Engineer, ML Ops Engineer, AI Engineer, Applied Scientist | "AI Engineer" (aplicações com LLM) é título novo e sem definição estável [verificar] |
+| Engenheiro de ML / IA | Machine Learning Engineer, ML Ops Engineer, AI Engineer, Applied Scientist | "AI Engineer" (aplicações com LLM): o escopo muda muito de empresa para empresa — leia a descrição da vaga |
 | Pesquisador | Research Scientist | Costuma exigir doutorado e publicações |
 
 ### Viabilidade por rota
 | Rota | Viabilidade | Por quê |
 |---|---|---|
 | Remoto a partir do Brasil (contractor/EOR) | alta (engenharia de dados, analytics engineer), média (analista, DS) | Engenharia de dados é trabalho bem definido e assíncrono. Analista e DS dependem de contexto de negócio e comunicação, empresas preferem fuso e inglês fortes |
-| Relocação com visto patrocinado | média | Ocupações de dados/TI aparecem em listas de ocupações qualificadas em vários países [verificar lista vigente]. Mais fácil para engenheiro de dados/ML com diploma em exatas |
+| Relocação com visto patrocinado | média | Ocupações de dados/TI aparecem em listas de ocupações qualificadas (ex.: Irlanda lista analistas e estatísticos especializados em *big data analytics* na Critical Skills Occupations List; Reino Unido inclui *data engineers* nas ocupações elegíveis ao Skilled Worker). Confira a lista vigente do país-alvo. Mais fácil para engenheiro de dados/ML com diploma em exatas |
 | Freelance / clientes diretos | média-baixa | Funciona para dashboards (Power BI/Looker), pipelines pequenos, automação; projetos de DS "de ponta a ponta" por freelance são raros e mal definidos |
-| Outras | variável | Mestrado no exterior em Data Science/estatística é rota comum para relocação (e cara). Transferência interna em multinacional. Cidadania europeia por descendência remove a barreira do visto (regras italianas mudaram em 2025 [verificar]) |
+| Outras | variável | Mestrado no exterior em Data Science/estatística é rota comum para relocação (e cara). Transferência interna em multinacional. Cidadania europeia por descendência remove a barreira do visto (na Itália, o Decreto-Lei 36/2025, convertido na Lei 74/2025, limitou o reconhecimento para quem nasceu fora e tem outra cidadania — ver esteri.it) |
 
 Honestidade: "cientista de dados júnior" remoto internacional é uma das buscas mais disputadas. Se a pessoa é iniciante, o caminho mais realista costuma ser analista ou engenheiro de dados primeiro.
 
@@ -147,7 +147,7 @@ Honestidade: "cientista de dados júnior" remoto internacional é uma das buscas
 
 ### Onde estão as vagas
 - LinkedIn (filtro remoto + "Latin America"), Wellfound, We Work Remotely, Remotive, Himalayas.
-- Plataformas de talento: Toptal, Turing, Arc.dev [verificar quais seguem ativas para Brasil].
+- Plataformas de talento: Toptal, Turing, Arc.dev (confira no site de cada uma se seguem aceitando profissionais do Brasil).
 - Relocação: Relocate.me, Landing.jobs, Make it in Germany.
 - Comunidades: dbt Community (Slack), Locally Optimistic (comunidade de analytics), meetups de dados, Kaggle.
 - Salários de referência: levels.fyi (bom para DS/DE em tech), Glassdoor.
@@ -215,14 +215,14 @@ Honestidade: "cientista de dados júnior" remoto internacional é uma das buscas
 | Rota | Viabilidade | Por quê |
 |---|---|---|
 | Remoto a partir do Brasil (contractor/EOR) | média (product designer pleno/sênior), baixa (júnior) | Há demanda por designers latinos em fuso dos EUA, mas o mercado ficou saturado após as demissões de 2022–2023 e cada vaga recebe muitas candidaturas. Inglês falado conta muito (apresentação de trabalho, *critique*) |
-| Relocação com visto patrocinado | baixa | Design raramente está em listas de ocupações em falta [verificar por país]; empresa precisa justificar visto e atingir salário mínimo exigido. Acontece em big tech e empresas maiores, para sênior |
+| Relocação com visto patrocinado | baixa | Design raramente está em listas de ocupações em falta (exceções pontuais: a Critical Skills Occupations List da Irlanda inclui *web design and development professionals* e funções de design em animação 2D/3D); confira a lista do país-alvo; empresa precisa justificar visto e atingir salário mínimo exigido. Acontece em big tech e empresas maiores, para sênior |
 | Freelance / clientes diretos | média-alta (gráfico, motion, branding), média (UX) | Brasileiros têm boa reputação em design visual e motion. Behance/Dribbble geram clientes. UX freelance exige mais vendas e contexto |
-| Outras | variável | Mestrado em design/HCI no exterior; transferência interna; cidadania europeia por descendência remove barreira de visto (regras italianas mudaram em 2025 [verificar]) |
+| Outras | variável | Mestrado em design/HCI no exterior; transferência interna; cidadania europeia por descendência remove barreira de visto (na Itália, o Decreto-Lei 36/2025, convertido na Lei 74/2025, limitou o reconhecimento para quem nasceu fora e tem outra cidadania — ver esteri.it) |
 
 ### Credenciais e regulamentação
 - Design não é profissão regulamentada nos destinos comuns. Não há licença nem registro obrigatório.
 - Diploma importa pouco para contratação (portfólio decide), mas importa para **visto**: muitos vistos qualificados exigem diploma superior reconhecido. Designer sem diploma tem rota de relocação ainda mais estreita.
-- Acessibilidade: conhecer WCAG é cada vez mais exigido (na UE, a Lei Europeia de Acessibilidade passou a valer em 2025 para vários produtos digitais [verificar escopo]).
+- Acessibilidade: conhecer WCAG é cada vez mais exigido (na UE, a Lei Europeia de Acessibilidade — Diretiva (UE) 2019/882 — vale desde 28/06/2025 para produtos e serviços como e-commerce, serviços bancários ao consumidor, e-books, comunicações eletrônicas e sites/apps de transporte; microempresas prestadoras de serviços ficam isentas).
 - Certificados de UX (inclusive os mais divulgados) não são exigência e pesam pouco.
 
 ### Palavras-chave para LinkedIn e currículo
@@ -310,21 +310,21 @@ Honestidade: "cientista de dados júnior" remoto internacional é uma das buscas
 | Rota | Viabilidade | Por quê |
 |---|---|---|
 | Remoto a partir do Brasil (contractor/EOR) | alta para instructional design, L&D, curriculum development; média para português/espanhol online | ID corporativo tem demanda global e é feito por entregáveis; aulas online pagam por hora e a plataforma fica com parte |
-| Relocação com visto patrocinado | baixa-média | Professor de escola regular exige licença local e idioma do país; alguns países com falta de professores (UK em matemática/ciências, por exemplo) recrutam fora [verificar]. Escolas internacionais contratam, mas preferem experiência com currículo IB/britânico/americano |
+| Relocação com visto patrocinado | baixa-média | Professor de escola regular exige licença local e idioma do país; alguns países com falta de professores recrutam fora; na Inglaterra, há incentivo de retenção para quem ensina química, computação, matemática ou física, mas a vaga precisa oferecer patrocínio de visto (getintoteaching.education.gov.uk). Escolas internacionais contratam, mas preferem experiência com currículo IB/britânico/americano |
 | Freelance / clientes diretos | média | Aulas particulares de português para estrangeiros, preparação para Celpe-Bras, ID por projeto |
-| Outras (estudo, cidadania europeia, transferência interna) | média | Programas de intercâmbio docente (ex.: J-1 de professor nos EUA, via patrocinadores autorizados) [verificar elegibilidade]; mestrado em educação/TESOL no destino |
+| Outras (estudo, cidadania europeia, transferência interna) | média | Programas de intercâmbio docente (ex.: J-1 de professor nos EUA, via patrocinadores autorizados: exige estar habilitado a lecionar no Brasil, ter 2 anos de docência em tempo integral, diploma equivalente a bacharelado americano e inglês suficiente — 22 CFR 62.24); mestrado em educação/TESOL no destino |
 
-Honestidade: ensinar inglês no exterior sendo não-nativo é possível, mas vários países asiáticos exigem passaporte de país anglófono para o visto de professor de inglês [verificar país a país]. Ensinar português/espanhol online sozinho raramente vira renda alta; combine com nicho (português para negócios, preparação Celpe-Bras, crianças de famílias brasileiras no exterior — POLH/português como língua de herança).
+Honestidade: ensinar inglês no exterior sendo não-nativo é possível, mas alguns países asiáticos exigem cidadania de país anglófono para professor de inglês (ex.: o programa público EPIK, da Coreia do Sul, aceita só cidadãos de Austrália, Canadá, Irlanda, Nova Zelândia, Reino Unido, EUA e África do Sul, com exceção para a Índia) — confira país a país. Ensinar português/espanhol online sozinho raramente vira renda alta; combine com nicho (português para negócios, preparação Celpe-Bras, crianças de famílias brasileiras no exterior — POLH/português como língua de herança).
 
 ### Credenciais e regulamentação
 - **Escolas regulares no exterior:** licença de professor do destino.
-  - Reino Unido: *Qualified Teacher Status* (QTS); existe rota para professores formados fora (serviço "Apply for QTS" do governo) [verificar se o Brasil é elegível e requisitos atuais em gov.uk].
+  - Reino Unido: *Qualified Teacher Status* (QTS); existe rota para professores formados fora (serviço "Apply for QTS" do governo). Desde 09/09/2026 o serviço só aceita países com regulador nacional que confirme o status profissional do professor; exige diploma equivalente ao do Reino Unido (verificado pela UK ENIC) e ao menos 1 ano letivo de docência após a habilitação [verificar se o Brasil é elegível em gov.uk]. Alternativa: *assessment only QTS* (2 anos de docência + graduação, avaliação no local de trabalho, pago a um provedor). QTS não garante vaga nem visto.
   - EUA: licença por estado (cada *Department of Education*); visto J-1 de professor por patrocinadores designados (j1visa.state.gov).
-  - Portugal: habilitação profissional para docência com reconhecimento do grau (DGES) e eventual exigência de mestrado em ensino [verificar].
+  - Portugal: habilitação profissional para docência com reconhecimento do grau (IES — iesuperior.pt, que substituiu a DGES) e eventual exigência de mestrado em ensino [verificar].
   - Alemanha: reconhecimento pelo estado (Land), geralmente exige duas disciplinas e alemão avançado (ver anerkennung-in-deutschland.de).
   - Austrália: registro na autoridade de professores do estado + *skills assessment* do AITSL (aitsl.edu.au) para visto.
 - **ESL/TEFL:** não há licença governamental; certificados mais aceitos são CELTA (Cambridge, pago) e Trinity CertTESOL (pago). TEFL online de poucas horas pesa pouco. Proficiência comprovada (ex.: C2 Proficiency ou IELTS alto) ajuda não-nativos.
-- **Português como língua estrangeira:** não exige licença; formação em Letras e experiência com Celpe-Bras (aplicador/avaliador) dão credibilidade. Instituto Camões (Portugal) e Itamaraty/rede de ensino do Brasil no exterior oferecem leitorados e vagas pontuais [verificar].
+- **Português como língua estrangeira:** não exige licença; formação em Letras e experiência com Celpe-Bras (aplicador/avaliador) dão credibilidade. O Instituto Camões (Portugal) mantém leitores de português em universidades estrangeiras e publica processos de recrutamento (instituto-camoes.pt); do lado brasileiro, a diplomacia cultural do Itamaraty fica no Instituto Guimarães Rosa — confira leitorados, vagas e se aceitam brasileiros [verificar].
 - **Instructional design:** sem licença. Certificações de mercado (ATD CPTD, pago) são opcionais; portfólio pesa mais.
 
 ### Palavras-chave para LinkedIn e currículo
@@ -376,7 +376,7 @@ Honestidade: ensinar inglês no exterior sendo não-nativo é possível, mas vá
 - J-1 (EUA): https://j1visa.state.gov
 - AITSL (Austrália): https://www.aitsl.edu.au
 - Anerkennung (Alemanha): https://www.anerkennung-in-deutschland.de
-- DGES (Portugal): https://www.dges.gov.pt · Instituto Camões: https://www.instituto-camoes.pt
+- IES (Portugal, ex-DGES): https://iesuperior.pt · Instituto Camões: https://www.instituto-camoes.pt
 - Cambridge English (CELTA): https://www.cambridgeenglish.org · Trinity College London: https://www.trinitycollege.com
 - Celpe-Bras (Inep): https://www.gov.br/inep
 - International Baccalaureate: https://www.ibo.org · ATD: https://www.td.org
@@ -396,7 +396,7 @@ Honestidade: ensinar inglês no exterior sendo não-nativo é possível, mas vá
 | Orçamentista | Cost Estimator / Quantity Surveyor (UK/AU/IE) | QS é profissão própria nesses países |
 | Projetista / desenhista | CAD Technician / Drafter / BIM Modeler → BIM Coordinator → BIM Manager | Muito mais remotável que engenharia de campo |
 | Engenheiro mecânico | Mechanical Engineer / Design Engineer / Maintenance Engineer | |
-| Engenheiro eletricista | Electrical Engineer / Power Systems Engineer / Controls Engineer | Renováveis e redes de energia em alta [verificar] |
+| Engenheiro eletricista | Electrical Engineer / Power Systems Engineer / Controls Engineer | Renováveis e redes de energia são nichos a pesquisar no destino |
 | Engenheiro de produção | Manufacturing / Industrial / Process Improvement Engineer | Lean, Six Sigma |
 | Engenheiro químico | Process Engineer / Chemical Engineer | |
 | Engenheiro de petróleo | Petroleum / Reservoir / Drilling / Completions Engineer | Mercado cíclico |
@@ -406,23 +406,23 @@ Honestidade: ensinar inglês no exterior sendo não-nativo é possível, mas vá
 | Rota | Viabilidade | Por quê |
 |---|---|---|
 | Remoto a partir do Brasil (contractor/EOR) | média para CAD/BIM, orçamento, modelagem/cálculo e design de renováveis; baixa para obra, manutenção e chão de fábrica | Projeto pode ser feito remoto, mas a assinatura/responsabilidade técnica fica com engenheiro licenciado local |
-| Relocação com visto patrocinado | média | Engenharia aparece com frequência em listas de ocupações qualificadas (Austrália, Canadá, Alemanha, Irlanda) [verificar lista atual]; Blue Card na Alemanha é rota comum, mas o idioma alemão pesa no dia a dia |
+| Relocação com visto patrocinado | média | Na Irlanda, engenheiros civis, mecânicos, eletricistas, químicos e outros estão na *Critical Skills Occupations List* (enterprise.gov.ie, conferido em 03/12/2026); Austrália, Canadá e Alemanha têm listas próprias que mudam [verificar lista atual]; Blue Card na Alemanha é rota comum, mas o idioma alemão pesa no dia a dia |
 | Freelance / clientes diretos | baixa-média | Funciona para BIM/CAD e cálculo como subcontratado de escritórios; difícil conquistar cliente final estrangeiro |
 | Outras (estudo, cidadania europeia, transferência interna) | alta para transferência interna | Multinacionais de energia, mineração, construção e indústria transferem engenheiros; mestrado no destino ajuda a "zerar" o reconhecimento |
 
-Petróleo: rotas offshore em regime de escala existem (Mar do Norte, Oriente Médio, Guiana, África) [verificar demanda atual], mas dependem de ciclo de preço e de experiência prévia na Petrobras/operadoras/prestadoras.
+Petróleo: rotas offshore em regime de escala existem (Mar do Norte, Oriente Médio, Guiana, África); a demanda oscila, e elas dependem de ciclo de preço e de experiência prévia na Petrobras/operadoras/prestadoras.
 
 ### Credenciais e regulamentação
 Distinção fundamental: **trabalhar como engenheiro** vs. **assinar projeto/usar título protegido**. Em muitos países você pode ser contratado sem licença, trabalhando sob supervisão de alguém licenciado; a licença é necessária para assumir responsabilidade legal e para crescer.
 
-- **Brasil e acordos:** o diploma brasileiro de engenharia (5 anos, registro CREA) não faz parte do *Washington Accord* [verificar em ieagreements.org], então a avaliação é caso a caso na maioria dos países.
-- **Portugal:** Ordem dos Engenheiros (ordemengenheiros.pt) tem acordo de reciprocidade com o CONFEA (confea.org.br), facilitando a inscrição de engenheiros registrados no CREA [verificar condições atuais]. Reconhecimento do grau via DGES quando necessário.
+- **Brasil e acordos:** o diploma brasileiro de engenharia (5 anos, registro CREA) não faz parte do *Washington Accord* — o Brasil não está entre os signatários plenos nem provisórios (internationalengineeringalliance.org, conferido em 03/12/2026) —, então a avaliação é caso a caso na maioria dos países.
+- **Portugal:** Ordem dos Engenheiros (ordemdosengenheiros.pt) e CONFEA (confea.org.br) têm acordo de reciprocidade. Um novo Termo de Reciprocidade foi assinado em 26/11/2026: vale para brasileiros com registro ativo no CREA e graduação de pelo menos 3.600 horas, sem reanálise curricular caso a caso, e prazo máximo de 30 dias para o registro; entra em vigor após aprovação interna nas duas entidades e substitui os termos de 2015 e 2024 (confea.org.br, notícia de 02/12/2026) — confira se já está em vigor. É preciso manter o registro ativo no CREA. Reconhecimento acadêmico do grau, quando necessário, é feito pelo IES (iesuperior.pt), que substituiu a DGES.
 - **Estados Unidos:** licença PE (*Professional Engineer*) é estadual; caminho via avaliação de diploma, prova FE, experiência supervisionada e prova PE (ncees.org). Muitos empregos não exigem PE no início.
-- **Canadá:** "Engineer" é título protegido; licença P.Eng pela entidade da província (ex.: PEO em Ontário), podendo exigir provas acadêmicas e experiência canadense [verificar]. Engineers Canada (engineerscanada.ca) explica o processo.
-- **Austrália:** Engineers Australia (engineersaustralia.org.au) faz o *skills assessment* para visto; para diploma fora dos acordos, via *Competency Demonstration Report* (CDR) [verificar].
+- **Canadá:** "Engineer" é título protegido; licença P.Eng pela entidade da província (ex.: PEO em Ontário), com critérios gerais de formação (curso acreditado pelo CEAB ou equivalente — quem não tem pode ter de fazer provas acadêmicas), experiência exigida pela província, prova de prática profissional (PPE/NPPE), idoneidade e idioma. No Ontário, a PEO avalia a experiência por competências (CBA). Engineers Canada (engineerscanada.ca) explica o processo.
+- **Austrália:** Engineers Australia (engineersaustralia.org.au) faz o *skills assessment* para visto; para diploma não acreditado (fora dos acordos, caso do Brasil), via *Competency Demonstration Report* (CDR).
 - **Reino Unido:** título *Chartered Engineer* (CEng) pelo Engineering Council (engc.org.uk) via instituição (ICE, IMechE, IET, IChemE). Não é obrigatório para trabalhar, mas pesa em carreira.
 - **Irlanda:** Engineers Ireland (engineersireland.ie) concede *Chartered Engineer*.
-- **Alemanha:** título "Ingenieur" é protegido por lei estadual; reconhecimento via anerkennung-in-deutschland.de. Blue Card exige diploma reconhecido ou comparável (consultar base anabin) [verificar].
+- **Alemanha:** título "Ingenieur" é protegido por lei estadual; reconhecimento via anerkennung-in-deutschland.de. Blue Card exige diploma alemão, estrangeiro reconhecido ou comparável a um alemão (§ 18 e § 18g AufenthG); a base anabin (anabin.kmk.org) mostra como o diploma e a instituição são avaliados.
 - Tempo e custo: avaliações e provas levam de meses a anos e têm taxas — consulte cada órgão.
 
 ### Palavras-chave para LinkedIn e currículo
@@ -474,10 +474,10 @@ Distinção fundamental: **trabalhar como engenheiro** vs. **assinar projeto/usa
 - Mirar só cargo sênior: aceitar entrada um nível abaixo para ganhar experiência local é comum.
 
 ### Fontes
-- CONFEA: https://www.confea.org.br · Ordem dos Engenheiros: https://www.ordemengenheiros.pt · DGES: https://www.dges.gov.pt
+- CONFEA: https://www.confea.org.br · Ordem dos Engenheiros: https://www.ordemdosengenheiros.pt · IES (ex-DGES): https://iesuperior.pt
 - NCEES: https://ncees.org · Engineers Canada: https://engineerscanada.ca · Engineers Australia: https://www.engineersaustralia.org.au
 - Engineering Council (UK): https://www.engc.org.uk · Engineers Ireland: https://www.engineersireland.ie
-- International Engineering Alliance (Washington Accord): https://www.ieagreements.org
+- International Engineering Alliance (Washington Accord): https://www.internationalengineeringalliance.org
 - Anerkennung: https://www.anerkennung-in-deutschland.de · Make it in Germany: https://www.make-it-in-germany.com
 
 ---
@@ -502,15 +502,15 @@ Distinção fundamental: **trabalhar como engenheiro** vs. **assinar projeto/usa
 | Rota | Viabilidade | Por quê |
 |---|---|---|
 | Remoto a partir do Brasil (contractor/EOR) | média (FP&A, bookkeeping em US GAAP/IFRS, contabilidade para empresa com operação no Brasil), baixa (AP/AR) | FP&A e bookkeeping funcionam remoto. AP/AR concorre com centros na Índia e Filipinas, com pagamento baixo. Empresas estrangeiras com subsidiária no Brasil precisam de quem entenda os dois lados |
-| Relocação com visto patrocinado | média (auditoria/contabilidade em alguns países), baixa (demais) | Contabilidade aparece historicamente em listas de ocupações qualificadas de Austrália, Canadá e Nova Zelândia [verificar lista vigente]; na Austrália exige avaliação de qualificação (*skills assessment*) por órgão contábil [verificar]. Sem certificação local, a rota é estreita |
+| Relocação com visto patrocinado | média (auditoria/contabilidade em alguns países), baixa (demais) | A Critical Skills Occupations List da Irlanda inclui contadores *chartered/certified* e especialistas em tributos (com especialização em tax, compliance, regulação, solvência ou gestão financeira). Contabilidade aparece historicamente em listas de Austrália, Canadá e Nova Zelândia [verificar lista vigente]. Na Austrália, o visto qualificado exige avaliação de qualificação (*skills assessment*) por órgão contábil autorizado (ex.: CPA Australia, para *Accountant (General)*, *Management Accountant* e outras). Sem certificação local, a rota é estreita |
 | Freelance / clientes diretos | média (bookkeeping, consultoria financeira para pequenas empresas) | Clientes pequenos dos EUA/Reino Unido/Austrália contratam bookkeepers remotos via Upwork e indicação; exige dominar QuickBooks/Xero e regras locais básicas |
-| Outras | média-alta para quem está em Big Four ou multinacional | Transferência interna/secondment é a rota mais comum na área. Centros de serviços compartilhados (SSC) no Brasil são porta de entrada. Cidadania europeia por descendência remove barreira de visto (regras italianas mudaram em 2025 [verificar]) |
+| Outras | média-alta para quem está em Big Four ou multinacional | Transferência interna/secondment é a rota mais comum na área. Centros de serviços compartilhados (SSC) no Brasil são porta de entrada. Cidadania europeia por descendência remove barreira de visto (na Itália, o Decreto-Lei 36/2025, convertido na Lei 74/2025, limitou o reconhecimento para quem nasceu fora e tem outra cidadania — ver esteri.it) |
 
 ### Credenciais e regulamentação
 - **O registro no CRC (Conselho Regional de Contabilidade) e o Exame de Suficiência do CFC não valem fora do Brasil.** Servem para atuar no Brasil (inclusive em vagas sobre a operação brasileira).
 - O que é regulamentado lá fora é principalmente: assinar auditoria externa (*statutory audit*), usar títulos protegidos (CPA, Chartered Accountant) e, em alguns lugares, representar clientes perante o fisco. **FP&A, bookkeeping, AP/AR, controladoria e auditoria interna em geral não exigem licença.**
-- **US CPA** (AICPA/NASBA, licença por estado): exige formação mínima em horas de crédito, prova em 4 partes e experiência; regras variam por estado e algumas mudaram recentemente para aceitar caminhos alternativos [verificar estado-alvo]. Diploma brasileiro passa por avaliação (ex.: NASBA International Evaluation Services). A prova é aplicada em alguns países fora dos EUA [verificar se o Brasil está incluído]. Caro e longo, mas é a credencial mais reconhecida para mercado americano.
-- **ACCA** (Reino Unido, aceita globalmente): pode ser feita do Brasil, com isenções para quem tem graduação em contábeis [verificar isenções]; forte em Europa, Oriente Médio, Ásia e em multinacionais. Exige experiência prática para membership.
+- **US CPA** (AICPA/NASBA, licença por estado): exige formação mínima em horas de crédito, prova em 4 partes e experiência; regras variam por estado e vários estados estão adotando novos caminhos de licenciamento, com outras combinações de formação e experiência (a NASBA mantém a lista — confira o estado-alvo). Diploma brasileiro passa por avaliação (ex.: NASBA International Evaluation Services). A prova também é aplicada fora dos EUA, inclusive no Brasil (lista de locais internacionais da NASBA). Caro e longo, mas é a credencial mais reconhecida para mercado americano.
+- **ACCA** (Reino Unido, aceita globalmente): pode ser feita do Brasil, com possíveis isenções de provas conforme a graduação (confira a sua no *Exemptions calculator* da ACCA); forte em Europa, Oriente Médio, Ásia e em multinacionais. Exige experiência prática para membership.
 - **CIMA** (contabilidade gerencial, ligada à AICPA & CIMA, título CGMA): boa para FP&A e controladoria.
 - **Outras:** CMA (IMA, EUA, contabilidade gerencial), CIA (IIA, auditoria interna), CISA (ISACA, auditoria de TI), CFA (investimentos, não contabilidade), ICAEW (Chartered Accountant, Reino Unido), CPA Canada e CPA Australia / CA ANZ para esses países. Todas pagas.
 - **Vantagem brasileira:** o Brasil adota IFRS (via CPCs) — experiência em IFRS é transferível para Europa e boa parte do mundo. Para EUA, aprenda as diferenças para US GAAP.
@@ -604,9 +604,9 @@ Distinção fundamental: **trabalhar como engenheiro** vs. **assinar projeto/usa
 | Rota | Viabilidade | Por quê |
 |---|---|---|
 | Remoto a partir do Brasil (contractor/EOR) | média (performance, SEO técnico, marketing ops, lifecycle), baixa (conteúdo e social em inglês) | Funções técnicas e de dados funcionam bem remoto; conteúdo/social para mercado americano ou europeu costuma exigir falante nativo. **Exceção forte:** empresas estrangeiras vendendo para Brasil/América Latina contratam brasileiros para marketing em português |
-| Relocação com visto patrocinado | baixa | Marketing raramente aparece em listas de ocupações em falta [verificar por país]; empresa precisa justificar o visto e atingir salário mínimo exigido. Mais viável em hubs com vagas para mercado lusófono/latino (Lisboa, Dublin, Barcelona, Miami) |
+| Relocação com visto patrocinado | baixa | Marketing raramente aparece em listas de ocupações em falta (exceção pontual: a Critical Skills Occupations List da Irlanda inclui especialistas em marketing internacional focados em estratégia de produto em farma, dispositivos médicos, software B2B e SaaS); confira a lista do país-alvo; empresa precisa justificar o visto e atingir salário mínimo exigido. Mais viável em hubs com vagas para mercado lusófono/latino (Lisboa, Dublin, Barcelona, Miami) |
 | Freelance / clientes diretos | média-alta | Mídia paga, SEO, automação de e-mail e conteúdo em português/espanhol têm demanda de agências e empresas estrangeiras; é a área com mais concorrência global (Upwork etc.) |
-| Outras | variável | Transferência interna em multinacional; cidadania europeia por descendência remove barreira de visto (regras italianas mudaram em 2025 [verificar]); mestrado/MBA no exterior |
+| Outras | variável | Transferência interna em multinacional; cidadania europeia por descendência remove barreira de visto (na Itália, o Decreto-Lei 36/2025, convertido na Lei 74/2025, limitou o reconhecimento para quem nasceu fora e tem outra cidadania — ver esteri.it); mestrado/MBA no exterior |
 
 ### Credenciais e regulamentação
 - Marketing não é regulamentado nos destinos comuns; não há licença.
@@ -670,7 +670,7 @@ Distinção fundamental: **trabalhar como engenheiro** vs. **assinar projeto/usa
 - Google Skillshop: https://skillshop.withgoogle.com
 - Google Search Central (documentação de SEO): https://developers.google.com/search/docs
 - HubSpot Academy: https://academy.hubspot.com
-- Meta Blueprint [verificar caminho atual]: https://www.facebook.com/business/learn
+- Meta Blueprint (cursos e Meta Certification): https://www.facebookblueprint.com
 - FTC (EUA, publicidade e CAN-SPAM): https://www.ftc.gov
 - GDPR / Comissão Europeia: https://commission.europa.eu
 - O*NET: https://www.onetonline.org
@@ -706,17 +706,17 @@ Distinção fundamental: **trabalhar como engenheiro** vs. **assinar projeto/usa
 | Freelance / clientes diretos | nula sem residência | Precisa de visto e licença local |
 | Outras (estudo, cidadania europeia, transferência interna) | **alta com cidadania europeia** | Com passaporte europeu (italiano, português, espanhol etc. por descendência) a pessoa trabalha legalmente na UE; muitos brasileiros começam em construção/hospitalidade em Portugal, Irlanda, Itália |
 
-Honestidade: (1) Salários de ofícios em Portugal e sul da Europa são baixos e o custo de vida subiu [verificar]. (2) Países anglófonos pagam bem por ofícios, mas o caminho legal é longo: avaliação, inglês, às vezes estudo local. (3) **Golpes são comuns** nessa área: "agência" que cobra para arrumar emprego e visto, promessa de "visto de trabalho garantido", entrada como turista para trabalhar. Trabalhar com visto de turista é ilegal e pode gerar deportação e proibição de entrada.
+Honestidade: (1) Compare salário e custo de vida do destino antes de decidir — em Portugal e no sul da Europa, faça essa conta com cuidado antes de pedir demissão. (2) Países anglófonos pagam bem por ofícios, mas o caminho legal é longo: avaliação, inglês, às vezes estudo local. (3) **Golpes são comuns** nessa área: "agência" que cobra para arrumar emprego e visto, promessa de "visto de trabalho garantido", entrada como turista para trabalhar. Trabalhar com visto de turista é ilegal e pode gerar deportação e proibição de entrada.
 
 ### Credenciais e regulamentação
 - **Brasil:** certificados SENAI, cursos técnicos e carteira assinada com função registrada são a base de prova de experiência. Guarde CTPS, contracheques, cartas de empregadores com descrição de tarefas e horas.
-- **Austrália:** *skills assessment* pela Trades Recognition Australia (TRA) ou VETASSESS (cozinha e outras) [verificar órgão por ocupação]; ocupações elegíveis em listas oficiais que mudam [verificar em immi.homeaffairs.gov.au]. Eletricistas e encanadores ainda precisam de licença do estado após chegar.
+- **Austrália:** *skills assessment* pelo órgão avaliador indicado para cada ocupação na lista oficial (ex.: Trades Recognition Australia — TRA — ou VETASSESS); as ocupações elegíveis estão em listas que mudam (CSOL, MLTSSL, STSOL, ROL) — confira ocupação, lista e órgão avaliador em immi.homeaffairs.gov.au. Eletricistas e encanadores ainda precisam de licença do estado após chegar.
 - **Canadá:** ofícios regulados por província; selo interprovincial *Red Seal* (red-seal.ca). Express Entry tem programa para *skilled trades* (Federal Skilled Trades) e há programas provinciais (PNP) [verificar critérios em canada.ca]. Muitos ofícios exigem *Certificate of Qualification* provincial.
-- **Nova Zelândia:** listas de escassez e registro em órgãos como o Electrical Workers Registration Board [verificar] (immigration.govt.nz).
-- **Alemanha:** ofícios equivalem a *Ausbildung*; o Brasil não tem sistema equivalente, então o reconhecimento é frequentemente parcial e exige complemento [verificar caso a caso em anerkennung-in-deutschland.de]. Alemão é praticamente obrigatório. Há rotas de busca de trabalho como o *Chancenkarte* (cartão de oportunidade) [verificar vigência em make-it-in-germany.com].
-- **Reino Unido:** o *Skilled Worker visa* exige ocupação elegível com nível mínimo; muitos ofícios e o visto de cuidador para recrutamento no exterior foram restringidos em mudanças recentes [verificar lista atual em gov.uk].
-- **Irlanda:** *General Employment Permit* com lista de ocupações inelegíveis; algumas funções de construção e cozinha (chef) entraram e saíram de listas [verificar em enterprise.gov.ie].
-- **EUA:** H-2B (temporário não agrícola) e H-2A (agrícola) dependem de o país estar na lista de elegíveis do ano e de empregador peticionário [verificar elegibilidade do Brasil em uscis.gov]. Licenças de ofício são estaduais.
+- **Nova Zelândia:** listas de escassez e registro em órgãos como o Electrical Workers Registration Board (ewrb.govt.nz) [verificar] (immigration.govt.nz).
+- **Alemanha:** ofícios equivalem a *Ausbildung*; o Brasil não tem sistema equivalente, então o reconhecimento é frequentemente parcial e exige complemento [verificar caso a caso em anerkennung-in-deutschland.de]. Alemão é praticamente obrigatório. Há rotas de busca de trabalho como a *Chancenkarte* (cartão de oportunidade), em vigor (§ 20a AufenthG, conferido em 03/12/2026): permite procurar emprego, trabalhar até 20 h/semana em média e fazer períodos de experiência de até 2 semanas.
+- **Reino Unido:** o *Skilled Worker visa* exige ocupação elegível e salário mínimo. Desde 22/07/2025, ofícios como eletricista, encanador, pedreiro e chef são *medium skilled*: para pedido novo, só se a ocupação estiver na *immigration salary list* ou na *temporary shortage list*; *cook* é inelegível. Cuidador (*care worker*) só entra para quem já está no Reino Unido e vai estender ou trocar de visto — não há recrutamento novo do exterior. Confira a tabela de ocupações elegíveis em gov.uk antes de gastar com o processo.
+- **Irlanda:** *General Employment Permit* com lista de ocupações inelegíveis; na lista atual (enterprise.gov.ie, conferida em 03/12/2026), chefs são inelegíveis exceto Executive, Head e Sous Chef com 5 anos de experiência e Chef de Partie e Commis Chef com 2 anos; cozinheiros (*cooks*) são inelegíveis; na construção há exceções pontuais (ex.: *steel fixers*, *curtain wallers*). A lista é revista periodicamente.
+- **EUA:** H-2B (temporário não agrícola) e H-2A (agrícola) dependem de empregador peticionário; desde 17/01/2025 o USCIS não exige mais que o país do trabalhador esteja numa lista de elegíveis (uscis.gov). O H-2B tem limite anual fixado pelo Congresso. Licenças de ofício são estaduais.
 - **Soldagem:** certificações internacionais por código (AWS nos EUA, normas ISO/EN na Europa) valem mais que diploma; testes práticos geralmente são refeitos no destino.
 - **Cozinha:** higiene alimentar local (ex.: certificados de *food safety*) costuma ser exigida e é barata/rápida.
 
@@ -727,20 +727,20 @@ Honestidade: (1) Salários de ofícios em Portugal e sul da Europa são baixos e
 ### Prova de competência
 - Fotos e vídeos do próprio trabalho (soldas, quadros elétricos, pratos), com datas.
 - Cartas de referência de empregadores com cargo, período e tarefas — essenciais para *skills assessment*.
-- Testes práticos: muitos *assessments* incluem prova prática ou entrevista técnica por vídeo [verificar por órgão].
-- Inglês: IELTS General ou outras provas aceitas pela imigração; nota exigida varia por visto [verificar].
+- Testes práticos: alguns *assessments* incluem prova prática ou entrevista técnica por vídeo — confira o formato no site do órgão avaliador.
+- Inglês: IELTS General ou outras provas aceitas pela imigração; a nota exigida depende do visto — confira na página oficial do visto.
 
 ### Onde estão as vagas
 - Austrália: Seek, Workforce Australia (portal do governo). Canadá: Job Bank (jobbank.gc.ca). NZ: Seek NZ.
 - UK: Find a job (gov.uk). Irlanda: Jobs.ie, IrishJobs.
 - Alemanha: Bundesagentur für Arbeit (arbeitsagentur.de) e Make it in Germany.
 - Hospitalidade: navios de cruzeiro e redes hoteleiras recrutam no Brasil por agências credenciadas (navios exigem visto de tripulante dos EUA quando aplicável) — confirmar que a agência é a oficial da companhia.
-- **Não pague** taxa de colocação. Em vários países cobrar do trabalhador é proibido [verificar por país].
+- **Não pague** taxa de colocação. Em vários países cobrar do trabalhador é proibido (ex.: no Reino Unido, agências de recrutamento não podem cobrar para encontrar ou tentar encontrar trabalho — gov.uk/agency-workers-your-rights); confira a regra do destino.
 
 ### Processo seletivo típico
 - Entrevista curta (às vezes por vídeo) + teste prático (*trade test*) ou período de experiência.
 - Checagem de referências e de certificados.
-- Hospitalidade: entrevista em inglês e às vezes dia de teste na cozinha (*trial shift*), que em alguns países deve ser pago [verificar].
+- Hospitalidade: entrevista em inglês e às vezes dia de teste na cozinha (*trial shift*); confira se a lei local exige pagamento e combine antes.
 
 ### Como treinar
 - Inglês técnico do ofício: monte glossário de ferramentas, materiais e segurança.
@@ -906,10 +906,10 @@ Ponto honesto: VA/suporte de nível de entrada tem salário global baixo e conco
 Honestidade: o mercado acadêmico é saturado em quase todos os países; muitos pós-docs encadeiam contratos por anos sem posição permanente. Tenha plano de saída para indústria desde o doutorado. Áreas STEM e saúde têm mais vagas financiadas que humanidades.
 
 ### Credenciais e regulamentação
-- **Diploma:** para admissão em pós-graduação, a universidade avalia diretamente; raramente exige reconhecimento formal. Na Alemanha, a base anabin ajuda a verificar o status da instituição brasileira [verificar]. Doutorado obtido fora pode precisar de revalidação para uso no Brasil (Plataforma Carolina Bori, MEC) — relevante se a pessoa voltar.
+- **Diploma:** para admissão em pós-graduação, a universidade avalia diretamente; raramente exige reconhecimento formal. Na Alemanha, a base anabin (anabin.kmk.org) informa se uma instituição estrangeira é reconhecida e como o diploma é avaliado. Doutorado obtido fora pode precisar de revalidação para uso no Brasil (Plataforma Carolina Bori, MEC) — relevante se a pessoa voltar.
 - **Idioma:** IELTS/TOEFL para países anglófonos (nota definida pelo programa). Muitos doutorados europeus são em inglês, mas o idioma local pesa para docência e permanência.
-- **Bolsas com contrapartida:** bolsistas CAPES/CNPq no exterior em geral assumem compromisso de retorno ao Brasil por período determinado, sob pena de devolução dos valores [verificar regras do edital]. Leia antes de aceitar se o objetivo é ficar fora.
-- **Vistos típicos:** visto de estudante/doutorando; na UE, diretiva de pesquisadores (ex.: na Alemanha o título de residência para pesquisa) [verificar]; nos EUA J-1 (pesquisador/acadêmico, pode ter exigência de 2 anos de residência no país de origem em alguns casos [verificar]) ou H-1B (universidades são isentas do limite anual); UK *Global Talent* para pesquisadores com endosso (gov.uk/global-talent). Green card nos EUA via EB-2 NIW ou EB-1 é rota usada por pesquisadores com publicações [verificar critérios em uscis.gov].
+- **Bolsas com contrapartida:** na CAPES, o termo de compromisso exige voltar ao Brasil em até 60 dias após o fim da bolsa e permanecer no país por tempo no mínimo igual ao da bolsa (*interstício*); quem descumpre deve devolver os valores, e existe a opção de negociar a obrigação (*novação*) (gov.br/capes). O CNPq tem regras próprias [verificar no termo do CNPq]. Leia antes de aceitar se o objetivo é ficar fora.
+- **Vistos típicos:** visto de estudante/doutorando; na UE, diretiva de pesquisadores (Diretiva (UE) 2016/801; na Alemanha, autorização de residência para pesquisa do § 18d AufenthG, com acordo de acolhimento com instituição de pesquisa); nos EUA J-1 (pesquisador/acadêmico, pode ter exigência de 2 anos de residência no país de origem — INA 212(e) — se o programa for financiado, mesmo em parte, pelo governo dos EUA ou do Brasil (ex.: bolsa CAPES/CNPq), se a área estiver na lista de habilidades exigidas para o país, ou em residência médica; há pedido de dispensa pelo formulário I-612 do USCIS) ou H-1B (universidades são isentas do limite anual); UK *Global Talent* para pesquisadores com endosso (gov.uk/global-talent). Green card nos EUA via EB-2 NIW (*national interest waiver*, dispensa a oferta de emprego e permite autopetição) ou EB-1 (*outstanding professors and researchers*: reconhecimento internacional e ao menos 3 anos de ensino ou pesquisa na área) é rota usada por pesquisadores com publicações (critérios completos em uscis.gov).
 - Não há licença profissional para pesquisar; áreas como psicologia clínica ou engenharia aplicada podem exigir registro se houver prática.
 
 ### Palavras-chave para LinkedIn e currículo
@@ -976,7 +976,7 @@ Honestidade: o mercado acadêmico é saturado em quase todos os países; muitos 
 | Product manager / gerente de produto | Associate PM (APM) → Product Manager → Senior PM → Group PM / Principal PM → Director of Product | PM lá fora é dono do "porquê" e do "o quê": estratégia, descoberta, métricas |
 | Product owner (PO) | Product Owner, ou Product Manager | Nos EUA o título PO é pouco usado; na Europa aparece mais, ligado a Scrum. Muito "PO" brasileiro faz trabalho de PM: posicione-se como PM se for o caso, com evidência |
 | Gerente de projetos | Project Manager, Delivery Manager, Implementation Manager | Forte fora de tech também (construção, engenharia, saúde, consultoria) |
-| Scrum master / agilista | Scrum Master, Agile Coach, Delivery Lead | Muitas empresas reduziram essas posições desde 2023 [verificar tendência]; tende a ser absorvido por EMs e PMs |
+| Scrum master / agilista | Scrum Master, Agile Coach, Delivery Lead | Em muitas empresas a função é dividida com EMs e PMs; confira quantas vagas existem no país-alvo antes de apostar nela |
 | Gerente de programa | Program Manager, Technical Program Manager (TPM) | TPM exige base técnica (arquitetura, dependências entre times) |
 | PMO | PMO Analyst / Manager, Portfolio Manager | Mais comum em empresas grandes e governo |
 
@@ -984,14 +984,14 @@ Honestidade: o mercado acadêmico é saturado em quase todos os países; muitos 
 | Rota | Viabilidade | Por quê |
 |---|---|---|
 | Remoto a partir do Brasil (contractor/EOR) | média (PM/TPM sênior), baixa (PM júnior, scrum master) | PM depende de contexto do cliente, cultura e comunicação; empresas preferem PMs no mesmo mercado. Há vagas, sobretudo em startups com time de engenharia na América Latina e em produtos para o mercado latino |
-| Relocação com visto patrocinado | baixa-média | PM raramente está em listas de falta; *project manager* em TI/engenharia aparece em algumas listas [verificar por país]. Mais comum via transferência interna ou como sênior em big tech |
+| Relocação com visto patrocinado | baixa-média | PM raramente está em listas de falta; *project manager* em TI/engenharia aparece em algumas listas (ex.: a Critical Skills Occupations List da Irlanda inclui *IT project and programme managers* e *construction project managers*); confira a lista do país-alvo. Mais comum via transferência interna ou como sênior em big tech |
 | Freelance / clientes diretos | baixa (PM), média (gestão de projetos, *fractional*) | Gestão de projetos e "PMO as a service" existem em freelance; PM *fractional* (meio período para startups) existe, mas exige reputação |
-| Outras | média | Transferência interna é a rota mais realista para PM. MBA no exterior é rota clássica para mudar de país (cara). Cidadania europeia por descendência remove a barreira do visto (regras italianas mudaram em 2025 [verificar]) |
+| Outras | média | Transferência interna é a rota mais realista para PM. MBA no exterior é rota clássica para mudar de país (cara). Cidadania europeia por descendência remove a barreira do visto (na Itália, o Decreto-Lei 36/2025, convertido na Lei 74/2025, limitou o reconhecimento para quem nasceu fora e tem outra cidadania — ver esteri.it) |
 
 ### Credenciais e regulamentação
 - Nenhuma dessas funções é regulamentada; não há licença.
 - **PMP** (Project Management Professional, do PMI): reconhecido globalmente para *project manager*, frequentemente pedido em vagas de construção, engenharia, governo e consultoria. Exige experiência comprovada em projetos e horas de formação; prova paga; renovação com créditos (PDUs). Requisitos atuais no site do PMI. **CAPM** é a versão de entrada.
-- **PRINCE2**: muito pedido no Reino Unido, Europa e Austrália [verificar peso atual]; pago.
+- **PRINCE2**: aparece em vagas do Reino Unido, Europa e Austrália (confira o peso em vagas reais do destino); pago.
 - Ágil: **PSM I** (Scrum.org, prova paga, sem renovação), **CSM** (Scrum Alliance, curso obrigatório e renovação, pagos), **SAFe** (pago, pedido em empresas grandes). Ajudam em filtro para scrum master; para PM, pesam pouco.
 - Diploma: importa para visto. MBA conta para PM em algumas empresas, raramente é obrigatório.
 
@@ -1013,7 +1013,7 @@ Honestidade: o mercado acadêmico é saturado em quase todos os países; muitos 
 ### Onde estão as vagas
 - LinkedIn (principal), Wellfound, We Work Remotely, Remotive, Himalayas.
 - Comunidades: Mind the Product (artigos e eventos), Lenny's Newsletter (parte gratuita, comunidade paga), grupos de PMs brasileiros.
-- Projetos: PMI (job board para membros [verificar]), agências de recrutamento como Hays, Michael Page, Robert Walters em Europa/Austrália.
+- Projetos: PMI Job Board (aberto; membros do PMI veem vagas novas alguns dias antes), agências de recrutamento como Hays, Michael Page, Robert Walters em Europa/Austrália.
 - Startups com time no Brasil e mercado latino: vagas de PM em português/espanhol remotas.
 
 ### Processo seletivo típico
@@ -1045,7 +1045,7 @@ Honestidade: o mercado acadêmico é saturado em quase todos os países; muitos 
 - Currículo de PO cheio de cerimônias (dailies, refinamentos) e sem decisões ou resultados.
 - Não saber falar de métricas e impacto de negócio com números próprios.
 - Inglês funcional mas sem fluência para negociar e convencer, que é o centro do trabalho de PM.
-- Apostar em scrum master como rota internacional sem plano B; o mercado encolheu [verificar].
+- Apostar em scrum master como rota internacional sem plano B; confira a demanda real em vagas do país-alvo antes.
 - Tirar certificação ágil achando que substitui experiência de produto.
 - Ignorar vagas de produto para o mercado latino, onde ser brasileiro é vantagem.
 
@@ -1091,32 +1091,32 @@ Honestidade: o mercado acadêmico é saturado em quase todos os países; muitos 
 ### Credenciais e regulamentação
 Etapas quase universais: (1) reconhecimento/avaliação do diploma, (2) prova de idioma, (3) prova de competência ou período de adaptação, (4) registro no conselho, (5) visto. Conte meses a anos e custo alto em taxas e provas — orce antes de começar.
 
-**Prova de idioma:** IELTS Academic ou OET (Occupational English Test, específico de saúde) são os mais aceitos; a nota mínima é definida por cada conselho e muda [verificar no conselho]. Na Alemanha exige-se alemão (nível geral e prova de linguagem médica); em Portugal, o português brasileiro é aceito, mas há exigências próprias por ordem [verificar].
+**Prova de idioma:** IELTS Academic ou OET (Occupational English Test, específico de saúde) são os mais aceitos; a nota mínima é definida por cada conselho e muda — confira na página do conselho antes de marcar a prova (ex.: NMBI e NMC aceitam só IELTS Academic e OET; em 03/12/2026, IELTS 7.0 em leitura, escuta e fala e 6.5 em escrita servia aos dois; NMBI aceita resultado com menos de 2 anos). Na Alemanha exige-se alemão (nível geral e prova de linguagem médica); em Portugal, a Prova de Comunicação Médica da Ordem dos Médicos vale só para quem estudou em língua não portuguesa, então formação brasileira não se enquadra; cada ordem tem regras próprias.
 
 **Enfermagem**
-- Irlanda: NMBI (nmbi.ie) avalia o diploma; pode exigir medida compensatória (adaptação ou prova de aptidão) [verificar]. Enfermagem está na lista de *Critical Skills Employment Permit* [verificar no enterprise.gov.ie].
-- Reino Unido: NMC (nmc.org.uk) — prova teórica computadorizada (CBT) + prova prática (OSCE) no Reino Unido; visto *Health and Care Worker*.
-- EUA: avaliação de credenciais (ex.: CGFNS), NCLEX-RN (ncsbn.org) e licença **por estado**; green card EB-3 costuma ter fila longa para brasileiros [verificar no Visa Bulletin]. Agências que patrocinam em troca de contrato longo existem — leia multas de rescisão.
+- Irlanda: NMBI (nmbi.ie) avalia o diploma; pode exigir medida compensatória — período de adaptação ou prova de aptidão; a prova só existe para General e Psychiatric Nurses. *Registered Nurses* e *Registered Midwives* estão na *Critical Skills Occupations List*, que dá acesso ao *Critical Skills Employment Permit* (enterprise.gov.ie, conferido em 03/12/2026).
+- Reino Unido: NMC (nmc.org.uk) — *Test of Competence* em duas partes: prova teórica computadorizada (CBT) + prova prática (OSCE), em qualquer ordem, ambas aprovadas em até 2 anos uma da outra; visto *Health and Care Worker*.
+- EUA: avaliação de credenciais (ex.: CGFNS), NCLEX-RN (ncsbn.org) e licença **por estado**; green card EB-3: a espera depende da data de prioridade e muda todo mês no Visa Bulletin (travel.state.gov) — consulte antes de planejar [verificar no Visa Bulletin]. Agências que patrocinam em troca de contrato longo existem — leia multas de rescisão.
 - Austrália: AHPRA/NMBA (ahpra.gov.au), processo com prova de competência (OSCE) para formação não reconhecida [verificar].
-- Portugal: Ordem dos Enfermeiros (ordemenfermeiros.pt) após reconhecimento do grau (DGES) [verificar trâmite atual].
+- Portugal: Ordem dos Enfermeiros (ordemenfermeiros.pt) após reconhecimento do grau (feito pelo IES, Instituto para o Ensino Superior — iesuperior.pt —, que substituiu a DGES; reconhecimento acadêmico e profissional são procedimentos distintos) [verificar trâmite atual na Ordem].
 - Canadá: NNAS (nnas.ca) e depois o regulador da província.
 
 **Medicina**
 - EUA: ECFMG + USMLE e residência via *Match* — anos de preparação; especialidade brasileira não conta.
-- Reino Unido: GMC (gmc-uk.org), PLAB 1 e 2 (ou rota por especialista) [verificar].
+- Reino Unido: GMC (gmc-uk.org), PLAB 1 e 2 (ou registro como especialista/GP).
 - Alemanha: *Approbation*, normalmente via *Kenntnisprüfung* e *Fachsprachprüfung*; ver anerkennung-in-deutschland.de.
-- Portugal: reconhecimento do grau + exigências da Ordem dos Médicos (ordemdosmedicos.pt), que incluiu prova de comunicação médica [verificar].
+- Portugal: reconhecimento do grau + exigências da Ordem dos Médicos (ordemdosmedicos.pt). A Prova de Comunicação Médica (aplicada pelo Instituto Camões) é obrigatória só para médicos formados em língua não portuguesa — não se aplica a quem estudou no Brasil.
 - Austrália: AMC (amc.org.au) + AHPRA.
 
 **Outras profissões**
-- Fisioterapia: HCPC (hcpc-uk.org) no UK; CORU (coru.ie) na Irlanda; Australian Physiotherapy Council (physiocouncil.com.au) [verificar URL]; nos EUA, avaliação (FCCPT) + NPTE e licença estadual [verificar].
-- Farmácia: GPhC (pharmacyregulation.org) no UK, com curso OSPAP + treinamento [verificar]; EUA: FPGEE/NAPLEX (nabp.pharmacy); Austrália: Australian Pharmacy Council (pharmacycouncil.org.au).
-- Odontologia: UK GDC (gdc-uk.org) com prova ORE; EUA geralmente exige programa *advanced standing* de 2–3 anos; Portugal: Ordem dos Médicos Dentistas (omd.pt) — existe histórico de acordo de reciprocidade Brasil-Portugal na odontologia [verificar se vigente].
+- Fisioterapia: HCPC (hcpc-uk.org) no UK; CORU (coru.ie) na Irlanda; Australian Physiotherapy Council (physiocouncil.com.au), que avalia fisioterapeutas formados fora; nos EUA, avaliação de credenciais (ex.: FCCPT) + NPTE (fsbpt.org) e licença estadual — cada estado define seus critérios.
+- Farmácia: GPhC (pharmacyregulation.org) no UK, com OSPAP (pós-graduação de 1 ano), 52 semanas de *foundation training* e aprovação na prova de registro; EUA: FPGEE/NAPLEX (nabp.pharmacy); Austrália: Australian Pharmacy Council (pharmacycouncil.org.au).
+- Odontologia: UK GDC (gdc-uk.org) com prova ORE; EUA geralmente exige programa *advanced standing* de 2–3 anos; Portugal: Ordem dos Médicos Dentistas (omd.pt) — para formação fora da UE (inclui Brasil), a OMD exige certidão de **reconhecimento específico** do grau, pedido a uma universidade pública portuguesa (DL 66/2018); a página da OMD não menciona acordo de reciprocidade com o Brasil.
 - Psicologia: UK HCPC; Portugal Ordem dos Psicólogos (ordemdospsicologos.pt); EUA licença estadual com doutorado e horas supervisionadas — rota muito difícil.
-- Nutrição: UK HCPC (título *Dietitian*); Portugal Ordem dos Nutricionistas (ordemdosnutricionistas.pt) [verificar].
+- Nutrição: UK HCPC (título *Dietitian*); Portugal Ordem dos Nutricionistas (ordemdosnutricionistas.pt), que tem estágio e provas de habilitação profissional — confira o caminho para formação estrangeira.
 - Alemanha (todas as reguladas): Anerkennung pelo órgão do estado; ver anerkennung-in-deutschland.de e make-it-in-germany.com.
 
-**Atendimento online a brasileiros no exterior:** psicólogos e nutricionistas podem atender online com registro no conselho brasileiro (CFP exige cadastro e-Psi) [verificar regras atuais]. Mas o país onde o paciente está pode ter regra própria — risco legal existe [verificar]. Não é rota para morar fora e atender estrangeiros.
+**Atendimento online a brasileiros no exterior:** psicólogos e nutricionistas podem atender online com registro no conselho brasileiro (o CFP condiciona o atendimento on-line ao cadastro na plataforma e-Psi, segundo orientação de 2020) [verificar regras atuais no CFP]. Mas o país onde o paciente está pode ter regra própria — confira antes de atender. Não é rota para morar fora e atender estrangeiros.
 
 **Não precisa de registro clínico:** redação médica, pesquisa clínica (CRA), farmacovigilância, *medical affairs*, health tech/produto, codificação médica (exige certificação americana, ex.: AAPC CPC, pago, e conhecimento do sistema dos EUA).
 
@@ -1128,7 +1128,7 @@ Etapas quase universais: (1) reconhecimento/avaliação do diploma, (2) prova de
 
 ### Prova de competência
 - Registro aprovado no destino vale mais que qualquer certificado.
-- Certificado ICH-GCP (há opções gratuitas reconhecidas por CROs [verificar emissor]) para pesquisa clínica.
+- Certificado ICH-GCP para pesquisa clínica (ex.: curso GCP do NIDA CTN, gcp.nidatraining.org, atualizado para a E6(R3)); confirme gratuidade e se a CRO aceita o emissor [verificar emissor].
 - Redação médica: amostras (resumo de artigo, plain language summary), publicações próprias.
 - Cursos de "telessaúde internacional" não substituem licença.
 
@@ -1167,7 +1167,7 @@ Etapas quase universais: (1) reconhecimento/avaliação do diploma, (2) prova de
 - AHPRA: https://www.ahpra.gov.au · GMC: https://www.gmc-uk.org · HCPC: https://www.hcpc-uk.org
 - ECFMG: https://www.ecfmg.org · USMLE: https://www.usmle.org · AMC: https://www.amc.org.au
 - Anerkennung: https://www.anerkennung-in-deutschland.de · Make it in Germany: https://www.make-it-in-germany.com
-- Ordem dos Enfermeiros: https://www.ordemenfermeiros.pt · Ordem dos Médicos: https://ordemdosmedicos.pt · DGES: https://www.dges.gov.pt
+- Ordem dos Enfermeiros: https://www.ordemenfermeiros.pt · Ordem dos Médicos: https://ordemdosmedicos.pt · IES (ex-DGES, reconhecimento de graus): https://iesuperior.pt
 - IELTS: https://www.ielts.org · OET: https://www.occupationalenglishtest.org
 - UK Health and Care Worker visa: https://www.gov.uk/health-care-worker-visa · NHS Jobs: https://www.jobs.nhs.uk
 - Irlanda (permissões de trabalho): https://enterprise.gov.ie · CORU: https://www.coru.ie · NNAS: https://www.nnas.ca
@@ -1190,22 +1190,22 @@ Etapas quase universais: (1) reconhecimento/avaliação do diploma, (2) prova de
 | Analista de suporte / helpdesk | IT Support Specialist, Technical Support Engineer, Help Desk Technician | "Support Engineer" em SaaS é mais técnico e paga melhor que helpdesk |
 | Tech lead / gerente de engenharia | Tech Lead, Engineering Manager (EM) | EM lá fora é gestão de pessoas; tech lead é técnico |
 
-Atenção: "Engineer" é título protegido em algumas jurisdições (ex.: províncias do Canadá, "Ingenieur" na Alemanha). Em geral o mercado usa "Software Engineer" sem problema, mas em contratos/vistos pode importar [verificar no destino].
+Atenção: "Engineer" é título protegido em algumas jurisdições. No Canadá, na maioria das províncias, só quem tem licença do órgão de engenharia provincial pode usar o título — inclusive em "software engineer" e "data engineer" (Engineers Canada). Na Alemanha, "Ingenieur" também é protegido [verificar]. Em outros mercados "Software Engineer" é título comum, mas em contratos/vistos pode importar.
 
 ### Viabilidade por rota
 | Rota | Viabilidade | Por quê |
 |---|---|---|
 | Remoto a partir do Brasil (contractor/EOR) | alta (pleno/sênior), baixa (júnior) | Fuso compatível com EUA, mercado acostumado a contratar na América Latina via contractor ou EOR (*Employer of Record*, empresa que contrata em nome da gringa). Júnior compete com o mundo todo e o mercado de entrada encolheu desde 2022 |
-| Relocação com visto patrocinado | média | TI aparece em listas de ocupações qualificadas de vários países (Alemanha, Holanda, Irlanda, Canadá, Austrália, Reino Unido) [verificar lista vigente]. Exige oferta de emprego e, em geral, salário mínimo definido pelo governo |
+| Relocação com visto patrocinado | média | TI consta das listas de ocupações qualificadas da Irlanda (Critical Skills Occupations List), do Reino Unido (ocupações elegíveis ao Skilled Worker) e da Alemanha (Blue Card com limiar salarial reduzido para profissionais de TI). Na Holanda, o visto de *highly skilled migrant* depende de empregador reconhecido pelo IND (e de salário mínimo), não de profissão específica [verificar]. Canadá e Austrália: confira a lista/categoria vigente [verificar lista vigente]. Exige oferta de emprego e, em geral, salário mínimo definido pelo governo |
 | Freelance / clientes diretos | média | Upwork/Toptal são competitivos; funciona melhor com nicho (ex.: Shopify, WordPress, integrações, automação) e indicação |
-| Outras | variável | Transferência interna (multinacional com escritório no Brasil) é rota forte e subestimada. Cidadania europeia por descendência elimina a barreira do visto na UE (regras italianas restringidas em 2025 [verificar]). Mestrado no exterior funciona, mas é caro |
+| Outras | variável | Transferência interna (multinacional com escritório no Brasil) é rota forte e subestimada. Cidadania europeia por descendência elimina a barreira do visto na UE (na Itália, o Decreto-Lei 36/2025, convertido na Lei 74/2025, limitou o reconhecimento para quem nasceu fora e tem outra cidadania — ver esteri.it). Mestrado no exterior funciona, mas é caro |
 
 Segurança: muitas vagas nos EUA (governo, defesa) exigem cidadania americana e *security clearance*; ignore essas. Vagas com ITAR/controle de exportação também costumam excluir estrangeiros.
 
 ### Credenciais e regulamentação
 - Desenvolvimento, QA, DevOps, cloud e suporte **não são profissões regulamentadas** na maioria dos destinos. Não precisa de licença.
-- Diploma: útil para visto (ex.: EU Blue Card costuma exigir diploma reconhecido ou, para TI, experiência equivalente [verificar]). Na Alemanha, consulte o status da sua universidade na base anabin. Nos EUA/Canadá, avaliação de diploma via serviços como WES (pago).
-- Sem diploma: possível no remoto; mais difícil para visto. Alguns países aceitam anos de experiência no lugar do diploma para TI [verificar por país].
+- Diploma: útil para visto (ex.: a EU Blue Card exige diploma reconhecido ou, para gestores e profissionais de TI, pelo menos 3 anos de experiência relevante nos últimos 7 — Diretiva (UE) 2021/1883, Anexo I). Na Alemanha, consulte o status da sua universidade na base anabin. Nos EUA/Canadá, avaliação de diploma via serviços como WES (pago).
+- Sem diploma: possível no remoto; mais difícil para visto. Pela Blue Card, os países da UE que a aplicam (todos menos Dinamarca e Irlanda) aceitam experiência no lugar do diploma para TI (3 anos nos últimos 7); para outras ocupações, só se a lei nacional prever (mínimo de 5 anos). Fora da UE, confira a regra de cada país.
 - Segurança: certificações não são licença, mas são filtro de RH em muitas vagas (ver abaixo).
 
 ### Palavras-chave para LinkedIn e currículo
@@ -1221,11 +1221,11 @@ Segurança: muitas vagas nos EUA (governo, defesa) exigem cidadania americana e 
 - **Pesa:** GitHub com projetos reais e README em inglês; contribuições open-source; histórico em empresas conhecidas; artigos técnicos; palestras.
 - **Certificações que pesam:** cloud (AWS, Azure, Google Cloud — pagas) para DevOps/cloud; Kubernetes (CKA/CKAD, da CNCF/Linux Foundation, pago); segurança: CompTIA Security+ (entrada), OSCP (pentest), CISSP (sênior, exige anos de experiência) — todas pagas.
 - **Pesa pouco:** certificados de cursos online genéricos, "bootcamp completo", certificações de linguagem (Java/Oracle) para dev sênior.
-- QA: um repositório com framework de automação montado (Playwright/Cypress + CI) vale mais que qualquer certificado ISTQB (que pesa mais na Europa que nos EUA [verificar]).
+- QA: um repositório com framework de automação montado (Playwright/Cypress + CI) vale mais que qualquer certificado ISTQB (o peso dele varia por país e empresa; confira em vagas reais do destino).
 
 ### Onde estão as vagas
 - **Remoto global/LatAm:** We Work Remotely, Remote OK, Remotive, Himalayas, Wellfound (startups), LinkedIn com filtro "Remote" + "Latin America"/"Brazil".
-- **Plataformas de talento (contratam e alocam):** Toptal, Turing, Arc.dev, BairesDev, Andela [verificar quais seguem ativas para Brasil]. Pagam menos que contratação direta, mas são porta de entrada.
+- **Plataformas de talento (contratam e alocam):** Toptal, Turing, Arc.dev, BairesDev, Andela (confira no site de cada uma se seguem aceitando profissionais do Brasil). Pagam menos que contratação direta, mas são porta de entrada.
 - **Relocação:** Relocate.me, Landing.jobs (foco Portugal/Europa), Make it in Germany (portal oficial), LinkedIn com "visa sponsorship".
 - **Salários de referência:** levels.fyi, Glassdoor.
 - **Comunidades:** grupos e Discords de brasileiros na gringa, meetups locais, repositórios de vagas no GitHub.
@@ -1251,7 +1251,7 @@ Segurança: muitas vagas nos EUA (governo, defesa) exigem cidadania americana e 
 - Componentes: salário base, bônus, *equity* (RSU em empresa listada; *stock options* em startup), *signing bonus*, orçamento de educação e equipamento, plantão pago (*on-call stipend*) em SRE.
 - Contractor no Brasil: normalmente só valor mensal/hora em USD/EUR, sem férias pagas nem 13º. Negocie férias pagas (*PTO*) e reajuste anual por escrito. Compare com CLT somando férias, 13º, FGTS e custos de PJ (consulte contador).
 - EOR costuma dar benefícios locais; contractor costuma dar valor maior. Pergunte qual é o modelo antes da oferta.
-- Equity de startup estrangeira para contractor no Brasil pode ter complicação fiscal e jurídica [verificar com contador].
+- Equity de startup estrangeira para contractor no Brasil pode ter complicação fiscal e jurídica (confirme com contador antes de aceitar).
 - Peça faixa salarial cedo; use levels.fyi para ancorar. Salário "para LatAm" costuma ser menor que o de EUA — saiba a faixa antes de aceitar.
 
 ### Erros comuns de brasileiros nessa área
@@ -1296,14 +1296,14 @@ Segurança: muitas vagas nos EUA (governo, defesa) exigem cidadania americana e 
 | Rota | Viabilidade | Por quê |
 |---|---|---|
 | Remoto a partir do Brasil (contractor/EOR) | alta para atender Brasil/América Latina; média para SDR/suporte em inglês; baixa para AE no mercado americano | Empresas estrangeiras que vendem para o Brasil contratam brasileiros (idioma, cultura, fuso). SDR e suporte em inglês para EUA existem, muitas vezes via terceirizadas, com pagamento menor. AE para clientes americanos costuma exigir residência e sotaque/rede local |
-| Relocação com visto patrocinado | baixa-média | Vendas/CS raramente estão em listas de falta [verificar por país]. Rota real: vagas para mercado lusófono em hubs EMEA (Dublin, Lisboa, Barcelona, Amsterdã, Berlim) e LatAm (Miami, Cidade do México) |
+| Relocação com visto patrocinado | baixa-média | Vendas/CS raramente estão em listas de falta. A Critical Skills Occupations List da Irlanda inclui executivos de vendas internacionais/B2B de TI, mas só com fluência num idioma que não seja oficial de nenhum país do EEE — português e espanhol não contam. Rota real: vagas para mercado lusófono em hubs EMEA (Dublin, Lisboa, Barcelona, Amsterdã, Berlim) e LatAm (Miami, Cidade do México) |
 | Freelance / clientes diretos | baixa-média | Existe SDR/prospecção freelance e consultoria de implantação de CRM (HubSpot, Salesforce), mas renda é instável |
-| Outras | variável | Transferência interna (multinacional com escritório no Brasil) é rota forte; cidadania europeia por descendência abre todos os hubs da UE (regras italianas mudaram em 2025 [verificar]); Portugal tem regras específicas para brasileiros (acordo CPLP, estatuto de igualdade) [verificar regras atuais] |
+| Outras | variável | Transferência interna (multinacional com escritório no Brasil) é rota forte; cidadania europeia por descendência abre todos os hubs da UE (na Itália, o Decreto-Lei 36/2025, convertido na Lei 74/2025, limitou o reconhecimento para quem nasceu fora e tem outra cidadania — ver esteri.it); Portugal tem regime próprio para brasileiros pelo Acordo de Mobilidade CPLP (hoje a autorização de residência CPLP exige visto de residência prévio — ver vistos.mne.gov.pt e AIMA) e o estatuto de igualdade [verificar regras atuais do estatuto de igualdade] |
 
 ### Credenciais e regulamentação
 - Vendas, CS e suporte não são regulamentados nos destinos comuns. Não há licença.
 - **Exceção:** vender produtos financeiros, seguros ou imóveis exige licença local (ex.: nos EUA, licenças estaduais e da FINRA para valores mobiliários; corretagem de seguros e de imóveis por estado). A licença brasileira (SUSEP, CRECI, CPA-10/20) não vale lá fora.
-- Prospecção tem regras: GDPR na UE (cold e-mail B2B tem limites que variam por país [verificar]), CAN-SPAM e regras de ligação (TCPA) nos EUA. Saber disso conta pontos.
+- Prospecção tem regras: GDPR e Diretiva ePrivacy na UE (para e-mail de marketing a empresas, cada país define a regra — art. 13 da Diretiva 2002/58/CE —, então o limite do cold e-mail B2B varia por país), CAN-SPAM e regras de ligação (TCPA) nos EUA. Saber disso conta pontos.
 - Certificações (HubSpot, Salesforce Trailhead, Gainsight) são opcionais; ajudam como palavra-chave.
 
 ### Palavras-chave para LinkedIn e currículo
@@ -1345,7 +1345,7 @@ Segurança: muitas vagas nos EUA (governo, defesa) exigem cidadania americana e 
 - Estude o produto da empresa antes de demo/role-play: o entrevistador nota.
 
 ### Pacote e negociação na área
-- **OTE (on-target earnings):** salário base + comissão esperada ao bater 100% da meta. Divisões base/variável variam por função (AE costuma ter parcela variável maior que SDR e CSM) [verificar padrão da empresa].
+- **OTE (on-target earnings):** salário base + comissão esperada ao bater 100% da meta. Divisões base/variável variam por função (AE costuma ter parcela variável maior que SDR e CSM); confira a divisão em cada oferta.
 - Pergunte: qual % do time bateu meta no último ano? Meta é mensal, trimestral ou anual? Há teto (*cap*) e aceleradores acima de 100%? Período de *ramp* (meta reduzida no começo)? *Clawback* (devolução de comissão se o cliente cancelar)?
 - Contractor no Brasil: comissão deve estar no contrato por escrito, com prazo de pagamento e regra de câmbio.
 - CS/suporte: bônus por NRR/CSAT; plantão ou fim de semana em suporte deve ser pago à parte.
@@ -1368,4 +1368,5 @@ Segurança: muitas vagas nos EUA (governo, defesa) exigem cidadania americana e 
 - GDPR / Comissão Europeia: https://commission.europa.eu
 - Salesforce Trailhead: https://trailhead.salesforce.com
 - HubSpot Academy: https://academy.hubspot.com
-- AIMA (imigração em Portugal) [verificar]: https://aima.gov.pt
+- AIMA (Agência para a Integração, Migrações e Asilo, Portugal): https://aima.gov.pt
+- Vistos de Portugal (MNE), regime CPLP: https://vistos.mne.gov.pt/pt/vistos-nacionais/documentacao-instrutoria/cplp

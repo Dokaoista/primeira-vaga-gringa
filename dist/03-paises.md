@@ -5,7 +5,7 @@
 ## Alemanha
 
 > Referência, não aconselhamento jurídico. Regras de visto, imposto e salário mudam:
-> confirme na fonte oficial antes de agir. Itens marcados com [verificar] exigem checagem.
+> confirme na fonte oficial antes de agir. Fatos conferidos em fontes oficiais em 03/12/2026; itens marcados com [verificar] ainda exigem checagem.
 
 ### Em 5 linhas
 Maior mercado da UE, com falta declarada de mão de obra em TI, engenharia, saúde, cuidado de
@@ -19,23 +19,27 @@ o reconhecimento do diploma (*Anerkennung*). Contratação remota a partir do Br
 | Rota | Para quem | Precisa de empregador? | Fonte oficial |
 |---|---|---|---|
 | EU Blue Card (*Blaue Karte EU*) | Diploma superior reconhecido/comparável + oferta acima do limiar salarial (limiar menor para profissões em falta e recém-formados) | sim | https://www.make-it-in-germany.com |
-| Blue Card para TI sem diploma | Profissionais de TI com experiência comprovada, sem diploma [verificar requisitos] | sim | https://www.make-it-in-germany.com |
+| Blue Card para TI sem diploma | Profissionais de TI sem diploma: pelo menos 3 anos de experiência em TI nos últimos 7 anos, em nível comparável a diploma, oferta acima do limiar reduzido e aprovação da Bundesagentur für Arbeit (§ 18g (2) AufenthG) | sim | https://www.make-it-in-germany.com |
 | Profissional qualificado (*Fachkraft*) | Diploma superior **ou formação profissional/técnica** reconhecida | sim | https://www.make-it-in-germany.com |
-| Chancenkarte (*Opportunity Card*) | Procurar emprego no país por até 1 ano, por pontos (qualificação, idioma, experiência, idade, vínculo com a Alemanha); permite trabalho parcial [verificar] | não | https://www.make-it-in-germany.com |
-| Parceria de reconhecimento (*Anerkennungspartnerschaft*) | Quem tem qualificação ainda não reconhecida e faz o reconhecimento já trabalhando [verificar] | sim | https://www.make-it-in-germany.com |
+| Chancenkarte (*Opportunity Card*) | Procurar emprego no país por até 1 ano, por pontos (qualificação, idioma, experiência, idade, vínculo com a Alemanha); permite trabalho de até 20 h/semana em média e períodos de experiência (*Probebeschäftigung*) de até 2 semanas (§ 20a AufenthG) | não | https://www.make-it-in-germany.com |
+| Parceria de reconhecimento (*Anerkennungspartnerschaft*) | Quem tem qualificação reconhecida no Brasil (formação de 2+ anos ou diploma) ainda não reconhecida na Alemanha: entra com oferta de emprego qualificado, acordo com o empregador para fazer o reconhecimento trabalhando e alemão A2 no mínimo (§ 16d (3) AufenthG) | sim | https://www.make-it-in-germany.com |
 | Freelancer / autônomo (*Freiberufler*) | Profissões liberais com clientes na Alemanha | não | https://www.auswaertiges-amt.de |
 
 Observações:
 - Limiares da Blue Card são definidos todo ano pelo governo — consulte o valor vigente.
-- Brasileiro **precisa tirar o visto no consulado antes** de entrar para trabalhar; não é
-  possível entrar como turista e converter (diferente de cidadãos de EUA, Canadá etc.) [verificar].
-- Fila de agendamento consular pode ser longa; parte dos pedidos já é feita pelo portal digital
-  do Ministério das Relações Exteriores (Auslandsportal) [verificar].
-- Família: cônjuge e filhos podem acompanhar; para Blue Card o cônjuge costuma ser dispensado
-  da prova de alemão [verificar].
-- Permanente (*Niederlassungserlaubnis*): pela Blue Card sai em menos tempo que pelas outras rotas,
-  e mais rápido ainda com alemão B1 [verificar prazos]. Naturalização foi reformada em 2024
-  (prazo menor e dupla cidadania permitida), com ajustes posteriores [verificar].
+- Brasileiro **precisa tirar o visto no consulado antes** de entrar para trabalhar. O § 41 AufenthV
+  deixa brasileiros pedirem o título de residência já na Alemanha só quando **não** vão trabalhar
+  (diferente de cidadãos de EUA, Canadá etc.). Há exceção estreita (§ 39 nº 3 AufenthV, quando o
+  direito ao título surge depois da entrada), decidida caso a caso — não planeje com base nela.
+- Fila de agendamento consular pode ser longa. Vistos de trabalho, estudo e reunião familiar podem
+  ser pedidos online no Auslandsportal do Auswärtiges Amt; o atendimento presencial fica para
+  biometria e conferência de originais.
+- Família: cônjuge e filhos podem acompanhar; o cônjuge de quem tem Blue Card ou visto de
+  profissional qualificado (§§ 18a/18b) é dispensado da prova de alemão (§ 30 AufenthG).
+- Permanente (*Niederlassungserlaubnis*): pela Blue Card, 27 meses com alemão A1, ou 21 meses com
+  B1; pelo visto de profissional qualificado, 3 anos e alemão B1 (§ 18c AufenthG). Naturalização:
+  5 anos de residência, alemão B1, dupla cidadania permitida (reforma de 2024). A via rápida de
+  3 anos criada em 2024 foi revogada (§ 10 (3) StAG consta como "weggefallen").
 
 ### Trabalho remoto a partir do Brasil
 - Empresas alemãs são conservadoras com contractor no exterior (risco de *Scheinselbstständigkeit*,
@@ -43,7 +47,7 @@ Observações:
 - Fuso: 4 h à frente de Brasília no inverno europeu, 5 h no verão europeu.
 - "Remote (Germany)" ou "remote within EU" quase sempre exige residência lá.
 - Brasil e Alemanha **não têm acordo para evitar dupla tributação** em vigor (foi denunciado
-  pela Alemanha em 2005) [verificar]; há acordo de previdência social Brasil-Alemanha.
+  pela Alemanha em 2005, sem efeito desde 01/01/2006, segundo a Receita Federal); há acordo de previdência social Brasil-Alemanha.
 
 ### Currículo
 - *Lebenslauf* tabular, 1-2 páginas, A4. Muito estruturado e cronológico (mais recente primeiro).
@@ -90,12 +94,13 @@ grandes já dispensam — se o formulário não pede, pode pular. Escreva no idi
 
 ### Profissões regulamentadas e diplomas
 - **anabin** (banco de dados da KMK): mostra se a universidade brasileira (H+) e o curso são
-  equivalentes. Base para Blue Card [verificar se o anabin continua sendo o sistema vigente].
+  equivalentes. Base para Blue Card; o portal segue ativo (KMK/ZAB).
 - Se o curso não está no anabin: pedir *Zeugnisbewertung* (avaliação) à ZAB (paga).
 - Profissões regulamentadas (medicina, enfermagem, fisioterapia, farmácia, docência, direito,
   algumas engenharias em certos estados) exigem *Anerkennung* formal. Portal oficial:
   anerkennung-in-deutschland.de, com o "Anerkennungs-Finder".
-- Enfermagem e medicina: exigem alemão B1-B2 (ou C1 técnico para médicos [verificar]),
+- Enfermagem e medicina: exigem alemão B1-B2; médicos ainda passam por prova de alemão médico
+  (*Fachsprachprüfung*; em alguns estados aplicada pela Ärztekammer), em geral nível C1 [verificar nível por estado],
   podendo haver prova de conhecimento (*Kenntnisprüfung*) ou estágio de adaptação.
 - Formação técnica brasileira (técnico em…) pode ser reconhecida como *Berufsausbildung*, mas
   o processo é caso a caso.
@@ -125,6 +130,7 @@ grandes já dispensam — se o formulário não pede, pode pular. Escreva no idi
 - Bundesagentur für Arbeit (Jobbörse, Entgeltatlas): https://www.arbeitsagentur.de
 - Ministério das Relações Exteriores (vistos): https://www.auswaertiges-amt.de
 - BAMF: https://www.bamf.de
+- Leis federais (AufenthG, AufenthV, StAG): https://www.gesetze-im-internet.de
 - Representações alemãs no Brasil: https://brasil.diplo.de
 - EURES: https://eures.europa.eu
 
@@ -133,7 +139,7 @@ grandes já dispensam — se o formulário não pede, pode pular. Escreva no idi
 ## Austrália
 
 > Referência, não aconselhamento jurídico. Regras de visto, imposto e salário mudam:
-> confirme na fonte oficial antes de agir. Itens marcados com [verificar] exigem checagem.
+> confirme na fonte oficial antes de agir. Fatos conferidos em fontes oficiais em 03/12/2026; itens marcados com [verificar] ainda exigem checagem.
 
 ### Em 5 linhas
 Tem sistema de pontos que permite residência permanente **sem empregador**, mas exige ocupação
@@ -156,18 +162,23 @@ entram como estudantes. Remoto a partir do Brasil é raro: o fuso é quase inver
 Observações:
 - **Pontos (189/190/491)**: você registra uma *Expression of Interest* no **SkillSelect** e espera
   convite. Pontua idade, inglês, experiência, escolaridade, estudo na Austrália, cônjuge etc.
-  A nota de corte varia por ocupação e rodada; a mínima legal raramente basta [verificar].
-- Idade: precisa ter menos de 45 anos no convite para os vistos de pontos [verificar].
-- Listas de ocupações e nomes de visto mudaram em 2024 (Skills in Demand, Core Skills Occupation
-  List, National Innovation visa) [verificar nomes e regras atuais].
-- Skills in Demand exige salário mínimo definido pelo governo (*income threshold*), reajustado
-  periodicamente [verificar].
+  O mínimo para ser convidado é 65 pontos, mas a nota de corte varia por ocupação e rodada: em
+  muitas ocupações o convite sai só com 80-90+ pontos. Consulte as rodadas publicadas em
+  https://immi.homeaffairs.gov.au/visas/working-in-australia/skillselect/invitation-rounds
+- Idade: precisa ter menos de 45 anos no convite (regra lida nas páginas do 189 e do 190; confira
+  a do 491). Se fizer 45 entre o EOI e o convite, não é convidado.
+- Nomes atuais: Skills in Demand (subclass 482, desde dez/2024, com a *Core Skills Occupation
+  List*), National Innovation visa (subclass 858, no lugar do Global Talent).
+- Skills in Demand exige salário mínimo definido pelo governo (*Core Skills Income Threshold*;
+  há outro maior para o *Specialist Skills stream*), reajustado todo 1º de julho — ver valor atual
+  em immi.homeaffairs.gov.au.
 - Vistos de pontos e de empregador permitem incluir cônjuge e filhos, que podem trabalhar.
 - 491 é provisório e exige morar/trabalhar em região designada antes de pedir permanência.
 - Brasileiro precisa de visto até para visitar (Visitor, subclass 600); visitante não pode trabalhar.
-- Acordo de *Work and Holiday* com o Brasil [verificar se existe e está ativo].
-- Student visa: popular entre brasileiros, mas não garante residência; requisitos financeiros
-  e de "estudante genuíno" ficaram mais rígidos [verificar].
+- Brasil está na lista do *Work and Holiday* (subclass 462): 18 a 30 anos, inglês funcional e pelo
+  menos 2 anos de estudo pós-ensino médio; há cota por país (veja o status da cota antes).
+- Student visa: popular entre brasileiros, mas não garante residência. Desde 23/3/2024 vale o
+  requisito *Genuine Student* (substituiu o antigo GTE), além da comprovação de recursos.
 
 ### Trabalho remoto a partir do Brasil
 - Raro. Brasília fica cerca de 13-14 h atrás da costa leste australiana: o horário comercial
@@ -195,7 +206,8 @@ Em governo e universidades, o documento principal é a resposta a *selection cri
 - Saúde: sites dos departamentos de saúde estaduais. Academia: sites das universidades.
 - Governo federal (APS) geralmente exige cidadania australiana.
 - Patrocínio: não há registro público simples de sponsors como no Reino Unido; filtre vagas com
-  "sponsorship available" e pergunte cedo [verificar se o governo publica lista de sponsors aprovados].
+  "sponsorship available" e pergunte cedo. Os dados abertos de vistos patrocinados (data.gov.au)
+  são estatísticos e não nomeiam empregadores [verificar se o governo publica lista de sponsors aprovados].
 - Estados publicam listas de ocupações que aceitam para nomeação (190/491) nos sites de migração estaduais.
 
 ### Processo seletivo e cultura
@@ -208,7 +220,7 @@ Em governo e universidades, o documento principal é a resposta a *selection cri
 - Fontes: Fair Work Ombudsman (pisos por *award*, acordos setoriais), Jobs and Skills Australia,
   Seek (faixas nos anúncios), Glassdoor, Levels.fyi (tech).
 - **Superannuation**: contribuição de aposentadoria paga pelo empregador além do salário; percentual
-  definido em lei [verificar atual]. Ofertas falam "X + super" ou "package incl. super": confira qual.
+  definido em lei (12% em 03/12/2026, segundo o Moneysmart/ASIC). Ofertas falam "X + super" ou "package incl. super": confira qual.
 - Termos: *base*, *super*, *annual leave*, *leave loading*, *salary packaging*, *contractor/day rate*.
 - Contractor (ABN) local cobra por dia; contractor do Brasil não tem super nem benefícios.
 - Impostos: simule na ATO (ato.gov.au). Moradia em Sydney/Melbourne é cara.
@@ -219,7 +231,7 @@ Em governo e universidades, o documento principal é a resposta a *selection cri
   - TI: ACS — https://www.acs.org.au
   - Engenharia: Engineers Australia — https://www.engineersaustralia.org.au
   - Muitas ocupações gerais: VETASSESS — https://www.vetassess.com.au
-  - Contabilidade: CPA Australia, CA ANZ ou IPA [verificar]
+  - Contabilidade: CPA Australia, CA ANZ ou IPA
   - Ofícios: TRA (Trades Recognition Australia)
 - Profissões de saúde: registro na **AHPRA** e conselho específico (enfermagem, medicina,
   fisioterapia etc.): https://www.ahpra.gov.au — pode exigir provas e supervisão.
@@ -229,8 +241,10 @@ Em governo e universidades, o documento principal é a resposta a *selection cri
 
 ### Idioma
 - Inglês pontua muito: nível "Proficient" ou "Superior" faz grande diferença.
-- Provas aceitas: IELTS (Academic ou General conforme o visto), PTE Academic, TOEFL iBT,
-  Cambridge C1 Advanced, OET [verificar lista e validade atuais].
+- Provas aceitas (testes feitos a partir de 7/8/2025): IELTS (Academic ou General conforme o
+  visto), PTE Academic, TOEFL iBT, Cambridge C1 Advanced, OET, LANGUAGECERT Academic e Michigan
+  English Test. Versões 100% online/"at home" não valem. Resultado vale até 3 anos, conforme o
+  visto: https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/english-language/proficient-english
 - Órgãos de saúde e alguns assessments exigem notas próprias, geralmente mais altas.
 
 ### Armadilhas comuns para brasileiros
@@ -255,7 +269,7 @@ Em governo e universidades, o documento principal é a resposta a *selection cri
 ## Canadá
 
 > Referência, não aconselhamento jurídico. Regras de visto, imposto e salário mudam:
-> confirme na fonte oficial antes de agir. Itens marcados com [verificar] exigem checagem.
+> confirme na fonte oficial antes de agir. Fatos conferidos em fontes oficiais em 03/12/2026; itens marcados com [verificar] ainda exigem checagem.
 
 ### Em 5 linhas
 Um dos poucos países onde dá para obter **residência permanente sem oferta de emprego**, via
@@ -281,15 +295,26 @@ Observações:
 - **CRS** (*Comprehensive Ranking System*): nota por idade, escolaridade, idioma, experiência,
   cônjuge, nomeação provincial. O governo faz sorteios (*draws*) chamando perfis acima de uma nota
   de corte que varia a cada rodada. Use a calculadora oficial do CRS no site do IRCC.
-- Existem *draws* por categoria (saúde, STEM, ofícios, francês etc.); as categorias mudam por ano [verificar].
-- Pontos por oferta de emprego no CRS foram removidos em 2025 [verificar].
+- Existem *draws* por categoria; o governo escolhe as categorias e pode mudá-las. Em 03/12/2026:
+  francês, saúde e serviços sociais, STEM, ofícios, educação, transporte, médicos, gerentes sêniores
+  e pesquisadores com experiência canadense, e recrutas militares. Confira a lista atual no IRCC.
+- Oferta de emprego no CRS: desde 3/11/2026 só dá pontos se for em ocupação de **salário alto**
+  (múltiplo do salário mediano), não exige mais LMIA e não soma com os pontos de experiência
+  canadense (é um ou outro). Oferta comum não dá pontos, mas ainda serve como requisito de
+  elegibilidade onde o programa pede (ex.: FST, alguns PNPs).
 - **Francês** dá pontos extras no CRS e há *draws* só para francófonos: é a maior alavanca para muitos brasileiros.
 - Residência permanente inclui cônjuge e filhos; cônjuge também pode somar pontos.
-- O governo reduziu metas de imigração temporária e criou limites para estudantes estrangeiros [verificar].
-  Estudar "para imigrar" ficou mais caro e menos garantido; PGWP tem regras de área de estudo [verificar].
-- Brasil não participa do programa de *working holiday* (IEC) [verificar].
-- Brasileiro precisa de visto de visitante ou eTA (só se tiver visto americano válido ou visto
-  canadense recente) [verificar].
+- O governo se comprometeu a reduzir os residentes temporários para menos de 5% da população até o
+  fim de 2027 e criou um teto anual de *study permits* (a maioria precisa de carta de atestação
+  provincial, PAL/TAL). Estudar "para imigrar" ficou mais caro e menos garantido. O PGWP exige prova
+  de idioma (CLB 7 para universidade, CLB 5 para college) e, para cursos que não são bacharelado,
+  mestrado ou doutorado, área de estudo ligada a ocupações em falta (study permit pedido a partir de
+  1º/11/2024).
+- Brasil não tem acordo de mobilidade juvenil com o Canadá, então não participa do *working holiday*
+  (IEC). Exceção estreita: estudantes de países do IAESTE podem ir via IAESTE Canada (organização
+  reconhecida pelo IRCC).
+- Brasileiro precisa de visto de visitante, ou de eTA só se viajar **de avião** e tiver tido visto
+  canadense nos últimos 10 anos ou tiver visto americano de não imigrante válido.
 
 ### Trabalho remoto a partir do Brasil
 - Empresas canadenses contratam brasileiros como contractor, especialmente tech, mas em volume
@@ -297,9 +322,12 @@ Observações:
 - Fuso: Toronto/Montreal 1-2 h atrás de Brasília; Vancouver 4-5 h. Boa sobreposição.
 - Termos: "Remote (Canada)" = precisa morar lá; "Remote (Americas/LATAM)" = possível.
 - EOR comuns: Deel, Remote, Oyster (pagos pela empresa).
-- Brasil e Canadá têm tratado contra bitributação e acordo de previdência social [verificar].
-- Trabalho remoto feito do Brasil **não conta** como experiência canadense para CEC, mas pode contar
-  como experiência estrangeira qualificada no FSW se for compatível com o código NOC [verificar].
+- Brasil e Canadá têm tratado contra bitributação (Decreto nº 92.318/1986) e acordo de previdência
+  social (em vigor desde 1º/8/2014).
+- Trabalho remoto feito do Brasil **não conta** como experiência canadense para CEC (no remoto, é
+  preciso estar fisicamente no Canadá e trabalhar para empregador canadense), mas pode contar como
+  experiência qualificada no FSW (feita no Canadá ou fora, paga, nos últimos 10 anos) se bater com
+  a descrição e as tarefas principais do código NOC.
 
 ### Currículo
 - Nome: **resume** (ou CV em academia). 1-2 páginas, papel Letter.
@@ -317,8 +345,10 @@ específica para a vaga, conectando experiência a requisitos. Pode pular quando
 - **Job Bank** (oficial do governo): https://www.jobbank.gc.ca — também mostra salários por ocupação
   e região, e algumas vagas indicam empregador com LMIA aprovado.
 - LinkedIn, Indeed Canada, Glassdoor, Workopolis, Eluta.
-- Governo federal (GC Jobs) prioriza cidadãos canadenses [verificar].
-- Para patrocínio: o governo publica lista de empregadores que obtiveram LMIA positivo [verificar].
+- Governo federal (GC Jobs): em processos externos, a lei dá preferência a veteranos e cidadãos
+  canadenses que atendem aos requisitos (Public Service Employment Act, art. 39).
+- Para patrocínio: o governo publica lista de empregadores que obtiveram LMIA positivo, no portal de
+  dados abertos (open.canada.ca, "Positive LMIA Employers List").
 - Cuidado com "vendedores de LMIA": comprar LMIA é ilegal.
 
 ### Processo seletivo e cultura
@@ -340,14 +370,15 @@ específica para a vaga, conectando experiência a requisitos. Pode pular quando
   estrangeiro; feita por organizações designadas (WES, entre outras; pagas).
 - Profissões regulamentadas são **provinciais**: engenharia (título "Engineer" protegido), enfermagem,
   medicina, direito, contabilidade (CPA), farmácia, psicologia, professores, ofícios (*Red Seal*).
-- Enfermagem: avaliação via NNAS e depois órgão provincial [verificar]. Medicina: Medical Council
+- Enfermagem: avaliação via NNAS e depois órgão provincial (o relatório do NNAS vale em todas as
+  províncias, menos Quebec e os territórios). Medicina: Medical Council
   of Canada + licença provincial; caminho longo.
 - Orientação geral sobre reconhecimento: CICIC — https://www.cicic.ca
 - Imigrar não depende da licença, mas trabalhar na profissão regulamentada sim: planeje os dois.
 
 ### Idioma
 - Express Entry exige prova aprovada: inglês **IELTS General Training**, **CELPIP-General** ou
-  PTE Core [verificar]; francês **TEF Canada** ou **TCF Canada**. Notas convertidas em níveis CLB/NCLC.
+  PTE Core; francês **TEF Canada** ou **TCF Canada**. Notas convertidas em níveis CLB/NCLC.
 - Resultado vale 2 anos. Nota alta muda muito a pontuação: vale investir aqui antes de qualquer coisa.
 - Atenção: IELTS **Academic** não é aceito para Express Entry.
 - Em Quebec, francês é necessário para viver e trabalhar fora de nichos de tech.
@@ -373,7 +404,7 @@ específica para a vaga, conectando experiência a requisitos. Pode pular quando
 ## Espanha
 
 > Referência, não aconselhamento jurídico. Regras de visto, imposto e salário mudam:
-> confirme na fonte oficial antes de agir. Itens marcados com [verificar] exigem checagem.
+> confirme na fonte oficial antes de agir. Fatos conferidos em fontes oficiais em 03/12/2026; itens marcados com [verificar] ainda exigem checagem.
 
 ### Em 5 linhas
 Faz sentido para quem fala ou aprende espanhol rápido, para profissionais qualificados contratados
@@ -381,36 +412,40 @@ por empresas grandes/tech (Madri, Barcelona, Valência, Málaga) e para quem tra
 (visto de nômade digital). Rotas comuns: profissional altamente qualificado / Blue Card via UGE e
 teletrabalho internacional. Principal barreira: salários locais modestos, desemprego alto em
 várias áreas e **homologação de diplomas demorada**. Espanhol é o idioma de trabalho fora de
-multinacionais. Brasileiro tem caminho de naturalização mais curto que a média [verificar].
+multinacionais. Brasileiro tem caminho de naturalização mais curto: 2 anos de residência legal, contra 10 na regra geral.
 
 ### Rotas de entrada
 | Rota | Para quem | Precisa de empregador? | Fonte oficial |
 |---|---|---|---|
 | Profissional altamente qualificado (Lei 14/2013, via UGE) | Diploma superior ou experiência equivalente + contrato com empresa que se enquadre | sim | https://www.inclusion.gob.es |
 | EU Blue Card (*Tarjeta azul-UE*) | Diploma superior ou experiência qualificada + salário acima do limiar | sim | https://www.inclusion.gob.es |
-| Teletrabalho de caráter internacional (nômade digital, Lei 28/2022 "de startups") | Trabalha remoto para empresa/clientes fora da Espanha, com renda mínima e vínculo prévio; parte limitada da renda pode vir de clientes espanhóis [verificar] | não | https://www.inclusion.gob.es |
-| Trabalho por conta alheia (regime geral) | Oferta de emprego; em regra depende da situação nacional de emprego / ocupações de difícil cobertura [verificar] | sim | https://www.inclusion.gob.es |
+| Teletrabalho de caráter internacional (nômade digital, Lei 28/2022 "de startups") | Trabalha remoto para empresa/clientes fora da Espanha, com renda mínima e vínculo prévio (3 meses); empregado só pode trabalhar para empresa de fora; profissional autônomo pode ter até 20% da atividade com empresas espanholas | não | https://www.inclusion.gob.es |
+| Trabalho por conta alheia (regime geral) | Oferta de emprego; depende da "situação nacional de emprego": ocupação no Catálogo de Ocupações de Difícil Cobertura (trimestral, por região) ou o empregador comprova que não achou candidato local | sim | https://www.inclusion.gob.es |
 | Empreendedor / startup | Projeto inovador avaliado pela ENISA | não | https://www.inclusion.gob.es |
-| Busca de emprego após estudos | Formados em ensino superior espanhol [verificar duração] | não | https://www.inclusion.gob.es |
+| Busca de emprego após estudos | Formados em ensino superior na Espanha (nível 6 do Quadro Europeu ou acima); até 24 meses, improrrogáveis | não | https://www.inclusion.gob.es |
 
 Observações:
 - Limiares de renda (nômade digital é atrelado a múltiplo do salário mínimo espanhol, SMI) e de
   salário (Blue Card) mudam — consulte o valor vigente.
 - As autorizações da Lei 14/2013 (UGE — Unidad de Grandes Empresas y Colectivos Estratégicos)
-  costumam ser mais rápidas que o regime geral e permitem pedido estando na Espanha legalmente [verificar].
+  têm prazo legal de decisão de 20 dias (silêncio = aprovação) e podem ser pedidas estando na
+  Espanha legalmente; o pedido prorroga a situação de residência/estada até a decisão.
 - Família pode acompanhar nas rotas da UGE.
-- Regulamento de estrangeiros reformado com vigência em 2025 (mudanças em *arraigo*, busca de
-  emprego e estudantes) [verificar]. *Arraigo* é regularização para quem já está no país há tempo;
-  não planeje morar irregularmente.
-- Naturalização: nacionais de países ibero-americanos, incluindo Brasil, precisam de menos
-  anos de residência legal que a regra geral [verificar prazo e manutenção da cidadania brasileira].
+- Novo Regulamento de Estrangeiros (Real Decreto 1155/2024) em vigor desde 20/05/2025: mudou
+  *arraigo*, vistos de busca de emprego e estudantes. *Arraigo* é regularização para quem já está
+  no país há tempo (em regra 2 anos de permanência); não planeje morar irregularmente.
+- Naturalização: nacionais de países ibero-americanos, incluindo Brasil, precisam de 2 anos de
+  residência legal (regra geral: 10) e não precisam renunciar à nacionalidade anterior (Código
+  Civil, arts. 22 e 23). Pelo lado brasileiro, desde a EC 131/2023 adquirir outra nacionalidade não
+  faz perder a brasileira.
 
 ### Trabalho remoto a partir do Brasil
 - Empresas espanholas contratam pouco no Brasil; startups usam EOR (Deel, Remote — pagos para a empresa).
 - Fuso: Madri fica 4 h à frente de Brasília no inverno europeu e 5 h no verão europeu
   (Canárias, 1 h a menos).
 - Vagas "remoto España" geralmente exigem residência e NIE (número de identificação de estrangeiro).
-- Há acordo Brasil-Espanha para evitar dupla tributação e acordo de previdência social [verificar detalhes].
+- Há convenção Brasil-Espanha para evitar dupla tributação (Decreto 76.975/1976) e acordo de
+  previdência social em vigor (lista do INSS). Detalhes de aplicação: Receita Federal e INSS.
 
 ### Currículo
 - CV, 1-2 páginas, A4. Europass ainda aparece, mas CV próprio limpo é melhor no setor privado.
@@ -446,13 +481,18 @@ InfoJobs e LinkedIn é frequentemente opcional — use quando houver campo e a v
 - Salário em bruto anual, muitas vezes em **12 ou 14 pagamentos** (*pagas extra*) — compare o anual.
 - Benefícios: *ticket restaurante*, seguro saúde privado, *retribución flexible*.
 - Regime de impatriados ("Lei Beckham"): tributação especial para quem se muda para trabalhar,
-  ampliada pela lei de startups a nômades digitais e empreendedores [verificar requisitos].
+  ampliada pela lei de startups a nômades digitais e empreendedores. Requisitos centrais (art. 93
+  da Lei do IRPF): não ter sido residente fiscal na Espanha nos 5 anos anteriores e mudar-se por
+  contrato de trabalho (inclui teletrabalho com visto de nômade digital), cargo de administrador
+  ou outra hipótese da lei; vale no ano da mudança e nos 5 seguintes.
 - Contractor (*autónomo*) na Espanha paga cota mensal de autônomo à Seguridade Social.
 
 ### Profissões regulamentadas e diplomas
 - **Homologação** (equivale ao título espanhol, obrigatória para profissão regulamentada) e
-  **equivalência** (a nível acadêmico, útil para vagas e concursos) — pedidas ao ministério
-  responsável por universidades [verificar órgão atual]. Fila historicamente longa (pode passar de um ano).
+  **equivalência** (a nível acadêmico, útil para vagas e concursos) — pedidas ao Ministério de
+  Ciência, Inovação e Universidades. Fila historicamente longa (pode passar de um ano). Em
+  24/11/2026 o governo aprovou novo Real Decreto de reconhecimento (ONR-NARIC como autoridade
+  única, meta de pouco mais de 4 meses por processo); confira se já está em vigor [verificar].
 - Regulamentadas: medicina, enfermagem, odontologia, fisioterapia, farmácia, psicologia sanitária,
   arquitetura, engenharias "de caminos"/industriais etc., advocacia (exige requisitos próprios).
 - Médicos que querem especialidade fazem o MIR (prova nacional de residência).
@@ -464,7 +504,8 @@ InfoJobs e LinkedIn é frequentemente opcional — use quando houver campo e a v
 - Espanhol é exigido na grande maioria das vagas; inglês sozinho funciona em parte de tech e multinacionais.
 - Visto de trabalho: sem prova de idioma.
 - Nacionalidade: exige DELE A2 ou superior e prova de cultura (CCSE); a dispensa do DELE vale
-  para nacionais de países de língua espanhola, então brasileiro em regra precisa fazer [verificar].
+  só para nacionais dos países de língua espanhola listados no Real Decreto 1004/2015 — o Brasil
+  não está na lista, então brasileiro precisa fazer as duas provas.
 - Provas: DELE (Instituto Cervantes, presente no Brasil) e SIELE.
 
 ### Armadilhas comuns para brasileiros
@@ -477,7 +518,7 @@ InfoJobs e LinkedIn é frequentemente opcional — use quando houver campo e a v
 ### Fontes oficiais
 - Ministério de Inclusão, Seguridade Social e Migrações (portal de imigração): https://www.inclusion.gob.es
 - Ministério de Assuntos Exteriores (vistos, consulados): https://www.exteriores.gob.es
-- Homologação/equivalência de títulos: https://www.universidades.gob.es [verificar domínio atual]
+- Homologação/equivalência de títulos (Ministério de Ciência, Inovação e Universidades; o antigo universidades.gob.es redireciona para cá): https://www.ciencia.gob.es
 - SEPE: https://www.sepe.es
 - Agencia Tributaria: https://sede.agenciatributaria.gob.es
 - Instituto Cervantes (DELE/CCSE): https://www.cervantes.es
@@ -488,7 +529,7 @@ InfoJobs e LinkedIn é frequentemente opcional — use quando houver campo e a v
 ## Estados Unidos
 
 > Referência, não aconselhamento jurídico. Regras de visto, imposto e salário mudam:
-> confirme na fonte oficial antes de agir. Itens marcados com [verificar] exigem checagem.
+> confirme na fonte oficial antes de agir. Fatos conferidos em fontes oficiais em 03/12/2026; itens marcados com [verificar] ainda exigem checagem.
 
 ### Em 5 linhas
 Maior mercado de trabalho remoto para brasileiros, principalmente em tecnologia, design, marketing,
@@ -511,18 +552,26 @@ específicos (O-1, L-1, EB-2 NIW). Trabalho é 100% em inglês, com fuso próxim
 
 Observações:
 - **H-1B**: há limite anual de vagas e, quando a demanda supera, sorteio. Muita gente participa
-  vários anos sem ser sorteada. Em 2025 foram anunciadas mudanças (taxa adicional alta para novas
-  petições e seleção ponderada por salário) [verificar]. Universidades e institutos de pesquisa
-  costumam ser isentos do limite (*cap-exempt*) [verificar].
+  vários anos sem ser sorteada. Desde o ciclo do ano fiscal 2027 o sorteio é **ponderado pelo nível
+  salarial** da oferta (salário mais alto = mais chance). A proclamação de set/2025 exigiu pagamento
+  extra de US$ 100 mil em certas petições novas (beneficiário fora dos EUA sem visto H-1B válido);
+  em jun/2026 um tribunal federal anulou a orientação da USCIS que aplicava essa cobrança, e a USCIS
+  diz cumprir a decisão, mas pretende cobrar se ela cair — situação em disputa judicial; confira
+  a página H-1B da USCIS antes de agir [verificar]. Universidades (e entidades sem fins lucrativos ligadas a
+  elas), organizações de pesquisa sem fins lucrativos e de pesquisa do governo são isentas do limite
+  (*cap-exempt*).
 - **Não existe para brasileiros**: TN (só Canadá/México), E-3 (só Austrália), H-1B1 (Chile/Singapura).
   E-1/E-2 (investidor/comerciante por tratado) **não** estão disponíveis para cidadania brasileira;
-  quem tem cidadania italiana, portuguesa etc. pode verificar elegibilidade por ela [verificar].
+  quem tem cidadania italiana, portuguesa etc. pode ser elegível por ela (Itália e Portugal estão na
+  lista de países com tratado do Departamento de Estado).
 - **Green card baseado em emprego** tem fila por categoria e país; o Brasil entra em "rest of world".
-  Consulte o *Visa Bulletin* (travel.state.gov) para ver a data de corte atual [verificar].
+  Consulte o *Visa Bulletin* mensal do Departamento de Estado (travel.state.gov) para ver a data de
+  corte atual; a USCIS indica a cada mês qual tabela do boletim usar.
 - H-1B, L-1 e O-1 permitem levar cônjuge e filhos; cônjuge de L-1 pode trabalhar, de H-1B só em
-  casos específicos (H-4 EAD) [verificar]. H-1B e L-1 permitem pedir green card depois.
+  casos específicos (H-4 EAD). H-1B e L-1 permitem pedir green card depois.
 - Visto de turista (B1/B2) **não autoriza trabalhar**, nem "remoto para empresa americana" lá dentro.
-- Loteria de green card (DV Lottery): o Brasil costuma não ser elegível por excesso de imigração [verificar].
+- Loteria de green card (DV Lottery): o Brasil está fora há anos por excesso de imigração (inelegível
+  no DV-2026, última instrução que conferimos). A lista muda a cada edição: confira em travel.state.gov.
 
 ### Trabalho remoto a partir do Brasil
 - Muito comum. Empresas americanas contratam brasileiros como **contractor** (prestador de serviço),
@@ -536,7 +585,7 @@ Observações:
   imposto americano sobre serviço prestado fora dos EUA. No Brasil, a renda é tributada (carnê-leão
   como pessoa física ou via empresa PJ) — veja um contador.
 - Brasil e EUA **não têm** tratado amplo contra bitributação; existe acordo de previdência social
-  (totalização) em vigor desde 2018 [verificar], relevante para quem é empregado lá.
+  (totalização) em vigor desde 1º/10/2018 (Decreto nº 9.422/2018), relevante para quem é empregado lá.
 - Contractor não tem férias, 401(k) nem plano de saúde: negocie valor que compense isso.
 
 ### Currículo
@@ -569,7 +618,8 @@ ONGs costuma ser obrigatória. Melhor gastar energia em indicação (*referral*)
 - Perguntam expectativa salarial cedo; tenha número em dólar pesquisado.
 - *References* (ex-chefes que atestam seu trabalho) e *background check* são comuns no fim.
 - Emprego nos EUA é geralmente *at-will*: demissão sem aviso prévio é legal, e quem tem visto
-  tem prazo curto para achar outro empregador [verificar].
+  tem prazo curto para achar outro empregador (H-1B, L-1, O-1 e outros: até 60 dias de tolerância,
+  uma vez por período de validade, a critério do governo).
 
 ### Salário e pacote
 - Fontes: Levels.fyi (tech), Glassdoor, BLS Occupational Employment and Wage Statistics (bls.gov),
@@ -584,9 +634,11 @@ ONGs costuma ser obrigatória. Melhor gastar energia em indicação (*referral*)
   empresa privada (WES, ECE etc., pagos) para equivalência ao grau americano.
 - Licença profissional é **estadual**: cada estado tem seu board.
 - Medicina: USMLE + certificação ECFMG + residência nos EUA. Caminho longo e competitivo.
-- Enfermagem: NCLEX + board estadual; enfermagem tem histórico de patrocínio de green card [verificar].
+- Enfermagem: NCLEX + board estadual; enfermagem está na "Schedule A" do Departamento do Trabalho
+  (ocupação com falta de profissionais), o que simplifica o green card patrocinado.
 - Direito: bar exam estadual; poucos estados (ex.: NY, CA) aceitam formação estrangeira com requisitos [verificar].
-- Contabilidade: CPA por board estadual; avaliação de diploma via NASBA [verificar].
+- Contabilidade: CPA por board estadual; avaliação de diploma estrangeiro pelo NIES, serviço da NASBA
+  (confira no board do estado qual avaliação ele aceita).
 - Engenharia: PE só obrigatório para assinar projetos; muitas vagas não exigem.
 
 ### Idioma
@@ -616,7 +668,7 @@ oral fluente em reunião pesa mais que gramática perfeita.
 ## Holanda (Países Baixos)
 
 > Referência, não aconselhamento jurídico. Regras de visto, imposto e salário mudam:
-> confirme na fonte oficial antes de agir. Itens marcados com [verificar] exigem checagem.
+> confirme na fonte oficial antes de agir. Fatos conferidos em fontes oficiais em 03/12/2026; itens marcados com [verificar] ainda exigem checagem.
 
 ### Em 5 linhas
 Faz sentido para quem trabalha em empresa internacional (tech, engenharia, logística, finanças,
@@ -631,7 +683,7 @@ setor público, varejo) o holandês é exigido. Contratação remota a partir do
 |---|---|---|---|
 | Highly Skilled Migrant (*kennismigrant*) | Profissional com oferta acima do salário mínimo exigido (faixas por idade) | sim, *recognised sponsor* | https://ind.nl |
 | EU Blue Card | Diploma superior + oferta acima do limiar Blue Card | sim | https://ind.nl |
-| Orientation year (*zoekjaar hoogopgeleiden*) | Formados na Holanda ou em universidades de rankings específicos, até alguns anos após formar [verificar] | não | https://ind.nl |
+| Orientation year (*zoekjaar hoogopgeleiden*) | Pedido em até 3 anos após formar: graduação/mestrado na Holanda, ou mestrado/doutorado/pós-mestrado em instituição estrangeira no top 200 de 2 dos 3 rankings aceitos (THE, QS, Shanghai); diploma estrangeiro exige prova de inglês e avaliação da Nuffic. Graduação feita no Brasil não conta | não | https://ind.nl |
 | Autônomo (*self-employed*) | Quem abre negócio próprio; avaliação por pontos de interesse econômico | não | https://ind.nl |
 | Startup visa | Fundador com *facilitator* aprovado | não (precisa de facilitator) | https://ind.nl |
 | Pesquisador / estudante | Doutorado, pós-doc, mestrado | instituição | https://ind.nl |
@@ -639,11 +691,14 @@ setor público, varejo) o holandês é exigido. Contratação remota a partir do
 Observações:
 - O salário mínimo do *kennismigrant* tem faixas (acima de 30 anos, abaixo de 30, recém-formado)
   e é reajustado todo ano pelo IND — ver tabela vigente, não confie em número de blog.
-- Brasileiro não é isento de MVV (visto de entrada de longa duração): o empregador faz o pedido
-  combinado (procedimento TEV) e a pessoa retira o visto no consulado [verificar].
-- Cônjuge/parceiro(a) e filhos podem ir junto; o parceiro geralmente pode trabalhar sem permissão separada [verificar].
-- Residência permanente ou naturalização costumam exigir 5 anos de residência e o exame de
-  integração (*inburgering*); o nível de holandês exigido está subindo [verificar].
+- Brasileiro não é isento de MVV (visto de entrada de longa duração): o empregador pede MVV e
+  autorização de residência juntos (procedimento TEV) e, aprovado, a pessoa marca horário na
+  embaixada/consulado em até 3 meses para colocar o MVV no passaporte.
+- Cônjuge/parceiro(a) e filhos podem ir junto; o parceiro de quem tem *kennismigrant* ou Blue Card
+  pode trabalhar livremente, sem permissão separada (TWV).
+- Residência permanente e naturalização exigem 5 anos seguidos de residência e o exame de
+  integração (*inburgering*), hoje em nível A2 segundo o IND. A naturalização em geral exige
+  renunciar à nacionalidade atual (há exceções). Regras podem mudar: confira no IND antes de planejar.
 - O *DAFT* (tratado Holanda-EUA) **não vale para brasileiros**, apesar de aparecer muito em fórum.
 
 ### Trabalho remoto a partir do Brasil
@@ -683,25 +738,28 @@ excessiva. Se a vaga for só por formulário sem campo de carta, pode pular.
   admita o que não sabe.
 - Hierarquia plana: espera-se iniciativa e opinião própria.
 - Referências (*references*) de ex-gestores são pedidas com frequência; tenha contatos que falem inglês.
-- Algumas funções exigem certificado de conduta (VOG) [verificar].
+- Muitas funções exigem certificado de conduta (VOG), emitido pela Justis.
 
 ### Salário e pacote
 - Fontes de faixa: Glassdoor, Levels.fyi (tech), relatórios de recrutadoras, acordos coletivos
   (CAO) do setor, quando houver.
 - Termos: *gross annual salary*, *holiday allowance* (*vakantiegeld*, adicional anual previsto em lei),
   *pension* via empregador, *13th month* (alguns setores), *travel allowance*.
-- Regime de 30% (*30% ruling*): parte do salário isenta de imposto para trabalhadores trazidos
-  do exterior, com requisito de salário mínimo. As regras foram alteradas recentemente
-  (percentual, duração e teto) e há mudanças programadas para os próximos anos [verificar] —
-  consulte a Belastingdienst e confirme com o empregador se ele vai solicitar.
+- Regime de 30% (hoje chamado *expatregeling* / *Expat Scheme*): o empregador pode pagar até 30%
+  do salário isento de imposto a quem foi recrutado no exterior (morando a mais de 150 km da
+  fronteira holandesa em mais de 16 dos 24 meses anteriores), por até 5 anos,
+  com salário mínimo e teto da isenção reajustados todo ano (ver Belastingdienst). O empregador
+  não é obrigado a dar os 30% — combine antes. Há mudança de percentual anunciada para 2027,
+  dependente do Parlamento [verificar] — confirme com o empregador se ele vai solicitar.
 - Contractor remoto no Brasil não tem nenhum desses benefícios: compare com o valor líquido final.
 
 ### Profissões regulamentadas e diplomas
 - Avaliação de diploma estrangeiro: Nuffic / IDW (Internationale Diplomawaardering). Útil para
   provar nível em vagas e, em alguns casos, para o orientation year.
 - Saúde (médico, enfermeiro, dentista, fisioterapeuta, farmacêutico etc.): registro no BIG-register,
-  com procedimento para diploma de fora da UE, prova de holandês e prova de conhecimento [verificar].
-  Leva tempo; não é rota rápida.
+  com procedimento próprio para diploma de fora da UE (*verklaring van vakbekwaamheid*), holandês
+  no nível exigido e prova de conhecimento profissional (BI-toets). Leva tempo; não é rota rápida
+  (o BIG-register relatou longa espera na BI-toets de médicos em 2026).
 - Advogado: diploma brasileiro não dá acesso direto à advocacia holandesa.
 - Professores, psicólogos e outras áreas também têm registro próprio; consulte o órgão antes de mudar.
 
@@ -709,7 +767,7 @@ excessiva. Se a vaga for só por formulário sem campo de carta, pode pular.
 - Trabalho: inglês em empresas internacionais; holandês para atendimento ao público, saúde,
   educação, governo e boa parte das PMEs.
 - Visto de trabalho (*kennismigrant*, Blue Card): não há prova de idioma exigida pelo IND.
-- Integração/permanente: exame de holandês (*inburgering*) [verificar nível vigente].
+- Integração/permanente: exame de integração (*inburgering*), hoje em nível A2 (IND).
 - Aprender holandês aumenta muito o leque de vagas fora de tech.
 
 ### Armadilhas comuns para brasileiros
@@ -727,6 +785,7 @@ excessiva. Se a vaga for só por formulário sem campo de carta, pode pular.
 - Belastingdienst (impostos, regime de 30%): https://www.belastingdienst.nl
 - Nuffic (avaliação de diplomas): https://www.nuffic.nl
 - BIG-register (profissões de saúde): https://www.bigregister.nl
+- Justis (certificado de conduta, VOG): https://www.justis.nl
 - UWV / werk.nl: https://www.werk.nl
 - EURES: https://eures.europa.eu
 
@@ -735,7 +794,7 @@ excessiva. Se a vaga for só por formulário sem campo de carta, pode pular.
 ## Irlanda
 
 > Referência, não aconselhamento jurídico. Regras de visto, imposto e salário mudam:
-> confirme na fonte oficial antes de agir. Itens marcados com [verificar] exigem checagem.
+> confirme na fonte oficial antes de agir. Fatos conferidos em fontes oficiais em 03/12/2026; itens marcados com [verificar] ainda exigem checagem.
 
 ### Em 5 linhas
 País de língua inglesa na União Europeia, com sede europeia de muitas big techs, farmacêuticas e
@@ -757,17 +816,23 @@ cara e escassa, sobretudo em Dublin. Quem tem cidadania europeia trabalha sem pe
 Observações:
 - **Critical Skills (CSEP)**: duas faixas de salário mínimo — uma menor para ocupações da lista
   (com graduação relevante) e uma maior para qualquer ocupação não inelegível. Os valores são
-  reajustados por cronograma do governo [verificar em enterprise.gov.ie]. Após 2 anos, permite
-  pedir Stamp 4 (residência sem precisar de permissão de trabalho) [verificar].
-- Cônjuge de titular de CSEP pode trabalhar sem permissão própria (Stamp 1G) [verificar].
+  reajustados por um cronograma do governo (*Minimum Annual Remuneration roadmap*; último reajuste
+  em 1/3/2026) — ver valores atuais em enterprise.gov.ie. Após 21 meses trabalhando na Irlanda,
+  permite pedir Stamp 4 (residência sem precisar de permissão de trabalho).
+- Cônjuge ou companheiro(a) de titular de CSEP pode vir de imediato e trabalhar sem permissão
+  própria (Stamp 1G).
 - **General Employment Permit**: exige *Labour Market Needs Test* (vaga anunciada antes para
-  candidatos UE) na maioria dos casos e regra de que parte dos funcionários da empresa seja
-  UE/EEE [verificar]. Ocupação não pode estar na *Ineligible Occupations List*.
-- As listas de ocupações são revisadas periodicamente [verificar].
+  candidatos UE) na maioria dos casos e a regra "50:50" (pelo menos metade dos funcionários da
+  empresa deve ser UE/EEE). Ocupação não pode estar na *Ineligible Occupations List*. Stamp 4 só
+  após 57 meses.
+- As listas de ocupações são revisadas periodicamente (a revisão de 2025 teve relatório publicado
+  em maio de 2026): veja "latest updates" em enterprise.gov.ie.
 - Quem chega com permissão registra-se na imigração (IRP) e pede o **PPS number** (número fiscal/social).
 - Brasileiro não precisa de visto para entrar como visitante, mas visitante não pode trabalhar.
-- **Stamp 2**: permite trabalhar em horas limitadas; o tempo em Stamp 2 conta pouco ou nada para
-  residência, e as regras de escolas de inglês mudaram [verificar]. Bom para idioma, ruim como
+- **Stamp 2**: permite trabalhar até 20 h/semana no período letivo e 40 h/semana nas férias; o
+  tempo em Stamp 2 **não conta** para naturalização (salvo exceção para "young adults"). Curso de
+  inglês precisa estar na lista oficial (ILEP) e há limite de cursos de idioma por estudante — confira
+  as regras atuais em citizensinformation.ie/irishimmigration.ie. Bom para idioma, ruim como
   estratégia de carreira.
 
 ### Trabalho remoto a partir do Brasil
@@ -808,8 +873,8 @@ muitas vezes opcional.
 
 ### Salário e pacote
 - Fontes: CSO (estatísticas oficiais), Glassdoor, Levels.fyi (tech), guias salariais de recrutadoras.
-- Termos: *base salary*, *bonus*, *pension* (aposentadoria; auto-inscrição obrigatória sendo
-  implementada [verificar]), *health insurance* privado (muito comum como benefício),
+- Termos: *base salary*, *bonus*, *pension* (aposentadoria; desde 1/1/2026 há auto-inscrição no
+  plano público *MyFutureFund* para quem não tem previdência pelo empregador), *health insurance* privado (muito comum como benefício),
   *annual leave*.
 - Impostos: Income Tax + USC + PRSI, retidos via PAYE. Simule na Revenue (revenue.ie).
 - Compare salário com aluguel: em Dublin, moradia pode consumir parte grande da renda.
@@ -824,7 +889,8 @@ muitas vezes opcional.
 
 ### Idioma
 - Permissão de trabalho em geral não exige prova de inglês, mas a entrevista filtra.
-- Órgãos de saúde exigem IELTS Academic ou OET com nota alta [verificar].
+- Órgãos de saúde exigem IELTS Academic ou OET com nota alta (ex.: NMBI, para enfermagem, aceita
+  IELTS Academic ou OET com resultado de até 2 anos).
 - Sotaque irlandês e gírias levam tempo para entender; inglês do dia a dia é bem informal.
 
 ### Armadilhas comuns para brasileiros
@@ -833,7 +899,9 @@ muitas vezes opcional.
 - Aceitar oferta com salário abaixo do limiar do permit ou ocupação inelegível.
 - Não saber que cidadão europeu (passaporte italiano/português) não precisa de permit — e
   que isso amplia muito as vagas.
-- Esquecer que General Employment Permit não dá ao cônjuge o mesmo acesso a trabalho que o CSEP [verificar].
+- Esquecer que no General Employment Permit a família só pode vir após 1 ano (no CSEP, de imediato).
+  Desde 15/5/2024, o cônjuge/companheiro(a) de titular de GEP que mora na Irlanda com a família
+  também pode trabalhar sem permissão própria (Stamp 1G).
 
 ### Fontes oficiais
 - Permissões de trabalho (DETE): https://enterprise.gov.ie
@@ -848,7 +916,7 @@ muitas vezes opcional.
 ## Portugal
 
 > Referência, não aconselhamento jurídico. Regras de visto, imposto e salário mudam:
-> confirme na fonte oficial antes de agir. Itens marcados com [verificar] exigem checagem.
+> confirme na fonte oficial antes de agir. Fatos conferidos em fontes oficiais em 03/12/2026; itens marcados com [verificar] ainda exigem checagem.
 
 ### Em 5 linhas
 O destino europeu mais fácil para brasileiros em idioma e adaptação, com vários tipos de visto e
@@ -864,20 +932,28 @@ checagem recente. Muitos brasileiros moram em Portugal trabalhando remoto para e
 | Trabalho subordinado | Oferta/contrato com empresa portuguesa | sim | https://vistos.mne.gov.pt |
 | Atividade altamente qualificada | Profissional qualificado com contrato ou proposta (inclui pesquisa e docência) | sim | https://vistos.mne.gov.pt |
 | EU Blue Card | Diploma superior + contrato acima do limiar | sim | https://vistos.mne.gov.pt |
-| Procura de trabalho | Visto temporário para procurar emprego no país; regras restringidas em 2025, possivelmente só para qualificados [verificar] | não | https://vistos.mne.gov.pt |
+| Procura de trabalho qualificado | Desde a Lei 61/2025, só para quem tem "competências técnicas especializadas" (definidas em portaria); 120 dias, prorrogáveis por 60. Em 03/12/2026 o MNE informa que o visto **ainda não está disponível nos consulados**, aguardando regulamentação | não | https://vistos.mne.gov.pt |
 | Nômade digital (trabalho remoto) | Quem trabalha remoto para empresa/clientes de fora de Portugal, com renda mínima exigida | não (precisa de vínculo/clientes no exterior) | https://vistos.mne.gov.pt |
 | Atividade independente / empreendedor | Prestador de serviço ou quem abre empresa | não | https://vistos.mne.gov.pt |
-| Mobilidade CPLP | Cidadãos de países da CPLP; regras mudaram em 2025, exigindo visto consular prévio [verificar] | não | https://aima.gov.pt |
+| Mobilidade CPLP | Cidadãos de países do Acordo CPLP; desde a Lei 61/2025, a autorização de residência CPLP só pode ser pedida na AIMA por quem já tem **visto de residência** (consular) | não | https://vistos.mne.gov.pt |
 
 Observações:
 - A renda mínima do nômade digital é atrelada ao salário mínimo português (múltiplo dele) e muda todo ano.
-- A "manifestação de interesse" (regularizar após entrar como turista) foi extinta em 2024 [verificar].
+- A "manifestação de interesse" (regularizar após entrar como turista) foi extinta pelo Decreto-Lei 37-A/2024, de 3 de junho de 2024.
   **Não planeje entrar como turista para resolver depois.**
 - AIMA (Agência para a Integração, Migrações e Asilo) substituiu o SEF em 2023 e tem histórico de
   atrasos longos para agendamento e renovação.
-- Reagrupamento familiar existe, mas teve requisitos endurecidos em 2025 [verificar].
-- Nacionalidade: as regras de prazo de residência foram alteradas em 2025, com aumento do tempo
-  exigido e tratamento diferente para lusófonos [verificar — houve questionamento no Tribunal Constitucional].
+- Reagrupamento familiar (Lei 61/2025): em regra exige autorização de residência válida há pelo
+  menos 2 anos (15 meses para cônjuge que coabitou 18 meses antes), além de alojamento e meios de
+  subsistência; os familiares devem cumprir medidas de integração (formação em português). Não se
+  aplica o prazo a filhos menores nem a familiares de titulares de autorização para atividade
+  altamente qualificada, investimento ou Blue Card.
+- Nacionalidade: a Lei Orgânica 1/2026 (18/05/2026, em vigor desde 19/05/2026) passou a exigir
+  **7 anos** de residência legal para nacionais da CPLP (inclui Brasil) e da UE e 10 anos para os
+  demais, além de comprovar (teste ou certificado) cultura, história e símbolos portugueses — o
+  conhecimento da língua é presumido para nacionais da CPLP. Uma primeira versão foi barrada em parte
+  pelo Tribunal Constitucional (Acórdão 1133/2025, de 15/12/2025); os prazos não foram afetados.
+  Pedidos já pendentes em 19/05/2026 seguem a lei anterior.
 - Estatuto de Igualdade (Tratado de Porto Seguro, 2000): brasileiro com residência legal pode
   pedir igualdade de direitos com portugueses (inclusive alguns direitos políticos). Não é visto.
 
@@ -886,7 +962,8 @@ Observações:
   Portugal trabalhando para EUA/Europa.
 - Fuso: Lisboa fica 3 h à frente de Brasília no inverno europeu e 4 h no verão europeu —
   o fuso mais amigável da Europa para quem atende Brasil e Europa.
-- Há acordo Brasil-Portugal para evitar dupla tributação e acordo de previdência social [verificar detalhes].
+- Há convenção Brasil-Portugal para evitar dupla tributação (Decreto 4.012/2001) e acordo de
+  previdência social em vigor (lista do INSS). Detalhes de aplicação: Receita Federal e INSS.
 
 ### Currículo
 - CV, 1-2 páginas, A4. O modelo Europass é bem aceito e ainda comum em Portugal (especialmente
@@ -922,17 +999,24 @@ público, academia e empresas tradicionais. Uma página, tom formal-cordial. Em 
   sempre valores anuais.
 - Benefícios: subsídio de alimentação (às vezes em cartão), seguro de saúde privado, bônus.
 - Contrato a termo (prazo determinado) é comum na entrada; contrato sem termo é o efetivo.
-- Regimes fiscais: o antigo RNH (residente não habitual) foi encerrado para novos pedidos e
-  substituído por um regime de incentivo para atividades qualificadas/inovação (IFICI) [verificar];
-  existe IRS Jovem para jovens [verificar critérios]. Ver Portal das Finanças.
+- Regimes fiscais: o antigo RNH (residente não habitual) foi revogado pela Lei 82/2023 (só regime
+  transitório) e substituído pelo IFICI (art. 58.º-A do Estatuto dos Benefícios Fiscais), para quem
+  não foi residente nos 5 anos anteriores e exerce atividades elegíveis listadas na lei (docência
+  e pesquisa, startups certificadas, profissões altamente qualificadas em empresas elegíveis etc.)
+  — não vale para qualquer trabalho. IRS Jovem: isenção parcial para quem tem até 35 anos, nos
+  10 primeiros anos de rendimentos, decrescente (100% no 1.º ano até 25% no 8.º-10.º), com teto
+  ligado ao IAS. Ver Portal das Finanças.
 
 ### Profissões regulamentadas e diplomas
-- Reconhecimento de graus: DGES (Direção-Geral do Ensino Superior) — reconhecimento automático,
-  de nível ou específico. Alguns graus brasileiros podem ter caminho simplificado [verificar].
+- Reconhecimento de graus: IES — Instituto para o Ensino Superior (assumiu as funções da antiga
+  DGES) — reconhecimento automático, de nível ou específico. O automático vale só para graus da
+  lista fixada pela comissão de reconhecimento; confira se o seu grau brasileiro consta [verificar].
 - Profissões regulamentadas exigem inscrição na ordem: Ordem dos Engenheiros, Ordem dos Médicos,
   Ordem dos Enfermeiros, Ordem dos Psicólogos, Ordem dos Arquitectos, Ordem dos Advogados etc.
-  Cada uma tem seu processo; a de advogados mudou as regras de reciprocidade com a OAB [verificar].
-- Médicos: reconhecimento específico + prova de comunicação/conhecimento [verificar].
+  Cada uma tem seu processo; a inscrição de advogados brasileiros depende das regras de
+  reciprocidade com a OAB, que já mudaram — confirme no portal da Ordem dos Advogados [verificar].
+- Médicos: reconhecimento do diploma + inscrição na Ordem dos Médicos. A Prova de Comunicação
+  Médica é dispensada para quem cursou Medicina em português (caso do diploma brasileiro).
 - Professores do ensino básico/secundário: exige habilitação reconhecida; processo demorado.
 - Documentos brasileiros precisam de apostila de Haia.
 
@@ -946,7 +1030,7 @@ público, academia e empresas tradicionais. Uma página, tom formal-cordial. Em 
 - Supor que salário português dá o mesmo padrão de vida que um salário médio-alto no Brasil.
 - Aluguel em Lisboa e Porto muito caro para salários locais; contratos exigem fiador ou vários meses adiantados.
 - Basear-se em vídeo/post antigo: as rotas de 2023 (manifestação de interesse, CPLP simplificada)
-  mudaram ou acabaram [verificar].
+  acabaram (2024) ou mudaram (Lei 61/2025).
 - Contar com prazo da AIMA: atrasos podem deixar a pessoa meses sem cartão de residência.
 - Ofertas de "contrato garantido" mediante pagamento: golpe.
 
@@ -954,7 +1038,7 @@ público, academia e empresas tradicionais. Uma página, tom formal-cordial. Em 
 - Vistos (MNE): https://vistos.mne.gov.pt
 - AIMA: https://aima.gov.pt
 - ePortugal (serviços públicos): https://eportugal.gov.pt
-- DGES (reconhecimento de graus): https://www.dges.gov.pt
+- IES — Instituto para o Ensino Superior (reconhecimento de graus, antiga DGES): https://iesuperior.pt/reconhecimento/
 - IEFP: https://www.iefp.pt
 - Portal das Finanças: https://www.portaldasfinancas.gov.pt
 - Consulado/Embaixada de Portugal no Brasil: https://www.portaldiplomatico.mne.gov.pt
@@ -965,7 +1049,7 @@ público, academia e empresas tradicionais. Uma página, tom formal-cordial. Em 
 ## Reino Unido
 
 > Referência, não aconselhamento jurídico. Regras de visto, imposto e salário mudam:
-> confirme na fonte oficial antes de agir. Itens marcados com [verificar] exigem checagem.
+> confirme na fonte oficial antes de agir. Fatos conferidos em fontes oficiais em 03/12/2026; itens marcados com [verificar] ainda exigem checagem.
 
 ### Em 5 linhas
 Faz sentido para quem tem oferta de empresa com **licença de sponsor** e ocupação elegível, ou
@@ -988,15 +1072,25 @@ Observações:
 - **Skilled Worker**: o empregador emite um *Certificate of Sponsorship*. O cargo precisa estar na
   lista de ocupações elegíveis (códigos SOC) e pagar acima do maior entre o mínimo geral e a
   "going rate" da ocupação. Limiares e nível de qualificação exigido foram endurecidos em 2024 e
-  2025 (exigência de nível de graduação, RQF 6, para novos pedidos) [verificar].
+  2025: desde 22/07/2025, novos pedidos exigem ocupação de nível de graduação (RQF 6, "higher
+  skilled"); ocupações de nível médio (RQF 3-5) só entram se estiverem na *Immigration Salary List*
+  ou na *Temporary Shortage List*. Quem já tinha o visto antes dessa data segue regras de transição.
 - Há taxas de visto e a **Immigration Health Surcharge** (taxa anual para usar o NHS), paga
-  adiantada por todo o período: o custo total para família é alto [verificar valores no gov.uk].
-- Recrutamento de *care workers* do exterior foi fechado em 2025 [verificar].
-- Global Talent: endosso por órgãos designados (Royal Society, British Academy, UKRI, Arts Council
-  etc.). O endosso de tech digital mudou de órgão após o fim da Tech Nation [verificar].
+  adiantada por todo o período: o custo total para família é alto. Valor reajustado pelo governo
+  (em 03/12/2026: £1.035 por ano por adulto) — ver https://www.gov.uk/healthcare-immigration-application
+- Recrutamento de *care workers* do exterior foi fechado em julho de 2025: os códigos 6135 e 6136
+  hoje só valem para prorrogar ou trocar de visto dentro do Reino Unido, com regras de transição.
+- Global Talent: endosso por órgãos designados (Royal Society, British Academy, Royal Academy of
+  Engineering, UKRI, Arts Council England etc.). Em tecnologia digital, o gov.uk indica hoje a
+  **Tech Nation** como órgão endossante: https://www.gov.uk/global-talent-digital-technology
 - Leva cônjuge e filhos na maioria das rotas (dependentes de estudante foram restringidos).
-- Residência permanente (ILR) tradicionalmente após 5 anos; o governo propôs ampliar para 10 [verificar].
-- Brasil não participa do Youth Mobility Scheme [verificar]. Brasileiro visitante precisa de ETA [verificar].
+- Residência permanente (ILR): hoje, no Skilled Worker, após 5 anos. O governo já decidiu (resposta
+  à consulta *Earned Settlement*) elevar o ponto de partida para 10 anos, com redução para quem
+  comprovar contribuição; as regras detalhadas e a data de entrada em vigor ainda não foram
+  publicadas [verificar data de entrada em vigor]:
+  https://www.gov.uk/government/consultations/earned-settlement
+- Brasil não participa do Youth Mobility Scheme. Brasileiro visitante precisa de ETA (exigida de
+  brasileiros desde 8/1/2025): https://www.gov.uk/eta
 - Visitante não pode trabalhar, nem remoto para empresa britânica estando lá.
 
 ### Trabalho remoto a partir do Brasil
@@ -1006,7 +1100,9 @@ Observações:
   tarde de lá = sua manhã/início de tarde. Sobreposição boa.
 - Termos: "Remote (UK)" exige *right to work* no Reino Unido; procure "EMEA", "Europe time zones",
   "anywhere". Algumas aceitam LATAM se o fuso fechar.
-- Brasil e Reino Unido assinaram tratado contra bitributação recentemente [verificar se já em vigor].
+- Brasil e Reino Unido assinaram tratado contra bitributação em 29/11/2022, mas ele ainda **não**
+  está em vigor segundo o governo britânico:
+  https://www.gov.uk/government/publications/brazil-tax-treaties
 
 ### Currículo
 - Nome: **CV**. 2 páginas é o padrão; papel A4.
@@ -1054,12 +1150,16 @@ respondendo item por item à *person specification* (lista de critérios): siga 
   Muitas vezes o empregador nem pede; para visto pode ser necessário em alguns casos.
 - Medicina: GMC (prova PLAB ou outra rota). Enfermagem: NMC (CBT + OSCE). Direito: SRA (exame SQE)
   para *solicitor*. Engenharia: registro no Engineering Council (*Chartered*) não é obrigatório
-  para trabalhar. Professores: reconhecimento do QTS [verificar regras para diploma brasileiro].
+  para trabalhar. Professores: QTS (Inglaterra). Professor formado fora do Reino Unido pode lecionar
+  até 4 anos sem QTS; as rotas (serviço *Apply for QTS in England*, *assessment only*, formação
+  na Inglaterra, iQTS) dependem de onde você se formou, da matéria e da experiência:
+  https://www.gov.uk/government/publications/apply-for-qualified-teacher-status-qts-if-you-teach-outside-the-uk
 - Contabilidade: ACCA, ICAEW e CIMA são qualificações profissionais, não licença obrigatória
   para a maioria das funções.
 
 ### Idioma
-- Skilled Worker exige inglês de nível B1 (CEFR) [verificar: aumento para B2 anunciado]. Prova via
+- Skilled Worker exige inglês de nível **B2** (CEFR) para novos pedidos desde 8/1/2026 (quem já
+  tinha o visto antes disso e prorroga continua com B1). Prova via
   **SELT** (teste aprovado pelo Home Office, como IELTS for UKVI) ou diploma reconhecido como
   ministrado em inglês.
 - Órgãos de saúde exigem nota alta (IELTS Academic ou OET).
@@ -1086,7 +1186,7 @@ respondendo item por item à *person specification* (lista de critérios): siga 
 ## União Europeia (visão transversal)
 
 > Referência, não aconselhamento jurídico. Regras de visto, imposto e salário mudam:
-> confirme na fonte oficial antes de agir. Itens marcados com [verificar] exigem checagem.
+> confirme na fonte oficial antes de agir. Fatos conferidos em fontes oficiais em 03/12/2026; itens marcados com [verificar] ainda exigem checagem.
 > Este arquivo cobre o que vale para vários países da UE. Detalhes por país estão em
 > `holanda.md`, `alemanha.md`, `portugal.md`, `espanha.md`.
 
@@ -1095,7 +1195,8 @@ A UE não tem um "visto europeu de trabalho": cada país emite sua própria auto
 na EU Blue Card. O que é comum: a Blue Card (regra-base europeia, aplicada com limiares próprios
 por país), portais como EURES e Europass, e a liberdade de circulação para quem tem cidadania de
 um país-membro. Para muitos brasileiros, **cidadania europeia por descendência** é o atalho mais
-forte — mas as regras de Itália, Portugal e Espanha mudaram recentemente [verificar]. Inglês
+forte — mas as regras mudaram: a Itália limitou a transmissão em 2025, Portugal alterou a Lei da
+Nacionalidade em 2026 e a janela espanhola para netos (Lei de Memória Democrática) já fechou. Inglês
 abre portas em tech e multinacionais; fora delas, o idioma local decide.
 
 ### Rotas de entrada
@@ -1111,21 +1212,23 @@ abre portas em tech e multinacionais; fora delas, o idioma local decide.
 Observações:
 - **Blue Card (Diretiva (UE) 2021/1883)**: cada país define o limiar salarial (com redução para
   profissões em falta e recém-formados) e aceita, em alguns casos, experiência em TI no lugar do
-  diploma. Após um período no primeiro país, há mobilidade facilitada para outro país da UE [verificar prazo].
-  Dinamarca e Irlanda não participam da Blue Card [verificar].
-- Residência de longa duração UE: após 5 anos de residência legal, com regras para contar o
-  tempo em mais de um país pela Blue Card [verificar].
+  diploma. Após 12 meses no primeiro país, há mobilidade facilitada para outro país da UE (sem
+  novo teste de mercado de trabalho). Dinamarca e Irlanda não participam da Blue Card (vale em 25
+  países).
+- Residência de longa duração UE: após 5 anos de residência legal; para titular de Blue Card, o
+  tempo em países-membros diferentes pode ser somado, conforme a Diretiva.
 - Espaço Schengen ≠ UE. Brasileiro entra sem visto para turismo/negócios por até 90 dias em
-  180, **sem poder trabalhar**. A autorização eletrônica ETIAS deve passar a ser exigida [verificar data de início].
+  180, **sem poder trabalhar**. A autorização eletrônica ETIAS (taxa prevista de €20) ainda não
+  estava em operação na consulta de 03/12/2026, segundo a eu-LISA [verificar data de início].
 
 ### Trabalho remoto a partir do Brasil
 - Fuso: Europa central fica 4-5 h à frente de Brasília; Portugal/Irlanda/Reino Unido, 3-4 h.
 - Vagas "remote EU/EMEA" ou "CET ±2" normalmente exigem residência ou direito de trabalho
   na UE. Procure "worldwide", "anywhere", "LATAM".
 - Empresas europeias usam contractor ou EOR (Deel, Remote, Oyster — pagos para a empresa).
-- Nômade digital: trabalhar para clientes fora do país onde você mora. Países com visto
-  específico incluem Espanha, Portugal, Itália, Grécia, Croácia, Malta, Estônia, Hungria e
-  Romênia [verificar lista e se continuam ativos]. Alemanha e Holanda não têm visto de nômade
+- Nômade digital: trabalhar para clientes fora do país onde você mora. Espanha, Portugal e
+  Croácia têm visto/autorização específica (conferido na fonte oficial); Itália, Grécia, Malta,
+  Estônia, Hungria e Romênia costumam aparecer nessa lista, mas não foram conferidos [verificar]. Alemanha e Holanda não têm visto de nômade
   digital (há rotas de autônomo/freelancer). Morar num país = em regra virar residente fiscal lá:
   confira o imposto antes.
 
@@ -1159,9 +1262,11 @@ maior peso de diploma formal e de idioma, referências pedidas no fim. Ver arqui
   vida e trabalho"), Glassdoor, Levels.fyi (tech).
 - Salário sempre em bruto anual; o líquido varia muito por país (impostos e contribuições).
 - Alguns países pagam 13º e 14º; férias legais costumam ser maiores que no Brasil.
-- Acordos previdenciários: Brasil tem acordos bilaterais com vários países europeus (ex.:
-  Alemanha, Portugal, Espanha, Itália) e a Convenção Multilateral Ibero-americana [verificar lista
-  completa no site da Previdência]. Ajudam a somar tempo de contribuição.
+- Acordos previdenciários: Brasil tem acordos bilaterais em vigor com Alemanha, Bélgica, Espanha,
+  França, Grécia, Itália, Luxemburgo, Portugal e República Tcheca (além de Suíça, fora da UE) e
+  com a Convenção Multilateral Ibero-americana — lista atualizada no site do INSS. Ajudam a somar
+  tempo de contribuição. Atenção: acordo previdenciário ≠ acordo de dupla tributação (o de
+  dupla tributação com a Alemanha está sem efeito desde 2006, segundo a Receita Federal).
 
 ### Profissões regulamentadas e diplomas
 - **Rede ENIC-NARIC**: centros nacionais de informação sobre reconhecimento de diplomas — ponto
@@ -1171,7 +1276,8 @@ maior peso de diploma formal e de idioma, referências pedidas no fim. Ver arqui
 - Ponto-chave para brasileiro com cidadania europeia: a Diretiva 2005/36/CE (reconhecimento
   automático/facilitado) vale para **qualificações obtidas na UE**. Diploma brasileiro continua
   sendo avaliado caso a caso em cada país, mesmo para cidadão europeu. Depois de reconhecido
-  num país e com experiência lá, o reconhecimento em outro país-membro pode ficar mais simples [verificar].
+  num país-membro e com 3 anos de experiência profissional certificada por ele, o título passa a ser
+  equiparado a título da UE para fins da Diretiva, o que facilita o reconhecimento em outro país.
 - Documentos: Brasil é signatário da Convenção da Apostila de Haia; traduções juramentadas
   costumam ser exigidas no país de destino.
 
@@ -1186,17 +1292,25 @@ maior peso de diploma formal e de idioma, referências pedidas no fim. Ver arqui
 Com cidadania de um país-membro, a pessoa pode morar e trabalhar em **qualquer** país da UE sem
 visto. Mas: leva anos, custa caro (documentos, traduções, às vezes processo judicial) e não
 garante emprego nem reconhecimento de diploma.
-- **Italiana** (*iure sanguinis*): historicamente sem limite de gerações. Em 2025 um decreto-lei
-  restringiu fortemente o direito (limite de gerações e exigências de vínculo), com regras de
-  transição para pedidos já feitos [verificar situação atual e disputas judiciais].
-- **Portuguesa**: filhos de portugueses têm acesso direto; netos podem pedir com requisitos de
-  ligação à comunidade e conhecimento de português. Lei de nacionalidade alterada em 2025 [verificar].
-- **Espanhola**: filhos de espanhóis de origem; a "Lei de Memória Democrática" abriu janela
-  temporária para netos, com prazo já encerrado ou prestes a encerrar [verificar].
+- **Italiana** (*iure sanguinis*): o Decreto-Lei 36/2025, convertido na Lei 74/2025, criou o
+  art. 3-bis da Lei 91/1992. Quem nasceu no exterior e tem outra cidadania só é considerado
+  italiano se: (a) pediu o reconhecimento até 23h59 (hora de Roma) de 27/03/2025; ou (b) um pai/mãe
+  ou avô/avó tem (ou tinha ao morrer) **apenas** a cidadania italiana; ou (c) um pai/mãe morou 2 anos
+  contínuos na Itália depois de adquirir a cidadania e antes do nascimento do filho. A Corte
+  Constitucional rejeitou as questões levantadas pelo Tribunal de Turim contra a regra (sentença
+  63/2026, de 30/04/2026). Confira no consulado se o seu caso se encaixa em alguma exceção.
+- **Portuguesa**: filhos de portugueses têm acesso direto; netos de português originário podem
+  declarar a nacionalidade se tiverem laços de efetiva ligação à comunidade e cumprirem os
+  requisitos da naturalização (teste de língua e cultura, ausência de condenações etc.), regra da
+  Lei Orgânica 1/2026 (em vigor desde 19/05/2026). Bisnetos só por naturalização, com 5 anos de
+  residência legal em Portugal.
+- **Espanhola**: filhos de espanhóis de origem; a "Lei de Memória Democrática" (Lei 20/2022, em
+  vigor desde 21/10/2022) abriu janela de 2 anos para netos, prorrogável por 1 ano — ou seja,
+  encerrada no máximo em outubro de 2025.
 - **Alemã**: depende da data de nascimento, se a linha é paterna ou materna e de casamento dos
   pais; há declaração especial para algumas situações e restituição para descendentes de
   perseguidos pelo nazismo. Processo no Bundesverwaltungsamt (BVA), demorado.
-- Outros países (Polônia, Hungria, Lituânia etc.) têm regras próprias [verificar].
+- Outros países (Polônia, Hungria, Lituânia etc.) têm regras próprias; confira no consulado de cada um.
 - Verifique sempre no consulado do país; desconfie de assessorias que "garantem" resultado.
 
 ### Armadilhas comuns para brasileiros

@@ -2,6 +2,7 @@
 trilha: Vendas e Customer Success
 inclui: [SDR / BDR, account executive, customer success, account management, suporte ao cliente, implantação / onboarding]
 atualizado_em: 2026-12
+verificado_em: 2026-12-03
 ---
 
 # Trilha: vendas e customer success
@@ -24,14 +25,14 @@ atualizado_em: 2026-12
 | Rota | Viabilidade | Por quê |
 |---|---|---|
 | Remoto a partir do Brasil (contractor/EOR) | alta para atender Brasil/América Latina; média para SDR/suporte em inglês; baixa para AE no mercado americano | Empresas estrangeiras que vendem para o Brasil contratam brasileiros (idioma, cultura, fuso). SDR e suporte em inglês para EUA existem, muitas vezes via terceirizadas, com pagamento menor. AE para clientes americanos costuma exigir residência e sotaque/rede local |
-| Relocação com visto patrocinado | baixa-média | Vendas/CS raramente estão em listas de falta [verificar por país]. Rota real: vagas para mercado lusófono em hubs EMEA (Dublin, Lisboa, Barcelona, Amsterdã, Berlim) e LatAm (Miami, Cidade do México) |
+| Relocação com visto patrocinado | baixa-média | Vendas/CS raramente estão em listas de falta. A Critical Skills Occupations List da Irlanda inclui executivos de vendas internacionais/B2B de TI, mas só com fluência num idioma que não seja oficial de nenhum país do EEE — português e espanhol não contam. Rota real: vagas para mercado lusófono em hubs EMEA (Dublin, Lisboa, Barcelona, Amsterdã, Berlim) e LatAm (Miami, Cidade do México) |
 | Freelance / clientes diretos | baixa-média | Existe SDR/prospecção freelance e consultoria de implantação de CRM (HubSpot, Salesforce), mas renda é instável |
-| Outras | variável | Transferência interna (multinacional com escritório no Brasil) é rota forte; cidadania europeia por descendência abre todos os hubs da UE (regras italianas mudaram em 2025 [verificar]); Portugal tem regras específicas para brasileiros (acordo CPLP, estatuto de igualdade) [verificar regras atuais] |
+| Outras | variável | Transferência interna (multinacional com escritório no Brasil) é rota forte; cidadania europeia por descendência abre todos os hubs da UE (na Itália, o Decreto-Lei 36/2025, convertido na Lei 74/2025, limitou o reconhecimento para quem nasceu fora e tem outra cidadania — ver esteri.it); Portugal tem regime próprio para brasileiros pelo Acordo de Mobilidade CPLP (hoje a autorização de residência CPLP exige visto de residência prévio — ver vistos.mne.gov.pt e AIMA) e o estatuto de igualdade [verificar regras atuais do estatuto de igualdade] |
 
 ## Credenciais e regulamentação
 - Vendas, CS e suporte não são regulamentados nos destinos comuns. Não há licença.
 - **Exceção:** vender produtos financeiros, seguros ou imóveis exige licença local (ex.: nos EUA, licenças estaduais e da FINRA para valores mobiliários; corretagem de seguros e de imóveis por estado). A licença brasileira (SUSEP, CRECI, CPA-10/20) não vale lá fora.
-- Prospecção tem regras: GDPR na UE (cold e-mail B2B tem limites que variam por país [verificar]), CAN-SPAM e regras de ligação (TCPA) nos EUA. Saber disso conta pontos.
+- Prospecção tem regras: GDPR e Diretiva ePrivacy na UE (para e-mail de marketing a empresas, cada país define a regra — art. 13 da Diretiva 2002/58/CE —, então o limite do cold e-mail B2B varia por país), CAN-SPAM e regras de ligação (TCPA) nos EUA. Saber disso conta pontos.
 - Certificações (HubSpot, Salesforce Trailhead, Gainsight) são opcionais; ajudam como palavra-chave.
 
 ## Palavras-chave para LinkedIn e currículo
@@ -73,7 +74,7 @@ atualizado_em: 2026-12
 - Estude o produto da empresa antes de demo/role-play: o entrevistador nota.
 
 ## Pacote e negociação na área
-- **OTE (on-target earnings):** salário base + comissão esperada ao bater 100% da meta. Divisões base/variável variam por função (AE costuma ter parcela variável maior que SDR e CSM) [verificar padrão da empresa].
+- **OTE (on-target earnings):** salário base + comissão esperada ao bater 100% da meta. Divisões base/variável variam por função (AE costuma ter parcela variável maior que SDR e CSM); confira a divisão em cada oferta.
 - Pergunte: qual % do time bateu meta no último ano? Meta é mensal, trimestral ou anual? Há teto (*cap*) e aceleradores acima de 100%? Período de *ramp* (meta reduzida no começo)? *Clawback* (devolução de comissão se o cliente cancelar)?
 - Contractor no Brasil: comissão deve estar no contrato por escrito, com prazo de pagamento e regra de câmbio.
 - CS/suporte: bônus por NRR/CSAT; plantão ou fim de semana em suporte deve ser pago à parte.
@@ -96,4 +97,5 @@ atualizado_em: 2026-12
 - GDPR / Comissão Europeia: https://commission.europa.eu
 - Salesforce Trailhead: https://trailhead.salesforce.com
 - HubSpot Academy: https://academy.hubspot.com
-- AIMA (imigração em Portugal) [verificar]: https://aima.gov.pt
+- AIMA (Agência para a Integração, Migrações e Asilo, Portugal): https://aima.gov.pt
+- Vistos de Portugal (MNE), regime CPLP: https://vistos.mne.gov.pt/pt/vistos-nacionais/documentacao-instrutoria/cplp

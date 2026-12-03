@@ -3,12 +3,13 @@ pais: Estados Unidos
 codigo: US
 idiomas_de_trabalho: [inglês]
 atualizado_em: 2026-12
+verificado_em: 2026-12-03
 ---
 
 # Estados Unidos
 
 > Referência, não aconselhamento jurídico. Regras de visto, imposto e salário mudam:
-> confirme na fonte oficial antes de agir. Itens marcados com [verificar] exigem checagem.
+> confirme na fonte oficial antes de agir. Fatos conferidos em fontes oficiais em 03/12/2026; itens marcados com [verificar] ainda exigem checagem.
 
 ## Em 5 linhas
 Maior mercado de trabalho remoto para brasileiros, principalmente em tecnologia, design, marketing,
@@ -31,18 +32,26 @@ específicos (O-1, L-1, EB-2 NIW). Trabalho é 100% em inglês, com fuso próxim
 
 Observações:
 - **H-1B**: há limite anual de vagas e, quando a demanda supera, sorteio. Muita gente participa
-  vários anos sem ser sorteada. Em 2025 foram anunciadas mudanças (taxa adicional alta para novas
-  petições e seleção ponderada por salário) [verificar]. Universidades e institutos de pesquisa
-  costumam ser isentos do limite (*cap-exempt*) [verificar].
+  vários anos sem ser sorteada. Desde o ciclo do ano fiscal 2027 o sorteio é **ponderado pelo nível
+  salarial** da oferta (salário mais alto = mais chance). A proclamação de set/2025 exigiu pagamento
+  extra de US$ 100 mil em certas petições novas (beneficiário fora dos EUA sem visto H-1B válido);
+  em jun/2026 um tribunal federal anulou a orientação da USCIS que aplicava essa cobrança, e a USCIS
+  diz cumprir a decisão, mas pretende cobrar se ela cair — situação em disputa judicial; confira
+  a página H-1B da USCIS antes de agir [verificar]. Universidades (e entidades sem fins lucrativos ligadas a
+  elas), organizações de pesquisa sem fins lucrativos e de pesquisa do governo são isentas do limite
+  (*cap-exempt*).
 - **Não existe para brasileiros**: TN (só Canadá/México), E-3 (só Austrália), H-1B1 (Chile/Singapura).
   E-1/E-2 (investidor/comerciante por tratado) **não** estão disponíveis para cidadania brasileira;
-  quem tem cidadania italiana, portuguesa etc. pode verificar elegibilidade por ela [verificar].
+  quem tem cidadania italiana, portuguesa etc. pode ser elegível por ela (Itália e Portugal estão na
+  lista de países com tratado do Departamento de Estado).
 - **Green card baseado em emprego** tem fila por categoria e país; o Brasil entra em "rest of world".
-  Consulte o *Visa Bulletin* (travel.state.gov) para ver a data de corte atual [verificar].
+  Consulte o *Visa Bulletin* mensal do Departamento de Estado (travel.state.gov) para ver a data de
+  corte atual; a USCIS indica a cada mês qual tabela do boletim usar.
 - H-1B, L-1 e O-1 permitem levar cônjuge e filhos; cônjuge de L-1 pode trabalhar, de H-1B só em
-  casos específicos (H-4 EAD) [verificar]. H-1B e L-1 permitem pedir green card depois.
+  casos específicos (H-4 EAD). H-1B e L-1 permitem pedir green card depois.
 - Visto de turista (B1/B2) **não autoriza trabalhar**, nem "remoto para empresa americana" lá dentro.
-- Loteria de green card (DV Lottery): o Brasil costuma não ser elegível por excesso de imigração [verificar].
+- Loteria de green card (DV Lottery): o Brasil está fora há anos por excesso de imigração (inelegível
+  no DV-2026, última instrução que conferimos). A lista muda a cada edição: confira em travel.state.gov.
 
 ## Trabalho remoto a partir do Brasil
 - Muito comum. Empresas americanas contratam brasileiros como **contractor** (prestador de serviço),
@@ -56,7 +65,7 @@ Observações:
   imposto americano sobre serviço prestado fora dos EUA. No Brasil, a renda é tributada (carnê-leão
   como pessoa física ou via empresa PJ) — veja um contador.
 - Brasil e EUA **não têm** tratado amplo contra bitributação; existe acordo de previdência social
-  (totalização) em vigor desde 2018 [verificar], relevante para quem é empregado lá.
+  (totalização) em vigor desde 1º/10/2018 (Decreto nº 9.422/2018), relevante para quem é empregado lá.
 - Contractor não tem férias, 401(k) nem plano de saúde: negocie valor que compense isso.
 
 ## Currículo
@@ -89,7 +98,8 @@ ONGs costuma ser obrigatória. Melhor gastar energia em indicação (*referral*)
 - Perguntam expectativa salarial cedo; tenha número em dólar pesquisado.
 - *References* (ex-chefes que atestam seu trabalho) e *background check* são comuns no fim.
 - Emprego nos EUA é geralmente *at-will*: demissão sem aviso prévio é legal, e quem tem visto
-  tem prazo curto para achar outro empregador [verificar].
+  tem prazo curto para achar outro empregador (H-1B, L-1, O-1 e outros: até 60 dias de tolerância,
+  uma vez por período de validade, a critério do governo).
 
 ## Salário e pacote
 - Fontes: Levels.fyi (tech), Glassdoor, BLS Occupational Employment and Wage Statistics (bls.gov),
@@ -104,9 +114,11 @@ ONGs costuma ser obrigatória. Melhor gastar energia em indicação (*referral*)
   empresa privada (WES, ECE etc., pagos) para equivalência ao grau americano.
 - Licença profissional é **estadual**: cada estado tem seu board.
 - Medicina: USMLE + certificação ECFMG + residência nos EUA. Caminho longo e competitivo.
-- Enfermagem: NCLEX + board estadual; enfermagem tem histórico de patrocínio de green card [verificar].
+- Enfermagem: NCLEX + board estadual; enfermagem está na "Schedule A" do Departamento do Trabalho
+  (ocupação com falta de profissionais), o que simplifica o green card patrocinado.
 - Direito: bar exam estadual; poucos estados (ex.: NY, CA) aceitam formação estrangeira com requisitos [verificar].
-- Contabilidade: CPA por board estadual; avaliação de diploma via NASBA [verificar].
+- Contabilidade: CPA por board estadual; avaliação de diploma estrangeiro pelo NIES, serviço da NASBA
+  (confira no board do estado qual avaliação ele aceita).
 - Engenharia: PE só obrigatório para assinar projetos; muitas vagas não exigem.
 
 ## Idioma

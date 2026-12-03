@@ -2,6 +2,7 @@
 trilha: Marketing
 inclui: [growth marketing, marketing de performance / mídia paga, SEO, marketing de conteúdo, social media, CRM / lifecycle, product marketing (PMM)]
 atualizado_em: 2026-12
+verificado_em: 2026-12-03
 ---
 
 # Trilha: marketing
@@ -24,9 +25,9 @@ atualizado_em: 2026-12
 | Rota | Viabilidade | Por quê |
 |---|---|---|
 | Remoto a partir do Brasil (contractor/EOR) | média (performance, SEO técnico, marketing ops, lifecycle), baixa (conteúdo e social em inglês) | Funções técnicas e de dados funcionam bem remoto; conteúdo/social para mercado americano ou europeu costuma exigir falante nativo. **Exceção forte:** empresas estrangeiras vendendo para Brasil/América Latina contratam brasileiros para marketing em português |
-| Relocação com visto patrocinado | baixa | Marketing raramente aparece em listas de ocupações em falta [verificar por país]; empresa precisa justificar o visto e atingir salário mínimo exigido. Mais viável em hubs com vagas para mercado lusófono/latino (Lisboa, Dublin, Barcelona, Miami) |
+| Relocação com visto patrocinado | baixa | Marketing raramente aparece em listas de ocupações em falta (exceção pontual: a Critical Skills Occupations List da Irlanda inclui especialistas em marketing internacional focados em estratégia de produto em farma, dispositivos médicos, software B2B e SaaS); confira a lista do país-alvo; empresa precisa justificar o visto e atingir salário mínimo exigido. Mais viável em hubs com vagas para mercado lusófono/latino (Lisboa, Dublin, Barcelona, Miami) |
 | Freelance / clientes diretos | média-alta | Mídia paga, SEO, automação de e-mail e conteúdo em português/espanhol têm demanda de agências e empresas estrangeiras; é a área com mais concorrência global (Upwork etc.) |
-| Outras | variável | Transferência interna em multinacional; cidadania europeia por descendência remove barreira de visto (regras italianas mudaram em 2025 [verificar]); mestrado/MBA no exterior |
+| Outras | variável | Transferência interna em multinacional; cidadania europeia por descendência remove barreira de visto (na Itália, o Decreto-Lei 36/2025, convertido na Lei 74/2025, limitou o reconhecimento para quem nasceu fora e tem outra cidadania — ver esteri.it); mestrado/MBA no exterior |
 
 ## Credenciais e regulamentação
 - Marketing não é regulamentado nos destinos comuns; não há licença.
@@ -90,7 +91,7 @@ atualizado_em: 2026-12
 - Google Skillshop: https://skillshop.withgoogle.com
 - Google Search Central (documentação de SEO): https://developers.google.com/search/docs
 - HubSpot Academy: https://academy.hubspot.com
-- Meta Blueprint [verificar caminho atual]: https://www.facebook.com/business/learn
+- Meta Blueprint (cursos e Meta Certification): https://www.facebookblueprint.com
 - FTC (EUA, publicidade e CAN-SPAM): https://www.ftc.gov
 - GDPR / Comissão Europeia: https://commission.europa.eu
 - O*NET: https://www.onetonline.org

@@ -3,12 +3,13 @@ pais: Canadá
 codigo: CA
 idiomas_de_trabalho: [inglês, francês]
 atualizado_em: 2026-12
+verificado_em: 2026-12-03
 ---
 
 # Canadá
 
 > Referência, não aconselhamento jurídico. Regras de visto, imposto e salário mudam:
-> confirme na fonte oficial antes de agir. Itens marcados com [verificar] exigem checagem.
+> confirme na fonte oficial antes de agir. Fatos conferidos em fontes oficiais em 03/12/2026; itens marcados com [verificar] ainda exigem checagem.
 
 ## Em 5 linhas
 Um dos poucos países onde dá para obter **residência permanente sem oferta de emprego**, via
@@ -34,15 +35,26 @@ Observações:
 - **CRS** (*Comprehensive Ranking System*): nota por idade, escolaridade, idioma, experiência,
   cônjuge, nomeação provincial. O governo faz sorteios (*draws*) chamando perfis acima de uma nota
   de corte que varia a cada rodada. Use a calculadora oficial do CRS no site do IRCC.
-- Existem *draws* por categoria (saúde, STEM, ofícios, francês etc.); as categorias mudam por ano [verificar].
-- Pontos por oferta de emprego no CRS foram removidos em 2025 [verificar].
+- Existem *draws* por categoria; o governo escolhe as categorias e pode mudá-las. Em 03/12/2026:
+  francês, saúde e serviços sociais, STEM, ofícios, educação, transporte, médicos, gerentes sêniores
+  e pesquisadores com experiência canadense, e recrutas militares. Confira a lista atual no IRCC.
+- Oferta de emprego no CRS: desde 3/11/2026 só dá pontos se for em ocupação de **salário alto**
+  (múltiplo do salário mediano), não exige mais LMIA e não soma com os pontos de experiência
+  canadense (é um ou outro). Oferta comum não dá pontos, mas ainda serve como requisito de
+  elegibilidade onde o programa pede (ex.: FST, alguns PNPs).
 - **Francês** dá pontos extras no CRS e há *draws* só para francófonos: é a maior alavanca para muitos brasileiros.
 - Residência permanente inclui cônjuge e filhos; cônjuge também pode somar pontos.
-- O governo reduziu metas de imigração temporária e criou limites para estudantes estrangeiros [verificar].
-  Estudar "para imigrar" ficou mais caro e menos garantido; PGWP tem regras de área de estudo [verificar].
-- Brasil não participa do programa de *working holiday* (IEC) [verificar].
-- Brasileiro precisa de visto de visitante ou eTA (só se tiver visto americano válido ou visto
-  canadense recente) [verificar].
+- O governo se comprometeu a reduzir os residentes temporários para menos de 5% da população até o
+  fim de 2027 e criou um teto anual de *study permits* (a maioria precisa de carta de atestação
+  provincial, PAL/TAL). Estudar "para imigrar" ficou mais caro e menos garantido. O PGWP exige prova
+  de idioma (CLB 7 para universidade, CLB 5 para college) e, para cursos que não são bacharelado,
+  mestrado ou doutorado, área de estudo ligada a ocupações em falta (study permit pedido a partir de
+  1º/11/2024).
+- Brasil não tem acordo de mobilidade juvenil com o Canadá, então não participa do *working holiday*
+  (IEC). Exceção estreita: estudantes de países do IAESTE podem ir via IAESTE Canada (organização
+  reconhecida pelo IRCC).
+- Brasileiro precisa de visto de visitante, ou de eTA só se viajar **de avião** e tiver tido visto
+  canadense nos últimos 10 anos ou tiver visto americano de não imigrante válido.
 
 ## Trabalho remoto a partir do Brasil
 - Empresas canadenses contratam brasileiros como contractor, especialmente tech, mas em volume
@@ -50,9 +62,12 @@ Observações:
 - Fuso: Toronto/Montreal 1-2 h atrás de Brasília; Vancouver 4-5 h. Boa sobreposição.
 - Termos: "Remote (Canada)" = precisa morar lá; "Remote (Americas/LATAM)" = possível.
 - EOR comuns: Deel, Remote, Oyster (pagos pela empresa).
-- Brasil e Canadá têm tratado contra bitributação e acordo de previdência social [verificar].
-- Trabalho remoto feito do Brasil **não conta** como experiência canadense para CEC, mas pode contar
-  como experiência estrangeira qualificada no FSW se for compatível com o código NOC [verificar].
+- Brasil e Canadá têm tratado contra bitributação (Decreto nº 92.318/1986) e acordo de previdência
+  social (em vigor desde 1º/8/2014).
+- Trabalho remoto feito do Brasil **não conta** como experiência canadense para CEC (no remoto, é
+  preciso estar fisicamente no Canadá e trabalhar para empregador canadense), mas pode contar como
+  experiência qualificada no FSW (feita no Canadá ou fora, paga, nos últimos 10 anos) se bater com
+  a descrição e as tarefas principais do código NOC.
 
 ## Currículo
 - Nome: **resume** (ou CV em academia). 1-2 páginas, papel Letter.
@@ -70,8 +85,10 @@ específica para a vaga, conectando experiência a requisitos. Pode pular quando
 - **Job Bank** (oficial do governo): https://www.jobbank.gc.ca — também mostra salários por ocupação
   e região, e algumas vagas indicam empregador com LMIA aprovado.
 - LinkedIn, Indeed Canada, Glassdoor, Workopolis, Eluta.
-- Governo federal (GC Jobs) prioriza cidadãos canadenses [verificar].
-- Para patrocínio: o governo publica lista de empregadores que obtiveram LMIA positivo [verificar].
+- Governo federal (GC Jobs): em processos externos, a lei dá preferência a veteranos e cidadãos
+  canadenses que atendem aos requisitos (Public Service Employment Act, art. 39).
+- Para patrocínio: o governo publica lista de empregadores que obtiveram LMIA positivo, no portal de
+  dados abertos (open.canada.ca, "Positive LMIA Employers List").
 - Cuidado com "vendedores de LMIA": comprar LMIA é ilegal.
 
 ## Processo seletivo e cultura
@@ -93,14 +110,15 @@ específica para a vaga, conectando experiência a requisitos. Pode pular quando
   estrangeiro; feita por organizações designadas (WES, entre outras; pagas).
 - Profissões regulamentadas são **provinciais**: engenharia (título "Engineer" protegido), enfermagem,
   medicina, direito, contabilidade (CPA), farmácia, psicologia, professores, ofícios (*Red Seal*).
-- Enfermagem: avaliação via NNAS e depois órgão provincial [verificar]. Medicina: Medical Council
+- Enfermagem: avaliação via NNAS e depois órgão provincial (o relatório do NNAS vale em todas as
+  províncias, menos Quebec e os territórios). Medicina: Medical Council
   of Canada + licença provincial; caminho longo.
 - Orientação geral sobre reconhecimento: CICIC — https://www.cicic.ca
 - Imigrar não depende da licença, mas trabalhar na profissão regulamentada sim: planeje os dois.
 
 ## Idioma
 - Express Entry exige prova aprovada: inglês **IELTS General Training**, **CELPIP-General** ou
-  PTE Core [verificar]; francês **TEF Canada** ou **TCF Canada**. Notas convertidas em níveis CLB/NCLC.
+  PTE Core; francês **TEF Canada** ou **TCF Canada**. Notas convertidas em níveis CLB/NCLC.
 - Resultado vale 2 anos. Nota alta muda muito a pontuação: vale investir aqui antes de qualquer coisa.
 - Atenção: IELTS **Academic** não é aceito para Express Entry.
 - Em Quebec, francês é necessário para viver e trabalhar fora de nichos de tech.

@@ -2,6 +2,7 @@
 trilha: Pesquisa e academia
 inclui: [mestrado, doutorado, pós-doutorado, professor universitário, pesquisador, cientista em indústria (R&D), gestão de pesquisa]
 atualizado_em: 2026-12
+verificado_em: 2026-12-03
 ---
 
 # Trilha: pesquisa e academia
@@ -31,10 +32,10 @@ atualizado_em: 2026-12
 Honestidade: o mercado acadêmico é saturado em quase todos os países; muitos pós-docs encadeiam contratos por anos sem posição permanente. Tenha plano de saída para indústria desde o doutorado. Áreas STEM e saúde têm mais vagas financiadas que humanidades.
 
 ## Credenciais e regulamentação
-- **Diploma:** para admissão em pós-graduação, a universidade avalia diretamente; raramente exige reconhecimento formal. Na Alemanha, a base anabin ajuda a verificar o status da instituição brasileira [verificar]. Doutorado obtido fora pode precisar de revalidação para uso no Brasil (Plataforma Carolina Bori, MEC) — relevante se a pessoa voltar.
+- **Diploma:** para admissão em pós-graduação, a universidade avalia diretamente; raramente exige reconhecimento formal. Na Alemanha, a base anabin (anabin.kmk.org) informa se uma instituição estrangeira é reconhecida e como o diploma é avaliado. Doutorado obtido fora pode precisar de revalidação para uso no Brasil (Plataforma Carolina Bori, MEC) — relevante se a pessoa voltar.
 - **Idioma:** IELTS/TOEFL para países anglófonos (nota definida pelo programa). Muitos doutorados europeus são em inglês, mas o idioma local pesa para docência e permanência.
-- **Bolsas com contrapartida:** bolsistas CAPES/CNPq no exterior em geral assumem compromisso de retorno ao Brasil por período determinado, sob pena de devolução dos valores [verificar regras do edital]. Leia antes de aceitar se o objetivo é ficar fora.
-- **Vistos típicos:** visto de estudante/doutorando; na UE, diretiva de pesquisadores (ex.: na Alemanha o título de residência para pesquisa) [verificar]; nos EUA J-1 (pesquisador/acadêmico, pode ter exigência de 2 anos de residência no país de origem em alguns casos [verificar]) ou H-1B (universidades são isentas do limite anual); UK *Global Talent* para pesquisadores com endosso (gov.uk/global-talent). Green card nos EUA via EB-2 NIW ou EB-1 é rota usada por pesquisadores com publicações [verificar critérios em uscis.gov].
+- **Bolsas com contrapartida:** na CAPES, o termo de compromisso exige voltar ao Brasil em até 60 dias após o fim da bolsa e permanecer no país por tempo no mínimo igual ao da bolsa (*interstício*); quem descumpre deve devolver os valores, e existe a opção de negociar a obrigação (*novação*) (gov.br/capes). O CNPq tem regras próprias [verificar no termo do CNPq]. Leia antes de aceitar se o objetivo é ficar fora.
+- **Vistos típicos:** visto de estudante/doutorando; na UE, diretiva de pesquisadores (Diretiva (UE) 2016/801; na Alemanha, autorização de residência para pesquisa do § 18d AufenthG, com acordo de acolhimento com instituição de pesquisa); nos EUA J-1 (pesquisador/acadêmico, pode ter exigência de 2 anos de residência no país de origem — INA 212(e) — se o programa for financiado, mesmo em parte, pelo governo dos EUA ou do Brasil (ex.: bolsa CAPES/CNPq), se a área estiver na lista de habilidades exigidas para o país, ou em residência médica; há pedido de dispensa pelo formulário I-612 do USCIS) ou H-1B (universidades são isentas do limite anual); UK *Global Talent* para pesquisadores com endosso (gov.uk/global-talent). Green card nos EUA via EB-2 NIW (*national interest waiver*, dispensa a oferta de emprego e permite autopetição) ou EB-1 (*outstanding professors and researchers*: reconhecimento internacional e ao menos 3 anos de ensino ou pesquisa na área) é rota usada por pesquisadores com publicações (critérios completos em uscis.gov).
 - Não há licença profissional para pesquisar; áreas como psicologia clínica ou engenharia aplicada podem exigir registro se houver prática.
 
 ## Palavras-chave para LinkedIn e currículo

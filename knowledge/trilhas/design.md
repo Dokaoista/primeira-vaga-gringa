@@ -2,6 +2,7 @@
 trilha: Design
 inclui: [UX designer, UI designer, product designer, UX researcher, UX writer, designer gráfico, motion designer]
 atualizado_em: 2026-12
+verificado_em: 2026-12-03
 ---
 
 # Trilha: design
@@ -24,14 +25,14 @@ atualizado_em: 2026-12
 | Rota | Viabilidade | Por quê |
 |---|---|---|
 | Remoto a partir do Brasil (contractor/EOR) | média (product designer pleno/sênior), baixa (júnior) | Há demanda por designers latinos em fuso dos EUA, mas o mercado ficou saturado após as demissões de 2022–2023 e cada vaga recebe muitas candidaturas. Inglês falado conta muito (apresentação de trabalho, *critique*) |
-| Relocação com visto patrocinado | baixa | Design raramente está em listas de ocupações em falta [verificar por país]; empresa precisa justificar visto e atingir salário mínimo exigido. Acontece em big tech e empresas maiores, para sênior |
+| Relocação com visto patrocinado | baixa | Design raramente está em listas de ocupações em falta (exceções pontuais: a Critical Skills Occupations List da Irlanda inclui *web design and development professionals* e funções de design em animação 2D/3D); confira a lista do país-alvo; empresa precisa justificar visto e atingir salário mínimo exigido. Acontece em big tech e empresas maiores, para sênior |
 | Freelance / clientes diretos | média-alta (gráfico, motion, branding), média (UX) | Brasileiros têm boa reputação em design visual e motion. Behance/Dribbble geram clientes. UX freelance exige mais vendas e contexto |
-| Outras | variável | Mestrado em design/HCI no exterior; transferência interna; cidadania europeia por descendência remove barreira de visto (regras italianas mudaram em 2025 [verificar]) |
+| Outras | variável | Mestrado em design/HCI no exterior; transferência interna; cidadania europeia por descendência remove barreira de visto (na Itália, o Decreto-Lei 36/2025, convertido na Lei 74/2025, limitou o reconhecimento para quem nasceu fora e tem outra cidadania — ver esteri.it) |
 
 ## Credenciais e regulamentação
 - Design não é profissão regulamentada nos destinos comuns. Não há licença nem registro obrigatório.
 - Diploma importa pouco para contratação (portfólio decide), mas importa para **visto**: muitos vistos qualificados exigem diploma superior reconhecido. Designer sem diploma tem rota de relocação ainda mais estreita.
-- Acessibilidade: conhecer WCAG é cada vez mais exigido (na UE, a Lei Europeia de Acessibilidade passou a valer em 2025 para vários produtos digitais [verificar escopo]).
+- Acessibilidade: conhecer WCAG é cada vez mais exigido (na UE, a Lei Europeia de Acessibilidade — Diretiva (UE) 2019/882 — vale desde 28/06/2025 para produtos e serviços como e-commerce, serviços bancários ao consumidor, e-books, comunicações eletrônicas e sites/apps de transporte; microempresas prestadoras de serviços ficam isentas).
 - Certificados de UX (inclusive os mais divulgados) não são exigência e pesam pouco.
 
 ## Palavras-chave para LinkedIn e currículo

@@ -1,6 +1,7 @@
 ---
 tema: Golpes e riscos na busca internacional
 atualizado_em: 2026-12
+verificado_em: 2026-12-03
 ---
 
 # Golpes e sinais de alerta
@@ -28,8 +29,9 @@ pessoa existe no LinkedIn e trabalha lá há tempo? Pesquise "<empresa> recruitm
 - Intermediário que pede para mentir em formulário ou usar documento falso — risco de proibição
   de entrada por anos.
 - Consultor sem registro cobrando por algo que o site oficial faz de graça. Em alguns países só
-  profissionais registrados podem dar consultoria migratória (ex.: Canadá e Austrália têm registro
-  de consultores [verificar]). Use sempre o site oficial do governo.
+  profissionais registrados podem dar consultoria migratória (ex.: no Canadá, o College of Immigration
+  and Citizenship Consultants — college-ic.ca; na Austrália, o Office of the Migration Agents
+  Registration Authority — mara.gov.au). Use sempre o site oficial do governo.
 
 ## Riscos que não são golpe, mas custam caro
 

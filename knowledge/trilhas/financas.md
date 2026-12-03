@@ -2,6 +2,7 @@
 trilha: Finanças e contabilidade
 inclui: [contador, FP&A, controladoria, bookkeeping remoto, contas a pagar e a receber (AP/AR), auditoria, analista financeiro]
 atualizado_em: 2026-12
+verificado_em: 2026-12-03
 ---
 
 # Trilha: finanças e contabilidade
@@ -24,15 +25,15 @@ atualizado_em: 2026-12
 | Rota | Viabilidade | Por quê |
 |---|---|---|
 | Remoto a partir do Brasil (contractor/EOR) | média (FP&A, bookkeeping em US GAAP/IFRS, contabilidade para empresa com operação no Brasil), baixa (AP/AR) | FP&A e bookkeeping funcionam remoto. AP/AR concorre com centros na Índia e Filipinas, com pagamento baixo. Empresas estrangeiras com subsidiária no Brasil precisam de quem entenda os dois lados |
-| Relocação com visto patrocinado | média (auditoria/contabilidade em alguns países), baixa (demais) | Contabilidade aparece historicamente em listas de ocupações qualificadas de Austrália, Canadá e Nova Zelândia [verificar lista vigente]; na Austrália exige avaliação de qualificação (*skills assessment*) por órgão contábil [verificar]. Sem certificação local, a rota é estreita |
+| Relocação com visto patrocinado | média (auditoria/contabilidade em alguns países), baixa (demais) | A Critical Skills Occupations List da Irlanda inclui contadores *chartered/certified* e especialistas em tributos (com especialização em tax, compliance, regulação, solvência ou gestão financeira). Contabilidade aparece historicamente em listas de Austrália, Canadá e Nova Zelândia [verificar lista vigente]. Na Austrália, o visto qualificado exige avaliação de qualificação (*skills assessment*) por órgão contábil autorizado (ex.: CPA Australia, para *Accountant (General)*, *Management Accountant* e outras). Sem certificação local, a rota é estreita |
 | Freelance / clientes diretos | média (bookkeeping, consultoria financeira para pequenas empresas) | Clientes pequenos dos EUA/Reino Unido/Austrália contratam bookkeepers remotos via Upwork e indicação; exige dominar QuickBooks/Xero e regras locais básicas |
-| Outras | média-alta para quem está em Big Four ou multinacional | Transferência interna/secondment é a rota mais comum na área. Centros de serviços compartilhados (SSC) no Brasil são porta de entrada. Cidadania europeia por descendência remove barreira de visto (regras italianas mudaram em 2025 [verificar]) |
+| Outras | média-alta para quem está em Big Four ou multinacional | Transferência interna/secondment é a rota mais comum na área. Centros de serviços compartilhados (SSC) no Brasil são porta de entrada. Cidadania europeia por descendência remove barreira de visto (na Itália, o Decreto-Lei 36/2025, convertido na Lei 74/2025, limitou o reconhecimento para quem nasceu fora e tem outra cidadania — ver esteri.it) |
 
 ## Credenciais e regulamentação
 - **O registro no CRC (Conselho Regional de Contabilidade) e o Exame de Suficiência do CFC não valem fora do Brasil.** Servem para atuar no Brasil (inclusive em vagas sobre a operação brasileira).
 - O que é regulamentado lá fora é principalmente: assinar auditoria externa (*statutory audit*), usar títulos protegidos (CPA, Chartered Accountant) e, em alguns lugares, representar clientes perante o fisco. **FP&A, bookkeeping, AP/AR, controladoria e auditoria interna em geral não exigem licença.**
-- **US CPA** (AICPA/NASBA, licença por estado): exige formação mínima em horas de crédito, prova em 4 partes e experiência; regras variam por estado e algumas mudaram recentemente para aceitar caminhos alternativos [verificar estado-alvo]. Diploma brasileiro passa por avaliação (ex.: NASBA International Evaluation Services). A prova é aplicada em alguns países fora dos EUA [verificar se o Brasil está incluído]. Caro e longo, mas é a credencial mais reconhecida para mercado americano.
-- **ACCA** (Reino Unido, aceita globalmente): pode ser feita do Brasil, com isenções para quem tem graduação em contábeis [verificar isenções]; forte em Europa, Oriente Médio, Ásia e em multinacionais. Exige experiência prática para membership.
+- **US CPA** (AICPA/NASBA, licença por estado): exige formação mínima em horas de crédito, prova em 4 partes e experiência; regras variam por estado e vários estados estão adotando novos caminhos de licenciamento, com outras combinações de formação e experiência (a NASBA mantém a lista — confira o estado-alvo). Diploma brasileiro passa por avaliação (ex.: NASBA International Evaluation Services). A prova também é aplicada fora dos EUA, inclusive no Brasil (lista de locais internacionais da NASBA). Caro e longo, mas é a credencial mais reconhecida para mercado americano.
+- **ACCA** (Reino Unido, aceita globalmente): pode ser feita do Brasil, com possíveis isenções de provas conforme a graduação (confira a sua no *Exemptions calculator* da ACCA); forte em Europa, Oriente Médio, Ásia e em multinacionais. Exige experiência prática para membership.
 - **CIMA** (contabilidade gerencial, ligada à AICPA & CIMA, título CGMA): boa para FP&A e controladoria.
 - **Outras:** CMA (IMA, EUA, contabilidade gerencial), CIA (IIA, auditoria interna), CISA (ISACA, auditoria de TI), CFA (investimentos, não contabilidade), ICAEW (Chartered Accountant, Reino Unido), CPA Canada e CPA Australia / CA ANZ para esses países. Todas pagas.
 - **Vantagem brasileira:** o Brasil adota IFRS (via CPCs) — experiência em IFRS é transferível para Europa e boa parte do mundo. Para EUA, aprenda as diferenças para US GAAP.

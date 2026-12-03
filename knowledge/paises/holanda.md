@@ -3,12 +3,13 @@ pais: Holanda (Países Baixos)
 codigo: NL
 idiomas_de_trabalho: [inglês, holandês]
 atualizado_em: 2026-12
+verificado_em: 2026-12-03
 ---
 
 # Holanda (Países Baixos)
 
 > Referência, não aconselhamento jurídico. Regras de visto, imposto e salário mudam:
-> confirme na fonte oficial antes de agir. Itens marcados com [verificar] exigem checagem.
+> confirme na fonte oficial antes de agir. Fatos conferidos em fontes oficiais em 03/12/2026; itens marcados com [verificar] ainda exigem checagem.
 
 ## Em 5 linhas
 Faz sentido para quem trabalha em empresa internacional (tech, engenharia, logística, finanças,
@@ -23,7 +24,7 @@ setor público, varejo) o holandês é exigido. Contratação remota a partir do
 |---|---|---|---|
 | Highly Skilled Migrant (*kennismigrant*) | Profissional com oferta acima do salário mínimo exigido (faixas por idade) | sim, *recognised sponsor* | https://ind.nl |
 | EU Blue Card | Diploma superior + oferta acima do limiar Blue Card | sim | https://ind.nl |
-| Orientation year (*zoekjaar hoogopgeleiden*) | Formados na Holanda ou em universidades de rankings específicos, até alguns anos após formar [verificar] | não | https://ind.nl |
+| Orientation year (*zoekjaar hoogopgeleiden*) | Pedido em até 3 anos após formar: graduação/mestrado na Holanda, ou mestrado/doutorado/pós-mestrado em instituição estrangeira no top 200 de 2 dos 3 rankings aceitos (THE, QS, Shanghai); diploma estrangeiro exige prova de inglês e avaliação da Nuffic. Graduação feita no Brasil não conta | não | https://ind.nl |
 | Autônomo (*self-employed*) | Quem abre negócio próprio; avaliação por pontos de interesse econômico | não | https://ind.nl |
 | Startup visa | Fundador com *facilitator* aprovado | não (precisa de facilitator) | https://ind.nl |
 | Pesquisador / estudante | Doutorado, pós-doc, mestrado | instituição | https://ind.nl |
@@ -31,11 +32,14 @@ setor público, varejo) o holandês é exigido. Contratação remota a partir do
 Observações:
 - O salário mínimo do *kennismigrant* tem faixas (acima de 30 anos, abaixo de 30, recém-formado)
   e é reajustado todo ano pelo IND — ver tabela vigente, não confie em número de blog.
-- Brasileiro não é isento de MVV (visto de entrada de longa duração): o empregador faz o pedido
-  combinado (procedimento TEV) e a pessoa retira o visto no consulado [verificar].
-- Cônjuge/parceiro(a) e filhos podem ir junto; o parceiro geralmente pode trabalhar sem permissão separada [verificar].
-- Residência permanente ou naturalização costumam exigir 5 anos de residência e o exame de
-  integração (*inburgering*); o nível de holandês exigido está subindo [verificar].
+- Brasileiro não é isento de MVV (visto de entrada de longa duração): o empregador pede MVV e
+  autorização de residência juntos (procedimento TEV) e, aprovado, a pessoa marca horário na
+  embaixada/consulado em até 3 meses para colocar o MVV no passaporte.
+- Cônjuge/parceiro(a) e filhos podem ir junto; o parceiro de quem tem *kennismigrant* ou Blue Card
+  pode trabalhar livremente, sem permissão separada (TWV).
+- Residência permanente e naturalização exigem 5 anos seguidos de residência e o exame de
+  integração (*inburgering*), hoje em nível A2 segundo o IND. A naturalização em geral exige
+  renunciar à nacionalidade atual (há exceções). Regras podem mudar: confira no IND antes de planejar.
 - O *DAFT* (tratado Holanda-EUA) **não vale para brasileiros**, apesar de aparecer muito em fórum.
 
 ## Trabalho remoto a partir do Brasil
@@ -75,25 +79,28 @@ excessiva. Se a vaga for só por formulário sem campo de carta, pode pular.
   admita o que não sabe.
 - Hierarquia plana: espera-se iniciativa e opinião própria.
 - Referências (*references*) de ex-gestores são pedidas com frequência; tenha contatos que falem inglês.
-- Algumas funções exigem certificado de conduta (VOG) [verificar].
+- Muitas funções exigem certificado de conduta (VOG), emitido pela Justis.
 
 ## Salário e pacote
 - Fontes de faixa: Glassdoor, Levels.fyi (tech), relatórios de recrutadoras, acordos coletivos
   (CAO) do setor, quando houver.
 - Termos: *gross annual salary*, *holiday allowance* (*vakantiegeld*, adicional anual previsto em lei),
   *pension* via empregador, *13th month* (alguns setores), *travel allowance*.
-- Regime de 30% (*30% ruling*): parte do salário isenta de imposto para trabalhadores trazidos
-  do exterior, com requisito de salário mínimo. As regras foram alteradas recentemente
-  (percentual, duração e teto) e há mudanças programadas para os próximos anos [verificar] —
-  consulte a Belastingdienst e confirme com o empregador se ele vai solicitar.
+- Regime de 30% (hoje chamado *expatregeling* / *Expat Scheme*): o empregador pode pagar até 30%
+  do salário isento de imposto a quem foi recrutado no exterior (morando a mais de 150 km da
+  fronteira holandesa em mais de 16 dos 24 meses anteriores), por até 5 anos,
+  com salário mínimo e teto da isenção reajustados todo ano (ver Belastingdienst). O empregador
+  não é obrigado a dar os 30% — combine antes. Há mudança de percentual anunciada para 2027,
+  dependente do Parlamento [verificar] — confirme com o empregador se ele vai solicitar.
 - Contractor remoto no Brasil não tem nenhum desses benefícios: compare com o valor líquido final.
 
 ## Profissões regulamentadas e diplomas
 - Avaliação de diploma estrangeiro: Nuffic / IDW (Internationale Diplomawaardering). Útil para
   provar nível em vagas e, em alguns casos, para o orientation year.
 - Saúde (médico, enfermeiro, dentista, fisioterapeuta, farmacêutico etc.): registro no BIG-register,
-  com procedimento para diploma de fora da UE, prova de holandês e prova de conhecimento [verificar].
-  Leva tempo; não é rota rápida.
+  com procedimento próprio para diploma de fora da UE (*verklaring van vakbekwaamheid*), holandês
+  no nível exigido e prova de conhecimento profissional (BI-toets). Leva tempo; não é rota rápida
+  (o BIG-register relatou longa espera na BI-toets de médicos em 2026).
 - Advogado: diploma brasileiro não dá acesso direto à advocacia holandesa.
 - Professores, psicólogos e outras áreas também têm registro próprio; consulte o órgão antes de mudar.
 
@@ -101,7 +108,7 @@ excessiva. Se a vaga for só por formulário sem campo de carta, pode pular.
 - Trabalho: inglês em empresas internacionais; holandês para atendimento ao público, saúde,
   educação, governo e boa parte das PMEs.
 - Visto de trabalho (*kennismigrant*, Blue Card): não há prova de idioma exigida pelo IND.
-- Integração/permanente: exame de holandês (*inburgering*) [verificar nível vigente].
+- Integração/permanente: exame de integração (*inburgering*), hoje em nível A2 (IND).
 - Aprender holandês aumenta muito o leque de vagas fora de tech.
 
 ## Armadilhas comuns para brasileiros
@@ -119,5 +126,6 @@ excessiva. Se a vaga for só por formulário sem campo de carta, pode pular.
 - Belastingdienst (impostos, regime de 30%): https://www.belastingdienst.nl
 - Nuffic (avaliação de diplomas): https://www.nuffic.nl
 - BIG-register (profissões de saúde): https://www.bigregister.nl
+- Justis (certificado de conduta, VOG): https://www.justis.nl
 - UWV / werk.nl: https://www.werk.nl
 - EURES: https://eures.europa.eu

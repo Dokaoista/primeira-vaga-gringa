@@ -3,12 +3,13 @@ pais: Reino Unido
 codigo: GB
 idiomas_de_trabalho: [inglês]
 atualizado_em: 2026-12
+verificado_em: 2026-12-03
 ---
 
 # Reino Unido
 
 > Referência, não aconselhamento jurídico. Regras de visto, imposto e salário mudam:
-> confirme na fonte oficial antes de agir. Itens marcados com [verificar] exigem checagem.
+> confirme na fonte oficial antes de agir. Fatos conferidos em fontes oficiais em 03/12/2026; itens marcados com [verificar] ainda exigem checagem.
 
 ## Em 5 linhas
 Faz sentido para quem tem oferta de empresa com **licença de sponsor** e ocupação elegível, ou
@@ -31,15 +32,25 @@ Observações:
 - **Skilled Worker**: o empregador emite um *Certificate of Sponsorship*. O cargo precisa estar na
   lista de ocupações elegíveis (códigos SOC) e pagar acima do maior entre o mínimo geral e a
   "going rate" da ocupação. Limiares e nível de qualificação exigido foram endurecidos em 2024 e
-  2025 (exigência de nível de graduação, RQF 6, para novos pedidos) [verificar].
+  2025: desde 22/07/2025, novos pedidos exigem ocupação de nível de graduação (RQF 6, "higher
+  skilled"); ocupações de nível médio (RQF 3-5) só entram se estiverem na *Immigration Salary List*
+  ou na *Temporary Shortage List*. Quem já tinha o visto antes dessa data segue regras de transição.
 - Há taxas de visto e a **Immigration Health Surcharge** (taxa anual para usar o NHS), paga
-  adiantada por todo o período: o custo total para família é alto [verificar valores no gov.uk].
-- Recrutamento de *care workers* do exterior foi fechado em 2025 [verificar].
-- Global Talent: endosso por órgãos designados (Royal Society, British Academy, UKRI, Arts Council
-  etc.). O endosso de tech digital mudou de órgão após o fim da Tech Nation [verificar].
+  adiantada por todo o período: o custo total para família é alto. Valor reajustado pelo governo
+  (em 03/12/2026: £1.035 por ano por adulto) — ver https://www.gov.uk/healthcare-immigration-application
+- Recrutamento de *care workers* do exterior foi fechado em julho de 2025: os códigos 6135 e 6136
+  hoje só valem para prorrogar ou trocar de visto dentro do Reino Unido, com regras de transição.
+- Global Talent: endosso por órgãos designados (Royal Society, British Academy, Royal Academy of
+  Engineering, UKRI, Arts Council England etc.). Em tecnologia digital, o gov.uk indica hoje a
+  **Tech Nation** como órgão endossante: https://www.gov.uk/global-talent-digital-technology
 - Leva cônjuge e filhos na maioria das rotas (dependentes de estudante foram restringidos).
-- Residência permanente (ILR) tradicionalmente após 5 anos; o governo propôs ampliar para 10 [verificar].
-- Brasil não participa do Youth Mobility Scheme [verificar]. Brasileiro visitante precisa de ETA [verificar].
+- Residência permanente (ILR): hoje, no Skilled Worker, após 5 anos. O governo já decidiu (resposta
+  à consulta *Earned Settlement*) elevar o ponto de partida para 10 anos, com redução para quem
+  comprovar contribuição; as regras detalhadas e a data de entrada em vigor ainda não foram
+  publicadas [verificar data de entrada em vigor]:
+  https://www.gov.uk/government/consultations/earned-settlement
+- Brasil não participa do Youth Mobility Scheme. Brasileiro visitante precisa de ETA (exigida de
+  brasileiros desde 8/1/2025): https://www.gov.uk/eta
 - Visitante não pode trabalhar, nem remoto para empresa britânica estando lá.
 
 ## Trabalho remoto a partir do Brasil
@@ -49,7 +60,9 @@ Observações:
   tarde de lá = sua manhã/início de tarde. Sobreposição boa.
 - Termos: "Remote (UK)" exige *right to work* no Reino Unido; procure "EMEA", "Europe time zones",
   "anywhere". Algumas aceitam LATAM se o fuso fechar.
-- Brasil e Reino Unido assinaram tratado contra bitributação recentemente [verificar se já em vigor].
+- Brasil e Reino Unido assinaram tratado contra bitributação em 29/11/2022, mas ele ainda **não**
+  está em vigor segundo o governo britânico:
+  https://www.gov.uk/government/publications/brazil-tax-treaties
 
 ## Currículo
 - Nome: **CV**. 2 páginas é o padrão; papel A4.
@@ -97,12 +110,16 @@ respondendo item por item à *person specification* (lista de critérios): siga 
   Muitas vezes o empregador nem pede; para visto pode ser necessário em alguns casos.
 - Medicina: GMC (prova PLAB ou outra rota). Enfermagem: NMC (CBT + OSCE). Direito: SRA (exame SQE)
   para *solicitor*. Engenharia: registro no Engineering Council (*Chartered*) não é obrigatório
-  para trabalhar. Professores: reconhecimento do QTS [verificar regras para diploma brasileiro].
+  para trabalhar. Professores: QTS (Inglaterra). Professor formado fora do Reino Unido pode lecionar
+  até 4 anos sem QTS; as rotas (serviço *Apply for QTS in England*, *assessment only*, formação
+  na Inglaterra, iQTS) dependem de onde você se formou, da matéria e da experiência:
+  https://www.gov.uk/government/publications/apply-for-qualified-teacher-status-qts-if-you-teach-outside-the-uk
 - Contabilidade: ACCA, ICAEW e CIMA são qualificações profissionais, não licença obrigatória
   para a maioria das funções.
 
 ## Idioma
-- Skilled Worker exige inglês de nível B1 (CEFR) [verificar: aumento para B2 anunciado]. Prova via
+- Skilled Worker exige inglês de nível **B2** (CEFR) para novos pedidos desde 8/1/2026 (quem já
+  tinha o visto antes disso e prorroga continua com B1). Prova via
   **SELT** (teste aprovado pelo Home Office, como IELTS for UKVI) ou diploma reconhecido como
   ministrado em inglês.
 - Órgãos de saúde exigem nota alta (IELTS Academic ou OET).

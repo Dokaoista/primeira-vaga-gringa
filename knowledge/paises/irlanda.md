@@ -3,12 +3,13 @@ pais: Irlanda
 codigo: IE
 idiomas_de_trabalho: [inglês]
 atualizado_em: 2026-12
+verificado_em: 2026-12-03
 ---
 
 # Irlanda
 
 > Referência, não aconselhamento jurídico. Regras de visto, imposto e salário mudam:
-> confirme na fonte oficial antes de agir. Itens marcados com [verificar] exigem checagem.
+> confirme na fonte oficial antes de agir. Fatos conferidos em fontes oficiais em 03/12/2026; itens marcados com [verificar] ainda exigem checagem.
 
 ## Em 5 linhas
 País de língua inglesa na União Europeia, com sede europeia de muitas big techs, farmacêuticas e
@@ -30,17 +31,23 @@ cara e escassa, sobretudo em Dublin. Quem tem cidadania europeia trabalha sem pe
 Observações:
 - **Critical Skills (CSEP)**: duas faixas de salário mínimo — uma menor para ocupações da lista
   (com graduação relevante) e uma maior para qualquer ocupação não inelegível. Os valores são
-  reajustados por cronograma do governo [verificar em enterprise.gov.ie]. Após 2 anos, permite
-  pedir Stamp 4 (residência sem precisar de permissão de trabalho) [verificar].
-- Cônjuge de titular de CSEP pode trabalhar sem permissão própria (Stamp 1G) [verificar].
+  reajustados por um cronograma do governo (*Minimum Annual Remuneration roadmap*; último reajuste
+  em 1/3/2026) — ver valores atuais em enterprise.gov.ie. Após 21 meses trabalhando na Irlanda,
+  permite pedir Stamp 4 (residência sem precisar de permissão de trabalho).
+- Cônjuge ou companheiro(a) de titular de CSEP pode vir de imediato e trabalhar sem permissão
+  própria (Stamp 1G).
 - **General Employment Permit**: exige *Labour Market Needs Test* (vaga anunciada antes para
-  candidatos UE) na maioria dos casos e regra de que parte dos funcionários da empresa seja
-  UE/EEE [verificar]. Ocupação não pode estar na *Ineligible Occupations List*.
-- As listas de ocupações são revisadas periodicamente [verificar].
+  candidatos UE) na maioria dos casos e a regra "50:50" (pelo menos metade dos funcionários da
+  empresa deve ser UE/EEE). Ocupação não pode estar na *Ineligible Occupations List*. Stamp 4 só
+  após 57 meses.
+- As listas de ocupações são revisadas periodicamente (a revisão de 2025 teve relatório publicado
+  em maio de 2026): veja "latest updates" em enterprise.gov.ie.
 - Quem chega com permissão registra-se na imigração (IRP) e pede o **PPS number** (número fiscal/social).
 - Brasileiro não precisa de visto para entrar como visitante, mas visitante não pode trabalhar.
-- **Stamp 2**: permite trabalhar em horas limitadas; o tempo em Stamp 2 conta pouco ou nada para
-  residência, e as regras de escolas de inglês mudaram [verificar]. Bom para idioma, ruim como
+- **Stamp 2**: permite trabalhar até 20 h/semana no período letivo e 40 h/semana nas férias; o
+  tempo em Stamp 2 **não conta** para naturalização (salvo exceção para "young adults"). Curso de
+  inglês precisa estar na lista oficial (ILEP) e há limite de cursos de idioma por estudante — confira
+  as regras atuais em citizensinformation.ie/irishimmigration.ie. Bom para idioma, ruim como
   estratégia de carreira.
 
 ## Trabalho remoto a partir do Brasil
@@ -81,8 +88,8 @@ muitas vezes opcional.
 
 ## Salário e pacote
 - Fontes: CSO (estatísticas oficiais), Glassdoor, Levels.fyi (tech), guias salariais de recrutadoras.
-- Termos: *base salary*, *bonus*, *pension* (aposentadoria; auto-inscrição obrigatória sendo
-  implementada [verificar]), *health insurance* privado (muito comum como benefício),
+- Termos: *base salary*, *bonus*, *pension* (aposentadoria; desde 1/1/2026 há auto-inscrição no
+  plano público *MyFutureFund* para quem não tem previdência pelo empregador), *health insurance* privado (muito comum como benefício),
   *annual leave*.
 - Impostos: Income Tax + USC + PRSI, retidos via PAYE. Simule na Revenue (revenue.ie).
 - Compare salário com aluguel: em Dublin, moradia pode consumir parte grande da renda.
@@ -97,7 +104,8 @@ muitas vezes opcional.
 
 ## Idioma
 - Permissão de trabalho em geral não exige prova de inglês, mas a entrevista filtra.
-- Órgãos de saúde exigem IELTS Academic ou OET com nota alta [verificar].
+- Órgãos de saúde exigem IELTS Academic ou OET com nota alta (ex.: NMBI, para enfermagem, aceita
+  IELTS Academic ou OET com resultado de até 2 anos).
 - Sotaque irlandês e gírias levam tempo para entender; inglês do dia a dia é bem informal.
 
 ## Armadilhas comuns para brasileiros
@@ -106,7 +114,9 @@ muitas vezes opcional.
 - Aceitar oferta com salário abaixo do limiar do permit ou ocupação inelegível.
 - Não saber que cidadão europeu (passaporte italiano/português) não precisa de permit — e
   que isso amplia muito as vagas.
-- Esquecer que General Employment Permit não dá ao cônjuge o mesmo acesso a trabalho que o CSEP [verificar].
+- Esquecer que no General Employment Permit a família só pode vir após 1 ano (no CSEP, de imediato).
+  Desde 15/5/2024, o cônjuge/companheiro(a) de titular de GEP que mora na Irlanda com a família
+  também pode trabalhar sem permissão própria (Stamp 1G).
 
 ## Fontes oficiais
 - Permissões de trabalho (DETE): https://enterprise.gov.ie

@@ -3,6 +3,7 @@ nome: Carla Exemplo (pessoa fictícia)
 slug: exemplo-carla-enfermagem
 criado_em: 2026-11-10
 atualizado_em: 2026-11-10
+verificado_em: 2026-12-03
 trilha: [saude]
 rota_principal: R3 — relocação com permissão de trabalho patrocinada (Irlanda)
 rota_contingencia: R3 — Reino Unido (NMC + Health and Care Worker visa)
@@ -45,11 +46,11 @@ conselho do destino e nota alta exigida em prova de inglês (IELTS Academic ou O
 ## Objetivo
 - Morar fora com a família; renda e segurança.
 - Irlanda (inglês, escassez, permissão de trabalho para enfermeiros) > Reino Unido.
-- Família: marido e filha — conferir direitos de dependentes da permissão de trabalho [verificar].
+- Família: marido e filha — o *Critical Skills Employment Permit* permite pedir reunião familiar imediata, e o cônjuge residente pode buscar qualquer emprego (enterprise.gov.ie, conferido em 03/12/2026); confirmar o trâmite na imigração (irishimmigration.ie).
 - Prazo: 12–24 meses. Urgência 6/10.
 
 ## Restrições e recursos
-- 6 h/semana (plantões); orçamento para provas e taxas de registro: precisa juntar [verificar custos atuais].
+- 6 h/semana (plantões); orçamento para provas e taxas de registro: precisa juntar — levantar valores atuais nas tabelas do NMBI e da prova escolhida.
 
 ## Prontidão (0–3)
 | Dimensão | Nota | Justificativa |
@@ -68,5 +69,5 @@ conselho do destino e nota alta exigida em prova de inglês (IELTS Academic ou O
 | Rota | Viabilidade | O que falta | Tempo estimado |
 |---|---|---|---|
 | R1/R2 remoto | baixa | atendimento exige licença local; só funções não clínicas | — |
-| R3 Irlanda | alta no médio prazo | prova de inglês, reconhecimento NMBI, oferta, permissão | 12–24 meses [verificar] |
-| R3 Reino Unido | alta no médio prazo | prova de inglês, NMC (CBT + OSCE), oferta, visto | 12–24 meses [verificar] |
+| R3 Irlanda | alta no médio prazo | prova de inglês, reconhecimento NMBI, oferta, permissão | 12–24 meses (estimativa) |
+| R3 Reino Unido | alta no médio prazo | prova de inglês, NMC (CBT + OSCE), oferta, visto | 12–24 meses (estimativa) |

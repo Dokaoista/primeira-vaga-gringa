@@ -3,12 +3,13 @@ pais: União Europeia (transversal)
 codigo: EU
 idiomas_de_trabalho: [inglês, idioma local de cada país]
 atualizado_em: 2026-12
+verificado_em: 2026-12-03
 ---
 
 # União Europeia (visão transversal)
 
 > Referência, não aconselhamento jurídico. Regras de visto, imposto e salário mudam:
-> confirme na fonte oficial antes de agir. Itens marcados com [verificar] exigem checagem.
+> confirme na fonte oficial antes de agir. Fatos conferidos em fontes oficiais em 03/12/2026; itens marcados com [verificar] ainda exigem checagem.
 > Este arquivo cobre o que vale para vários países da UE. Detalhes por país estão em
 > `holanda.md`, `alemanha.md`, `portugal.md`, `espanha.md`.
 
@@ -17,7 +18,8 @@ A UE não tem um "visto europeu de trabalho": cada país emite sua própria auto
 na EU Blue Card. O que é comum: a Blue Card (regra-base europeia, aplicada com limiares próprios
 por país), portais como EURES e Europass, e a liberdade de circulação para quem tem cidadania de
 um país-membro. Para muitos brasileiros, **cidadania europeia por descendência** é o atalho mais
-forte — mas as regras de Itália, Portugal e Espanha mudaram recentemente [verificar]. Inglês
+forte — mas as regras mudaram: a Itália limitou a transmissão em 2025, Portugal alterou a Lei da
+Nacionalidade em 2026 e a janela espanhola para netos (Lei de Memória Democrática) já fechou. Inglês
 abre portas em tech e multinacionais; fora delas, o idioma local decide.
 
 ## Rotas de entrada
@@ -33,21 +35,23 @@ abre portas em tech e multinacionais; fora delas, o idioma local decide.
 Observações:
 - **Blue Card (Diretiva (UE) 2021/1883)**: cada país define o limiar salarial (com redução para
   profissões em falta e recém-formados) e aceita, em alguns casos, experiência em TI no lugar do
-  diploma. Após um período no primeiro país, há mobilidade facilitada para outro país da UE [verificar prazo].
-  Dinamarca e Irlanda não participam da Blue Card [verificar].
-- Residência de longa duração UE: após 5 anos de residência legal, com regras para contar o
-  tempo em mais de um país pela Blue Card [verificar].
+  diploma. Após 12 meses no primeiro país, há mobilidade facilitada para outro país da UE (sem
+  novo teste de mercado de trabalho). Dinamarca e Irlanda não participam da Blue Card (vale em 25
+  países).
+- Residência de longa duração UE: após 5 anos de residência legal; para titular de Blue Card, o
+  tempo em países-membros diferentes pode ser somado, conforme a Diretiva.
 - Espaço Schengen ≠ UE. Brasileiro entra sem visto para turismo/negócios por até 90 dias em
-  180, **sem poder trabalhar**. A autorização eletrônica ETIAS deve passar a ser exigida [verificar data de início].
+  180, **sem poder trabalhar**. A autorização eletrônica ETIAS (taxa prevista de €20) ainda não
+  estava em operação na consulta de 03/12/2026, segundo a eu-LISA [verificar data de início].
 
 ## Trabalho remoto a partir do Brasil
 - Fuso: Europa central fica 4-5 h à frente de Brasília; Portugal/Irlanda/Reino Unido, 3-4 h.
 - Vagas "remote EU/EMEA" ou "CET ±2" normalmente exigem residência ou direito de trabalho
   na UE. Procure "worldwide", "anywhere", "LATAM".
 - Empresas europeias usam contractor ou EOR (Deel, Remote, Oyster — pagos para a empresa).
-- Nômade digital: trabalhar para clientes fora do país onde você mora. Países com visto
-  específico incluem Espanha, Portugal, Itália, Grécia, Croácia, Malta, Estônia, Hungria e
-  Romênia [verificar lista e se continuam ativos]. Alemanha e Holanda não têm visto de nômade
+- Nômade digital: trabalhar para clientes fora do país onde você mora. Espanha, Portugal e
+  Croácia têm visto/autorização específica (conferido na fonte oficial); Itália, Grécia, Malta,
+  Estônia, Hungria e Romênia costumam aparecer nessa lista, mas não foram conferidos [verificar]. Alemanha e Holanda não têm visto de nômade
   digital (há rotas de autônomo/freelancer). Morar num país = em regra virar residente fiscal lá:
   confira o imposto antes.
 
@@ -81,9 +85,11 @@ maior peso de diploma formal e de idioma, referências pedidas no fim. Ver arqui
   vida e trabalho"), Glassdoor, Levels.fyi (tech).
 - Salário sempre em bruto anual; o líquido varia muito por país (impostos e contribuições).
 - Alguns países pagam 13º e 14º; férias legais costumam ser maiores que no Brasil.
-- Acordos previdenciários: Brasil tem acordos bilaterais com vários países europeus (ex.:
-  Alemanha, Portugal, Espanha, Itália) e a Convenção Multilateral Ibero-americana [verificar lista
-  completa no site da Previdência]. Ajudam a somar tempo de contribuição.
+- Acordos previdenciários: Brasil tem acordos bilaterais em vigor com Alemanha, Bélgica, Espanha,
+  França, Grécia, Itália, Luxemburgo, Portugal e República Tcheca (além de Suíça, fora da UE) e
+  com a Convenção Multilateral Ibero-americana — lista atualizada no site do INSS. Ajudam a somar
+  tempo de contribuição. Atenção: acordo previdenciário ≠ acordo de dupla tributação (o de
+  dupla tributação com a Alemanha está sem efeito desde 2006, segundo a Receita Federal).
 
 ## Profissões regulamentadas e diplomas
 - **Rede ENIC-NARIC**: centros nacionais de informação sobre reconhecimento de diplomas — ponto
@@ -93,7 +99,8 @@ maior peso de diploma formal e de idioma, referências pedidas no fim. Ver arqui
 - Ponto-chave para brasileiro com cidadania europeia: a Diretiva 2005/36/CE (reconhecimento
   automático/facilitado) vale para **qualificações obtidas na UE**. Diploma brasileiro continua
   sendo avaliado caso a caso em cada país, mesmo para cidadão europeu. Depois de reconhecido
-  num país e com experiência lá, o reconhecimento em outro país-membro pode ficar mais simples [verificar].
+  num país-membro e com 3 anos de experiência profissional certificada por ele, o título passa a ser
+  equiparado a título da UE para fins da Diretiva, o que facilita o reconhecimento em outro país.
 - Documentos: Brasil é signatário da Convenção da Apostila de Haia; traduções juramentadas
   costumam ser exigidas no país de destino.
 
@@ -108,17 +115,25 @@ maior peso de diploma formal e de idioma, referências pedidas no fim. Ver arqui
 Com cidadania de um país-membro, a pessoa pode morar e trabalhar em **qualquer** país da UE sem
 visto. Mas: leva anos, custa caro (documentos, traduções, às vezes processo judicial) e não
 garante emprego nem reconhecimento de diploma.
-- **Italiana** (*iure sanguinis*): historicamente sem limite de gerações. Em 2025 um decreto-lei
-  restringiu fortemente o direito (limite de gerações e exigências de vínculo), com regras de
-  transição para pedidos já feitos [verificar situação atual e disputas judiciais].
-- **Portuguesa**: filhos de portugueses têm acesso direto; netos podem pedir com requisitos de
-  ligação à comunidade e conhecimento de português. Lei de nacionalidade alterada em 2025 [verificar].
-- **Espanhola**: filhos de espanhóis de origem; a "Lei de Memória Democrática" abriu janela
-  temporária para netos, com prazo já encerrado ou prestes a encerrar [verificar].
+- **Italiana** (*iure sanguinis*): o Decreto-Lei 36/2025, convertido na Lei 74/2025, criou o
+  art. 3-bis da Lei 91/1992. Quem nasceu no exterior e tem outra cidadania só é considerado
+  italiano se: (a) pediu o reconhecimento até 23h59 (hora de Roma) de 27/03/2025; ou (b) um pai/mãe
+  ou avô/avó tem (ou tinha ao morrer) **apenas** a cidadania italiana; ou (c) um pai/mãe morou 2 anos
+  contínuos na Itália depois de adquirir a cidadania e antes do nascimento do filho. A Corte
+  Constitucional rejeitou as questões levantadas pelo Tribunal de Turim contra a regra (sentença
+  63/2026, de 30/04/2026). Confira no consulado se o seu caso se encaixa em alguma exceção.
+- **Portuguesa**: filhos de portugueses têm acesso direto; netos de português originário podem
+  declarar a nacionalidade se tiverem laços de efetiva ligação à comunidade e cumprirem os
+  requisitos da naturalização (teste de língua e cultura, ausência de condenações etc.), regra da
+  Lei Orgânica 1/2026 (em vigor desde 19/05/2026). Bisnetos só por naturalização, com 5 anos de
+  residência legal em Portugal.
+- **Espanhola**: filhos de espanhóis de origem; a "Lei de Memória Democrática" (Lei 20/2022, em
+  vigor desde 21/10/2022) abriu janela de 2 anos para netos, prorrogável por 1 ano — ou seja,
+  encerrada no máximo em outubro de 2025.
 - **Alemã**: depende da data de nascimento, se a linha é paterna ou materna e de casamento dos
   pais; há declaração especial para algumas situações e restituição para descendentes de
   perseguidos pelo nazismo. Processo no Bundesverwaltungsamt (BVA), demorado.
-- Outros países (Polônia, Hungria, Lituânia etc.) têm regras próprias [verificar].
+- Outros países (Polônia, Hungria, Lituânia etc.) têm regras próprias; confira no consulado de cada um.
 - Verifique sempre no consulado do país; desconfie de assessorias que "garantem" resultado.
 
 ## Armadilhas comuns para brasileiros

@@ -2,6 +2,7 @@
 trilha: Engenharia (não-software)
 inclui: [engenharia civil, mecânica, elétrica, de produção, química, de petróleo, projetista CAD/BIM, orçamentista, gerente de obras]
 atualizado_em: 2026-12
+verificado_em: 2026-12-03
 ---
 
 # Trilha: engenharia (não-software)
@@ -17,7 +18,7 @@ atualizado_em: 2026-12
 | Orçamentista | Cost Estimator / Quantity Surveyor (UK/AU/IE) | QS é profissão própria nesses países |
 | Projetista / desenhista | CAD Technician / Drafter / BIM Modeler → BIM Coordinator → BIM Manager | Muito mais remotável que engenharia de campo |
 | Engenheiro mecânico | Mechanical Engineer / Design Engineer / Maintenance Engineer | |
-| Engenheiro eletricista | Electrical Engineer / Power Systems Engineer / Controls Engineer | Renováveis e redes de energia em alta [verificar] |
+| Engenheiro eletricista | Electrical Engineer / Power Systems Engineer / Controls Engineer | Renováveis e redes de energia são nichos a pesquisar no destino |
 | Engenheiro de produção | Manufacturing / Industrial / Process Improvement Engineer | Lean, Six Sigma |
 | Engenheiro químico | Process Engineer / Chemical Engineer | |
 | Engenheiro de petróleo | Petroleum / Reservoir / Drilling / Completions Engineer | Mercado cíclico |
@@ -27,23 +28,23 @@ atualizado_em: 2026-12
 | Rota | Viabilidade | Por quê |
 |---|---|---|
 | Remoto a partir do Brasil (contractor/EOR) | média para CAD/BIM, orçamento, modelagem/cálculo e design de renováveis; baixa para obra, manutenção e chão de fábrica | Projeto pode ser feito remoto, mas a assinatura/responsabilidade técnica fica com engenheiro licenciado local |
-| Relocação com visto patrocinado | média | Engenharia aparece com frequência em listas de ocupações qualificadas (Austrália, Canadá, Alemanha, Irlanda) [verificar lista atual]; Blue Card na Alemanha é rota comum, mas o idioma alemão pesa no dia a dia |
+| Relocação com visto patrocinado | média | Na Irlanda, engenheiros civis, mecânicos, eletricistas, químicos e outros estão na *Critical Skills Occupations List* (enterprise.gov.ie, conferido em 03/12/2026); Austrália, Canadá e Alemanha têm listas próprias que mudam [verificar lista atual]; Blue Card na Alemanha é rota comum, mas o idioma alemão pesa no dia a dia |
 | Freelance / clientes diretos | baixa-média | Funciona para BIM/CAD e cálculo como subcontratado de escritórios; difícil conquistar cliente final estrangeiro |
 | Outras (estudo, cidadania europeia, transferência interna) | alta para transferência interna | Multinacionais de energia, mineração, construção e indústria transferem engenheiros; mestrado no destino ajuda a "zerar" o reconhecimento |
 
-Petróleo: rotas offshore em regime de escala existem (Mar do Norte, Oriente Médio, Guiana, África) [verificar demanda atual], mas dependem de ciclo de preço e de experiência prévia na Petrobras/operadoras/prestadoras.
+Petróleo: rotas offshore em regime de escala existem (Mar do Norte, Oriente Médio, Guiana, África); a demanda oscila, e elas dependem de ciclo de preço e de experiência prévia na Petrobras/operadoras/prestadoras.
 
 ## Credenciais e regulamentação
 Distinção fundamental: **trabalhar como engenheiro** vs. **assinar projeto/usar título protegido**. Em muitos países você pode ser contratado sem licença, trabalhando sob supervisão de alguém licenciado; a licença é necessária para assumir responsabilidade legal e para crescer.
 
-- **Brasil e acordos:** o diploma brasileiro de engenharia (5 anos, registro CREA) não faz parte do *Washington Accord* [verificar em ieagreements.org], então a avaliação é caso a caso na maioria dos países.
-- **Portugal:** Ordem dos Engenheiros (ordemengenheiros.pt) tem acordo de reciprocidade com o CONFEA (confea.org.br), facilitando a inscrição de engenheiros registrados no CREA [verificar condições atuais]. Reconhecimento do grau via DGES quando necessário.
+- **Brasil e acordos:** o diploma brasileiro de engenharia (5 anos, registro CREA) não faz parte do *Washington Accord* — o Brasil não está entre os signatários plenos nem provisórios (internationalengineeringalliance.org, conferido em 03/12/2026) —, então a avaliação é caso a caso na maioria dos países.
+- **Portugal:** Ordem dos Engenheiros (ordemdosengenheiros.pt) e CONFEA (confea.org.br) têm acordo de reciprocidade. Um novo Termo de Reciprocidade foi assinado em 26/11/2026: vale para brasileiros com registro ativo no CREA e graduação de pelo menos 3.600 horas, sem reanálise curricular caso a caso, e prazo máximo de 30 dias para o registro; entra em vigor após aprovação interna nas duas entidades e substitui os termos de 2015 e 2024 (confea.org.br, notícia de 02/12/2026) — confira se já está em vigor. É preciso manter o registro ativo no CREA. Reconhecimento acadêmico do grau, quando necessário, é feito pelo IES (iesuperior.pt), que substituiu a DGES.
 - **Estados Unidos:** licença PE (*Professional Engineer*) é estadual; caminho via avaliação de diploma, prova FE, experiência supervisionada e prova PE (ncees.org). Muitos empregos não exigem PE no início.
-- **Canadá:** "Engineer" é título protegido; licença P.Eng pela entidade da província (ex.: PEO em Ontário), podendo exigir provas acadêmicas e experiência canadense [verificar]. Engineers Canada (engineerscanada.ca) explica o processo.
-- **Austrália:** Engineers Australia (engineersaustralia.org.au) faz o *skills assessment* para visto; para diploma fora dos acordos, via *Competency Demonstration Report* (CDR) [verificar].
+- **Canadá:** "Engineer" é título protegido; licença P.Eng pela entidade da província (ex.: PEO em Ontário), com critérios gerais de formação (curso acreditado pelo CEAB ou equivalente — quem não tem pode ter de fazer provas acadêmicas), experiência exigida pela província, prova de prática profissional (PPE/NPPE), idoneidade e idioma. No Ontário, a PEO avalia a experiência por competências (CBA). Engineers Canada (engineerscanada.ca) explica o processo.
+- **Austrália:** Engineers Australia (engineersaustralia.org.au) faz o *skills assessment* para visto; para diploma não acreditado (fora dos acordos, caso do Brasil), via *Competency Demonstration Report* (CDR).
 - **Reino Unido:** título *Chartered Engineer* (CEng) pelo Engineering Council (engc.org.uk) via instituição (ICE, IMechE, IET, IChemE). Não é obrigatório para trabalhar, mas pesa em carreira.
 - **Irlanda:** Engineers Ireland (engineersireland.ie) concede *Chartered Engineer*.
-- **Alemanha:** título "Ingenieur" é protegido por lei estadual; reconhecimento via anerkennung-in-deutschland.de. Blue Card exige diploma reconhecido ou comparável (consultar base anabin) [verificar].
+- **Alemanha:** título "Ingenieur" é protegido por lei estadual; reconhecimento via anerkennung-in-deutschland.de. Blue Card exige diploma alemão, estrangeiro reconhecido ou comparável a um alemão (§ 18 e § 18g AufenthG); a base anabin (anabin.kmk.org) mostra como o diploma e a instituição são avaliados.
 - Tempo e custo: avaliações e provas levam de meses a anos e têm taxas — consulte cada órgão.
 
 ## Palavras-chave para LinkedIn e currículo
@@ -95,8 +96,8 @@ Distinção fundamental: **trabalhar como engenheiro** vs. **assinar projeto/usa
 - Mirar só cargo sênior: aceitar entrada um nível abaixo para ganhar experiência local é comum.
 
 ## Fontes
-- CONFEA: https://www.confea.org.br · Ordem dos Engenheiros: https://www.ordemengenheiros.pt · DGES: https://www.dges.gov.pt
+- CONFEA: https://www.confea.org.br · Ordem dos Engenheiros: https://www.ordemdosengenheiros.pt · IES (ex-DGES): https://iesuperior.pt
 - NCEES: https://ncees.org · Engineers Canada: https://engineerscanada.ca · Engineers Australia: https://www.engineersaustralia.org.au
 - Engineering Council (UK): https://www.engc.org.uk · Engineers Ireland: https://www.engineersireland.ie
-- International Engineering Alliance (Washington Accord): https://www.ieagreements.org
+- International Engineering Alliance (Washington Accord): https://www.internationalengineeringalliance.org
 - Anerkennung: https://www.anerkennung-in-deutschland.de · Make it in Germany: https://www.make-it-in-germany.com
