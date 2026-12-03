@@ -1,0 +1,52 @@
+name: Ideia ou bug no harness
+description: Skills, comandos, scripts, testes, suporte a outro agente ou à versão sem terminal.
+title: "[harness] "
+labels: ["harness"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ideias grandes merecem conversa antes do PR. Descreva o problema primeiro; a solução vem depois.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Parte do harness
+      multiple: true
+      options:
+        - Skill (skills/*/SKILL.md)
+        - Comando (/rota, /vaga, /mock, /checkin)
+        - Script (ats_match, funil, oferta, build_bundle)
+        - Versão sem terminal (dist/ para ChatGPT, Claude.ai, Gemini)
+        - Suporte a outro agente ou instalação
+        - Testes ou CI
+        - Outra
+    validations:
+      required: true
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Tipo
+      options:
+        - Ideia de melhoria
+        - Bug (algo não funciona como deveria)
+        - O mentor deu um conselho ruim ou genérico demais
+    validations:
+      required: true
+  - type: textarea
+    id: problema
+    attributes:
+      label: Problema
+      description: O que acontece hoje, ou o que falta. Em bug, inclua os passos e o agente/modelo usado.
+    validations:
+      required: true
+  - type: textarea
+    id: proposta
+    attributes:
+      label: Proposta
+      description: Como você resolveria. Pode ser só uma ideia.
+  - type: checkboxes
+    id: pr
+    attributes:
+      label: Contribuição
+      options:
+        - label: Posso mandar o PR.

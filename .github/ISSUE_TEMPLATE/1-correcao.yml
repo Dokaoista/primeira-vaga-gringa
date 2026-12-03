@@ -1,0 +1,53 @@
+name: Correção de fato
+description: Regra de visto, prova, órgão, prazo ou link que está errado ou desatualizado.
+title: "[correção] "
+labels: ["correção"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado! A base de conhecimento orienta decisões reais, então toda correção precisa de **fonte oficial**
+        (governo, diário oficial, conselho profissional). Se quiser corrigir você mesmo, pode mandar o PR direto.
+  - type: input
+    id: arquivo
+    attributes:
+      label: Arquivo
+      description: Onde está o trecho. Se souber, inclua a linha.
+      placeholder: knowledge/paises/portugal.md
+    validations:
+      required: true
+  - type: textarea
+    id: atual
+    attributes:
+      label: O que está escrito hoje
+      description: Copie o trecho.
+      render: markdown
+    validations:
+      required: true
+  - type: textarea
+    id: correto
+    attributes:
+      label: O que deveria dizer
+    validations:
+      required: true
+  - type: input
+    id: fonte
+    attributes:
+      label: Fonte oficial
+      description: Link para a página do órgão oficial que confirma a correção.
+      placeholder: https://...
+    validations:
+      required: true
+  - type: input
+    id: data
+    attributes:
+      label: Data em que você conferiu
+      placeholder: 2026-12-03
+    validations:
+      required: true
+  - type: checkboxes
+    id: pr
+    attributes:
+      label: Contribuição
+      options:
+        - label: Posso mandar o PR com a correção.

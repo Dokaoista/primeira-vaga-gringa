@@ -173,7 +173,9 @@ tentando agora, sua experiência ajuda a próxima pessoa. Toda ajuda é bem-vind
 - **Não programa?** A maior parte do repositório é texto em Markdown. Dá para editar pelo
   próprio site do GitHub.
 
-Antes do primeiro PR, leia o [CONTRIBUTING.md](CONTRIBUTING.md).
+Dúvidas e conversas vão nas [Discussions](https://github.com/Dokaoista/primeira-vaga-gringa/discussions);
+erros e propostas, nas [issues](https://github.com/Dokaoista/primeira-vaga-gringa/issues/new/choose),
+que já têm modelos. Antes do primeiro PR, leia o [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Licença
 

@@ -1,0 +1,39 @@
+name: Novo país ou área
+description: Sugira (ou se ofereça para escrever) um país ou uma trilha profissional que ainda não existe.
+title: "[novo] "
+labels: ["novo conteúdo"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Os modelos ficam em `knowledge/paises/_modelo.md` e `knowledge/trilhas/_modelo.md`, e as regras de escrita
+        em `docs/guia-de-conteudo.md`.
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Tipo
+      options:
+        - País
+        - Área profissional (trilha)
+    validations:
+      required: true
+  - type: input
+    id: nome
+    attributes:
+      label: Qual
+      placeholder: "Ex.: Nova Zelândia / advocacia"
+    validations:
+      required: true
+  - type: textarea
+    id: porque
+    attributes:
+      label: Por que vale a pena
+      description: Quem se beneficia, rotas viáveis para brasileiros, fontes oficiais que você conhece.
+    validations:
+      required: true
+  - type: checkboxes
+    id: pr
+    attributes:
+      label: Contribuição
+      options:
+        - label: Posso escrever o arquivo a partir do modelo.

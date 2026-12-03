@@ -1,0 +1,54 @@
+name: Relato de uso
+description: Conte o que funcionou e o que não funcionou ao usar o mentor na sua busca.
+title: "[relato] "
+labels: ["relato"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Relato real é o que mais ajuda a calibrar o método. **Não inclua dados pessoais**: nome, e-mail,
+        nome de empresa em processo seletivo, salário exato ou qualquer documento.
+  - type: input
+    id: area
+    attributes:
+      label: Área e senioridade
+      placeholder: "Ex.: enfermagem, pleno"
+    validations:
+      required: true
+  - type: input
+    id: rota
+    attributes:
+      label: Rota e país
+      placeholder: "Ex.: relocação com visto para a Irlanda / remoto do Brasil para os EUA"
+    validations:
+      required: true
+  - type: input
+    id: agente
+    attributes:
+      label: Como usou
+      placeholder: "Ex.: Claude Code, Codex, ChatGPT com os arquivos de dist/"
+  - type: textarea
+    id: funcionou
+    attributes:
+      label: O que funcionou
+    validations:
+      required: true
+  - type: textarea
+    id: nao-funcionou
+    attributes:
+      label: O que não funcionou ou faltou
+      description: Inclua onde o mentor errou, foi genérico demais ou deu um conselho ruim.
+    validations:
+      required: true
+  - type: textarea
+    id: resultado
+    attributes:
+      label: Resultado até agora (opcional)
+      description: "Ex.: candidaturas enviadas, entrevistas, oferta. Números aproximados bastam."
+  - type: checkboxes
+    id: privacidade
+    attributes:
+      label: Privacidade
+      options:
+        - label: Revisei o texto e não incluí dados pessoais meus nem de terceiros.
+          required: true

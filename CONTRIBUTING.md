@@ -23,9 +23,12 @@ etapa do processo, já tem algo a acrescentar.
 
 ## Como mandar
 
-- **Issue:** para erro, ideia, dúvida ou relato. Diga o arquivo e, se for fato, a fonte.
-- **PR:** um assunto por PR, com descrição curta do que mudou e por quê. Pode editar pelo site
-  do GitHub mesmo (botão de lápis no arquivo).
+- **[Discussions](https://github.com/Dokaoista/primeira-vaga-gringa/discussions):** dúvidas sobre
+  como usar, perguntas sobre o seu caso e ideias ainda soltas.
+- **[Issue](https://github.com/Dokaoista/primeira-vaga-gringa/issues/new/choose):** escolha o modelo
+  (correção de fato, ideia ou bug no harness, relato de uso, novo país ou área).
+- **PR:** um assunto por PR. O modelo de PR traz um checklist curto. Pode editar pelo site do
+  GitHub mesmo (botão de lápis no arquivo).
 - Na dúvida entre issue e PR, abra a issue.
 
 ## Regras de conteúdo
