@@ -156,8 +156,24 @@ dist/                     pacote para usar sem terminal (gerado por build_bundle
 
 ## Contribua
 
-Faltou seu país ou sua área? Veja [CONTRIBUTING.md](CONTRIBUTING.md). Correções com fonte
-oficial valem tanto quanto arquivos novos.
+Este projeto melhora com quem usa. Regra de visto muda, portal sai do ar e cada área tem
+detalhes que só quem vive o processo conhece. Se você já conseguiu trabalho fora, ou está
+tentando agora, sua experiência ajuda a próxima pessoa. Toda ajuda é bem-vinda:
+
+- **Achou algo errado ou desatualizado?** Abra uma issue ou mande um PR com o link da fonte
+  oficial. Os itens que ainda estão marcados com `[verificar]` são um bom ponto de partida; a
+  última checagem está em [`docs/verificacao-2026-12.md`](docs/verificacao-2026-12.md).
+- **Seu país ou sua área não está aqui?** Copie `knowledge/paises/_modelo.md` ou
+  `knowledge/trilhas/_modelo.md` e preencha.
+- **Tem ideia para o harness?** Skill nova, comando, script, suporte a outro agente, um jeito
+  melhor de conduzir o diagnóstico ou a simulação de entrevista. Abra uma issue para conversar
+  ou mande o PR direto.
+- **Usou o mentor?** Conte numa issue o que funcionou e o que não funcionou, sem dados pessoais.
+  Relato real é o que mais ajuda a calibrar o método.
+- **Não programa?** A maior parte do repositório é texto em Markdown. Dá para editar pelo
+  próprio site do GitHub.
+
+Antes do primeiro PR, leia o [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Licença
 
