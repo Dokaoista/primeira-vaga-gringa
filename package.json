@@ -1,0 +1,13 @@
+{
+  "name": "primeira-vaga-gringa",
+  "version": "0.1.0",
+  "description": "Mentor de carreira internacional open-source: harness de agente de IA que monta e executa um plano para trabalhar no exterior — qualquer profissão, não só dev.",
+  "keywords": ["pi-package", "agent-skills", "career", "remote-work", "carreira", "trabalho-no-exterior", "claude-code", "codex"],
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/Dokaoista/primeira-vaga-gringa.git" },
+  "files": ["AGENTS.md", "skills", "prompts", "knowledge", "templates", "scripts", "README.md", "LICENSE"],
+  "pi": {
+    "skills": ["./skills"],
+    "prompts": ["./prompts/*.md"]
+  }
+}

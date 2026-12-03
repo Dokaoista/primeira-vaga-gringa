@@ -1,0 +1,25 @@
+Product Designer (Remote - Americas)
+Northwind Labs
+
+About the role
+We're looking for a Product Designer to own end-to-end experiences in our payments platform.
+
+What you'll do
+- Lead discovery and delivery for checkout and payments flows
+- Partner with Product Managers and Engineers in a cross-functional squad
+- Contribute to and evolve our design system
+- Run usability testing and synthesize user research into clear recommendations
+
+Requirements
+- 4+ years of experience in product design for B2B or B2C SaaS
+- Strong portfolio showing interaction design, visual design and prototyping in Figma
+- Experience with design systems and accessibility (WCAG)
+- Experience with data-informed design: A/B testing, Amplitude or Mixpanel
+- Excellent written and verbal communication in English
+- Comfortable working asynchronously across time zones; at least 4 hours overlap with US Eastern Time
+
+Nice to have
+- Payments or fintech experience
+- Experience with B2B SaaS dashboards
+
+This is a contractor position. Candidates must be based in North or South America. We do not offer visa sponsorship.

@@ -1,0 +1,44 @@
+{
+  "_leia": "Valores de exemplo. Atualize câmbio (BRL por 1 unidade), imposto e custos com seus números. imposto_pct = estimativa da carga efetiva total sobre o faturamento (confirme com contador).",
+  "cambio_brl": { "USD": 5.40, "EUR": 6.00, "GBP": 7.00, "CAD": 3.90 },
+  "custo_cambio_pct": 1.0,
+  "dias_folga_desejados": 30,
+  "margem_risco_pct": 20,
+  "atual": {
+    "nome": "Emprego atual",
+    "tipo": "clt",
+    "bruto_mensal_brl": 12000,
+    "liquido_mensal_brl": 9300,
+    "beneficios_mensais_brl": 1200
+  },
+  "ofertas": [
+    {
+      "nome": "Empresa A (contractor)",
+      "tipo": "contractor",
+      "moeda": "USD",
+      "base_mensal": 4500,
+      "meses_pagos": 12,
+      "bonus_anual": 0,
+      "bonus_garantido": false,
+      "beneficios_anuais": 1000,
+      "dias_folga_pagos": 15,
+      "taxa_plataforma_pct": 0,
+      "imposto_pct": 10,
+      "custos_mensais_brl": 1500
+    },
+    {
+      "nome": "Empresa B (EOR, CLT no Brasil)",
+      "tipo": "clt",
+      "bruto_mensal_brl": 20000,
+      "liquido_mensal_brl": 14800,
+      "beneficios_mensais_brl": 800
+    },
+    {
+      "nome": "Empresa C (relocação Dublin)",
+      "tipo": "local",
+      "moeda": "EUR",
+      "liquido_mensal": 4200,
+      "custo_vida_mensal": 2900
+    }
+  ]
+}

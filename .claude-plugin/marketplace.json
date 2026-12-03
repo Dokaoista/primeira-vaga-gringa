@@ -1,0 +1,11 @@
+{
+  "name": "primeira-vaga-gringa",
+  "owner": { "name": "Dokaoista" },
+  "plugins": [
+    {
+      "name": "primeira-vaga-gringa",
+      "source": "./",
+      "description": "Mentor de carreira internacional para qualquer profissão (pt-BR)."
+    }
+  ]
+}

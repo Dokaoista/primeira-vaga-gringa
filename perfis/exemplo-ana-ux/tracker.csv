@@ -1,0 +1,31 @@
+data_aplicacao,empresa,cargo,pais,rota,origem,fonte,link,etapa,status,ultima_atualizacao,proximo_passo,salario,notas
+2026-09-08,Northwind Labs,Product Designer,EUA,R1,outbound,LinkedIn,,aplicado,sem_resposta,2026-09-08,,,Easy Apply sem adaptar CV
+2026-09-08,Bluefin Pay,Senior Product Designer,EUA,R1,outbound,LinkedIn,,aplicado,sem_resposta,2026-09-08,,,vaga pedia US only — não tinha lido
+2026-09-09,Lumen Analytics,UX Designer,Canadá,R1,outbound,LinkedIn,,aplicado,rejeitado,2026-09-20,,,recusa automática
+2026-09-10,Orbit Travel,Product Designer,Holanda,R3,outbound,LinkedIn,,aplicado,sem_resposta,2026-09-10,,,
+2026-09-11,Kite Commerce,UX/UI Designer,EUA,R1,outbound,We Work Remotely,,aplicado,sem_resposta,2026-09-11,,,
+2026-09-12,Maple Robotics,Product Designer,Canadá,R1,outbound,LinkedIn,,aplicado,sem_resposta,2026-09-12,,,
+2026-09-15,Tidal Media,UX Designer,Reino Unido,R1,outbound,LinkedIn,,aplicado,rejeitado,2026-09-25,,,
+2026-09-16,Quartz HR,Product Designer,EUA,R1,outbound,Wellfound,,resposta,rejeitado,2026-09-30,,,"respondeu, pediu portfólio, depois recusou"
+2026-09-18,Fable Learning,Product Designer,EUA,R1,outbound,Wellfound,,aplicado,sem_resposta,2026-09-18,,,
+2026-09-22,Harbor Insure,UX Designer,EUA,R1,outbound,LinkedIn,,aplicado,sem_resposta,2026-09-22,,,
+2026-09-25,Juniper Foods,Product Designer,EUA,R1,inbound,LinkedIn,,screen,rejeitado,2026-10-06,,,"recrutadora achou pelo perfil novo; travei na pretensão salarial"
+2026-10-01,Atlas Mobility,Product Designer,EUA,R1,outbound,Himalayas,,aplicado,sem_resposta,2026-10-01,,,
+2026-10-02,Nimbus CRM,Senior Product Designer,EUA,R1,outbound,Site da empresa,,aplicado,sem_resposta,2026-10-02,,,
+2026-10-03,Sable Fintech,Product Designer,EUA,R1,indicacao,Indicação,,screen,rejeitado,2026-10-21,,,indicação de ex-colega; screen ok? recusaram após RH
+2026-10-07,Cobalt Games,UX Designer,Canadá,R1,outbound,LinkedIn,,aplicado,sem_resposta,2026-10-07,,,
+2026-10-09,Willow Care,Product Designer,EUA,R1,outbound,We Work Remotely,,resposta,rejeitado,2026-10-28,,,"chamaram, mas a vaga fechou"
+2026-10-10,Ember Energy,Product Designer,Alemanha,R3,outbound,LinkedIn,,aplicado,rejeitado,2026-10-15,,,exigia alemão
+2026-10-14,Granite Legal,UX Designer,EUA,R1,inbound,LinkedIn,,screen,rejeitado,2026-10-24,,,"screen em inglês, me enrolei no tell me about yourself"
+2026-10-16,Saffron Recipes,Product Designer,EUA,R1,outbound,Wellfound,,aplicado,sem_resposta,2026-10-16,,,
+2026-10-20,Mosaic Events,Product Designer,EUA,R1,outbound,LinkedIn,,aplicado,sem_resposta,2026-10-20,,,
+2026-10-22,Polar Logistics,Senior UX Designer,EUA,R1,indicacao,Indicação,,tecnica,rejeitado,2026-11-18,,,"passou no screen; portfolio review ok; perdeu no app challenge"
+2026-10-27,Zephyr Docs,Product Designer,EUA,R1,outbound,LinkedIn,,aplicado,sem_resposta,2026-10-27,,,
+2026-10-29,Ivy Bank,Product Designer,Canadá,R1,outbound,LinkedIn,,aplicado,sem_resposta,2026-10-29,,,
+2026-11-04,Coral Studio,Product Designer,EUA,R1,outbound,We Work Remotely,,aplicado,ativo,2026-11-04,,,
+2026-11-06,Gamma Learning,Product Designer,EUA,R1,inbound,LinkedIn,,screen,rejeitado,2026-11-17,,,"screen: falei salário em reais por mês, recrutadora estranhou"
+2026-11-10,Atlas Mobility,Senior Product Designer,EUA,R1,outbound,LinkedIn,,aplicado,ativo,2026-11-10,,,
+2026-11-12,Kite Commerce,Product Designer II,EUA,R1,indicacao,Indicação,,screen,ativo,2026-11-24,aguardar retorno do RH,USD 5-6k/mês,
+2026-11-18,Northwind Labs,Product Designer,EUA,R1,inbound,LinkedIn,,screen,ativo,2026-11-27,mandar portfólio e marcar com gestor,,
+2026-11-20,Tidal Media,Product Designer,Reino Unido,R1,outbound,LinkedIn,,aplicado,ativo,2026-11-20,,,
+2026-11-25,Orbit Travel,Product Designer,Portugal,R1,outbound,Landing.jobs,,aplicado,ativo,2026-11-25,,,

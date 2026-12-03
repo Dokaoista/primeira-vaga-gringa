@@ -1,0 +1,16 @@
+# Dados pessoais: nunca versionar perfis reais
+perfis/*
+!perfis/exemplo-*/
+!perfis/README.md
+
+# Sistema / editores
+.DS_Store
+*.swp
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+
+# Saídas locais
+*.docx
+*.pdf

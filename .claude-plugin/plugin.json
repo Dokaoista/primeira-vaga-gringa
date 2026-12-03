@@ -1,0 +1,10 @@
+{
+  "name": "primeira-vaga-gringa",
+  "version": "0.1.0",
+  "description": "Mentor de carreira internacional: diagnóstico, LinkedIn, currículo por país, busca, entrevistas, idiomas, oferta e check-in semanal — para qualquer profissão.",
+  "author": { "name": "Dokaoista" },
+  "homepage": "https://github.com/Dokaoista/primeira-vaga-gringa",
+  "license": "MIT",
+  "keywords": ["career", "remote-work", "carreira", "trabalho-no-exterior"],
+  "commands": ["./prompts/"]
+}
